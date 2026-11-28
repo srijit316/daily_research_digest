@@ -1,0 +1,610 @@
+{
+  "date": "2026-11-28",
+  "fetched_at": "2026-11-28T21:03:19.966879+00:00",
+  "item_count": 67,
+  "items": [
+    {
+      "id": "51e0eb9f7901",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 353,
+      "published_at": "2026-11-28T17:53:02+00:00"
+    },
+    {
+      "id": "6e1690b6807c",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 805,
+      "published_at": "2026-11-28T11:51:27+00:00"
+    },
+    {
+      "id": "a13d283d3b40",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 74,
+      "published_at": "2026-11-28T20:07:37+00:00"
+    },
+    {
+      "id": "1d21ac61bcaa",
+      "title": "Computer Disease",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 144,
+      "published_at": "2026-11-28T17:12:25+00:00"
+    },
+    {
+      "id": "00b58e4385b8",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 819,
+      "published_at": "2026-11-28T10:37:40+00:00"
+    },
+    {
+      "id": "f21c43c15a63",
+      "title": "5.0 Earthquake West of LA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 82,
+      "published_at": "2026-11-28T17:53:53+00:00"
+    },
+    {
+      "id": "b48e4b0df7f3",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 19,
+      "published_at": "2026-11-28T20:19:37+00:00"
+    },
+    {
+      "id": "6756fa08646c",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 217,
+      "published_at": "2026-11-28T11:57:04+00:00"
+    },
+    {
+      "id": "f222dfc6f0d8",
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 387,
+      "published_at": "2026-11-28T15:55:54+00:00"
+    },
+    {
+      "id": "3ba4c445ebfa",
+      "title": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 129,
+      "published_at": "2026-11-28T14:52:45+00:00"
+    },
+    {
+      "id": "1b22e6e26759",
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 922,
+      "published_at": "2026-11-28T11:42:26+00:00"
+    },
+    {
+      "id": "cf9eac3fd014",
+      "title": "Language Modeling Is Compression [pdf]",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 9,
+      "published_at": "2026-11-28T20:03:12+00:00"
+    },
+    {
+      "id": "c3a8b50ae7df",
+      "title": "Knuth: Moratorium on Error Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 496,
+      "published_at": "2026-11-28T03:49:21+00:00"
+    },
+    {
+      "id": "f3c4433d9926",
+      "title": "The race is not inevitable",
+      "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 127,
+      "published_at": "2026-11-28T17:45:23+00:00"
+    },
+    {
+      "id": "df55fdffa5b9",
+      "title": "Patrick Collison you are wrong about street furniture!",
+      "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 113,
+      "published_at": "2026-11-28T17:49:13+00:00"
+    },
+    {
+      "id": "ea33c2b18b2d",
+      "title": "Diablo II",
+      "url": "https://www.filfre.net/2026/11/diablo-ii/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 201,
+      "published_at": "2026-11-28T09:54:19+00:00"
+    },
+    {
+      "id": "db761872b666",
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 546,
+      "published_at": "2026-11-28T03:19:20+00:00"
+    },
+    {
+      "id": "be5385e90aa3",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 67,
+      "published_at": "2026-11-28T14:09:39+00:00"
+    },
+    {
+      "id": "2f5f59e1256d",
+      "title": "Civet: TypeScript superset that favors more types and less typing",
+      "url": "https://github.com/DanielXMoore/Civet",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 31,
+      "published_at": "2026-11-28T00:12:12+00:00"
+    },
+    {
+      "id": "54d38d6c8ac1",
+      "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 131,
+      "published_at": "2026-11-28T12:50:15+00:00"
+    },
+    {
+      "id": "bcf32450cab1",
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 566,
+      "published_at": "2026-11-27T23:06:29+00:00"
+    },
+    {
+      "id": "d90d40d5d001",
+      "title": "1984 Hosting services are currently being brought back online",
+      "url": "https://1984.hosting/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 19,
+      "published_at": "2026-11-28T17:11:34+00:00"
+    },
+    {
+      "id": "9b67ad13d338",
+      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 604,
+      "published_at": "2026-11-27T15:40:31+00:00"
+    },
+    {
+      "id": "82207b12919d",
+      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T20:45:00+00:00"
+    },
+    {
+      "id": "5abb7c783700",
+      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T17:46:47+00:00"
+    },
+    {
+      "id": "1fb67f66e965",
+      "title": "This new sports app is designed specifically for women\u2019s sports",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T16:43:39+00:00"
+    },
+    {
+      "id": "765ab0a36bed",
+      "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T14:00:00+00:00"
+    },
+    {
+      "id": "7152baf8dca7",
+      "title": "A tech girlie\u2019s Black Friday guide to fabulous nails",
+      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T20:15:00+00:00"
+    },
+    {
+      "id": "95f064fb056d",
+      "title": "People are pissed about Shrek 5\u2019s new look",
+      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T20:04:57+00:00"
+    },
+    {
+      "id": "1ebc535f29cb",
+      "title": "Birdbuddy\u2019s latest smart feeders are still at their low Black Friday prices",
+      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T19:15:00+00:00"
+    },
+    {
+      "id": "c79375125df1",
+      "title": "Almost every great Black Friday deal is still happening this weekend",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T19:02:00+00:00"
+    },
+    {
+      "id": "73f44d865de3",
+      "title": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T18:54:58+00:00"
+    },
+    {
+      "id": "c82336863a2d",
+      "title": "You can save $20 on Nimble\u2019s splittable 10,000mAh power bank right now",
+      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T18:15:00+00:00"
+    },
+    {
+      "id": "80c984f58bc2",
+      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T17:15:00+00:00"
+    },
+    {
+      "id": "1ffc7cc4b7f9",
+      "title": "Here\u2019s what other Verge readers bought during Black Friday",
+      "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T16:17:05+00:00"
+    },
+    {
+      "id": "a50bf0a6ff6d",
+      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T16:04:47+00:00"
+    },
+    {
+      "id": "891556bf5d03",
+      "title": "Kodak\u2019s adorable Charmera keychain camera is on sale for just $30",
+      "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T15:13:51+00:00"
+    },
+    {
+      "id": "d2373e209711",
+      "title": "Naseem and Shamar ruled out of ILT20 with injuries",
+      "url": "https://www.cricinfo.com/ci/content/story/1564558.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T17:01:46+00:00"
+    },
+    {
+      "id": "2d01b4e3cb10",
+      "title": "Mushfiqur Rahim to retire from Test cricket in February 2027",
+      "url": "https://www.cricinfo.com/ci/content/story/1564554.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T13:55:38+00:00"
+    },
+    {
+      "id": "f7d366bb2341",
+      "title": "'Hope it's not the end' - Lyon given path to India, if he wants it",
+      "url": "https://www.cricinfo.com/ci/content/story/1564497.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T13:42:53+00:00"
+    },
+    {
+      "id": "de66197aeafa",
+      "title": "Bailey: Bancroft's 2021 ball-tampering comments 'never' part of selection",
+      "url": "https://www.cricinfo.com/ci/content/story/1564537.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T11:35:17+00:00"
+    },
+    {
+      "id": "9513cb88c507",
+      "title": "Tryon's stunning onslaught takes Melbourne Renegades into WBBL finals",
+      "url": "https://www.cricinfo.com/ci/content/story/1564528.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T11:15:00+00:00"
+    },
+    {
+      "id": "fd4e71ad744e",
+      "title": "Rohit Sharma: Mumbai Indians 'needs a direction' right now",
+      "url": "https://www.cricinfo.com/ci/content/story/1564519.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T10:28:31+00:00"
+    },
+    {
+      "id": "96feabda71c2",
+      "title": "Duffy bounces back from one of his 'worst weeks' with New Zealand",
+      "url": "https://www.cricinfo.com/ci/content/story/1564527.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T08:30:01+00:00"
+    },
+    {
+      "id": "2608d5447ab8",
+      "title": "New Zealand pacers run riot as India stumble on second day",
+      "url": "https://www.cricinfo.com/ci/content/story/1564515.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T07:47:23+00:00"
+    },
+    {
+      "id": "aa0d1b2af568",
+      "title": "Kemp helps Perth Scorchers lock in top two finish",
+      "url": "https://www.cricinfo.com/ci/content/story/1564502.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T06:27:49+00:00"
+    },
+    {
+      "id": "317b190e12ed",
+      "title": "Outclassed Australia search for answers to keep series alive",
+      "url": "https://www.cricinfo.com/ci/content/story/1564467.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T05:59:56+00:00"
+    },
+    {
+      "id": "8452e9e3b71c",
+      "title": "Clayton reveals Labuschagne backing amid Test switch",
+      "url": "https://www.cricinfo.com/ci/content/story/1564510.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T03:58:57+00:00"
+    },
+    {
+      "id": "7da117e3e800",
+      "title": "O'Rourke returns to New Zealand Test squad for Australia tour",
+      "url": "https://www.cricinfo.com/ci/content/story/1564489.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T01:32:25+00:00"
+    },
+    {
+      "id": "b7159424419d",
+      "title": "Clayton and Rocchiccioli named in Australia Test squad for New Zealand series",
+      "url": "https://www.cricinfo.com/ci/content/story/1564482.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T13:43:51+00:00"
+    },
+    {
+      "id": "8672820b3c53",
+      "title": "CSA 4-day match in Newlands abandoned due to dangerous pitch",
+      "url": "https://www.cricinfo.com/ci/content/story/1564474.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-27T18:19:50+00:00"
+    },
+    {
+      "id": "27f3d03ab72e",
+      "title": "Nawaz's all-round show, Moqim's three-for lead Pakistan A to final",
+      "url": "https://www.cricinfo.com/ci/content/story/1564479.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-27T18:18:26+00:00"
+    },
+    {
+      "id": "6e5aaaa600cf",
+      "title": "Pochettino's Man Utd in crisis after Brentford battering",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T20:00:15+00:00"
+    },
+    {
+      "id": "47fc283bcbdc",
+      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T19:36:59+00:00"
+    },
+    {
+      "id": "93ec63c8af69",
+      "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T20:00:12+00:00"
+    },
+    {
+      "id": "ce320f5d4794",
+      "title": "Ipswich and Villa extend winless runs with draw",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T20:00:03+00:00"
+    },
+    {
+      "id": "521fdbda48a7",
+      "title": "From jeers to European dreams - how Farke transformed Leeds",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T18:51:44+00:00"
+    },
+    {
+      "id": "1dfa100247ac",
+      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T19:39:15+00:00"
+    },
+    {
+      "id": "262f084d483b",
+      "title": "Whose Man Utd days look numbered? Player ratings",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T17:04:43+00:00"
+    },
+    {
+      "id": "cdb276ddd1f5",
+      "title": "Lens striker Sima scores five goals in 38 minutes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T19:56:58+00:00"
+    },
+    {
+      "id": "e88917bea54d",
+      "title": "Difficult to be positive after Brentford loss - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T17:42:12+00:00"
+    },
+    {
+      "id": "b3d8252aabee",
+      "title": "Europe-chasing Leeds can 'dream big' - Farke",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T17:23:45+00:00"
+    },
+    {
+      "id": "3e3d48672209",
+      "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T17:49:50+00:00"
+    },
+    {
+      "id": "1d9edc82c009",
+      "title": "Lampard credits high-flying Leeds after 3-0 loss",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T17:45:10+00:00"
+    },
+    {
+      "id": "0bed2d74b2bf",
+      "title": "Gibbs-White scores twice as Forest beat struggling Chelsea",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-27T22:30:22+00:00"
+    },
+    {
+      "id": "45d062bd2feb",
+      "title": "How a football team rebuilt after 19 players died in plane crash",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T06:30:34+00:00"
+    },
+    {
+      "id": "743f137007b6",
+      "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-28T11:53:00+00:00"
+    }
+  ]
+}

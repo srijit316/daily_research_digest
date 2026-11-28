@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T21:03:27.279331+00:00",
+  "mode": "fallback",
+  "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
+  "sections": [
+    {
+      "category": "tech",
+      "title": "Tech",
+      "items": [
+        {
+          "title": "Farewell",
+          "url": "https://github.com/p-e-w/heretic/issues/601",
+          "source": "Hacker News",
+          "score": 922,
+          "summary": null
+        },
+        {
+          "title": "Audible removes download option for purchased audiobooks",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "source": "Hacker News",
+          "score": 805,
+          "summary": null
+        },
+        {
+          "title": "Claude Code sabotage: preliminary benchmarking",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "source": "Hacker News",
+          "score": 819,
+          "summary": null
+        },
+        {
+          "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+          "url": "https://unkernel.dev",
+          "source": "Hacker News",
+          "score": 546,
+          "summary": null
+        },
+        {
+          "title": "Silently degrading the model's capabilities IS sabotage",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "source": "Hacker News",
+          "score": 387,
+          "summary": null
+        },
+        {
+          "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+          "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+          "source": "Hacker News",
+          "score": 353,
+          "summary": null
+        },
+        {
+          "title": "Knuth: Moratorium on Error Reports",
+          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+          "source": "Hacker News",
+          "score": 496,
+          "summary": null
+        },
+        {
+          "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+          "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+          "source": "Hacker News",
+          "score": 566,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "cricket",
+      "title": "Cricket",
+      "items": [
+        {
+          "title": "Naseem and Shamar ruled out of ILT20 with injuries",
+          "url": "https://www.cricinfo.com/ci/content/story/1564558.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Mushfiqur Rahim to retire from Test cricket in February 2027",
+          "url": "https://www.cricinfo.com/ci/content/story/1564554.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Clayton and Rocchiccioli named in Australia Test squad for New Zealand series",
+          "url": "https://www.cricinfo.com/ci/content/story/1564482.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "'Hope it's not the end' - Lyon given path to India, if he wants it",
+          "url": "https://www.cricinfo.com/ci/content/story/1564497.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "football",
+      "title": "Football",
+      "items": [
+        {
+          "title": "Pochettino's Man Utd in crisis after Brentford battering",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Ipswich and Villa extend winless runs with draw",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Lens striker Sima scores five goals in 38 minutes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "nba",
+      "title": "NBA",
+      "items": []
+    }
+  ]
+}
