@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T21:03:27.279331+00:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T21:24:12.434558+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Farewell",
-          "url": "https://github.com/p-e-w/heretic/issues/601",
-          "source": "Hacker News",
-          "score": 922,
-          "summary": null
-        },
-        {
-          "title": "Audible removes download option for purchased audiobooks",
-          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-          "source": "Hacker News",
-          "score": 805,
-          "summary": null
-        },
-        {
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News",
-          "score": 819,
-          "summary": null
-        },
-        {
-          "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-          "url": "https://unkernel.dev",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
           "source": "Hacker News",
           "score": 546,
           "summary": null
         },
         {
-          "title": "Silently degrading the model's capabilities IS sabotage",
-          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "title": "Why I can't sell you a \u20ac1 email inbox",
+          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
           "source": "Hacker News",
-          "score": 387,
+          "score": 399,
           "summary": null
         },
         {
-          "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-          "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+          "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+          "url": "https://www.attentionshoppers.net/",
           "source": "Hacker News",
-          "score": 353,
+          "score": 476,
           "summary": null
         },
         {
-          "title": "Knuth: Moratorium on Error Reports",
-          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+          "title": "Your family should have a shared two-factor authentication code",
+          "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
           "source": "Hacker News",
-          "score": 496,
+          "score": 285,
           "summary": null
         },
         {
-          "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-          "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+          "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
           "source": "Hacker News",
-          "score": 566,
+          "score": 225,
+          "summary": null
+        },
+        {
+          "title": "If you want failover to work well, use it often",
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "source": "Hacker News",
+          "score": 187,
+          "summary": null
+        },
+        {
+          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "url": "https://arxiv.org/abs/2611.27425",
+          "source": "Hacker News",
+          "score": 162,
+          "summary": null
+        },
+        {
+          "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+          "url": "https://arxiv.org/abs/2609.37693",
+          "source": "Hacker News",
+          "score": 212,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Naseem and Shamar ruled out of ILT20 with injuries",
-          "url": "https://www.cricinfo.com/ci/content/story/1564558.html?ex_cid=OTC-RSS",
+          "title": "Madushka and last-wicket pair hand Sri Lanka A title after see-saw final",
+          "url": "https://www.cricinfo.com/ci/content/story/1564696.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Mushfiqur Rahim to retire from Test cricket in February 2027",
-          "url": "https://www.cricinfo.com/ci/content/story/1564554.html?ex_cid=OTC-RSS",
+          "title": "Chahar asks BCCI to check weight of white balls used in domestic cricket and IPL",
+          "url": "https://www.cricinfo.com/ci/content/story/1564698.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Clayton and Rocchiccioli named in Australia Test squad for New Zealand series",
-          "url": "https://www.cricinfo.com/ci/content/story/1564482.html?ex_cid=OTC-RSS",
+          "title": "Curran hails 'special' performance after Crocombe final-over heroics",
+          "url": "https://www.cricinfo.com/ci/content/story/1564686.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "'Hope it's not the end' - Lyon given path to India, if he wants it",
-          "url": "https://www.cricinfo.com/ci/content/story/1564497.html?ex_cid=OTC-RSS",
+          "title": "Crocombe final over trumps Marsh ton as England seal series",
+          "url": "https://www.cricinfo.com/ci/content/story/1564671.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Pochettino's Man Utd in crisis after Brentford battering",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+          "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
+          "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Ipswich and Villa extend winless runs with draw",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
+          "title": "Arsenal not at their best - but do they have realistic title rivals?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Lens striker Sima scores five goals in 38 minutes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
+          "title": "Impressive Bournemouth emerging as Champions League contenders",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null

@@ -1,0 +1,700 @@
+{
+  "date": "2026-11-29",
+  "fetched_at": "2026-11-29T21:24:07.256980+00:00",
+  "item_count": 77,
+  "items": [
+    {
+      "id": "b4134d649037",
+      "title": "Why I can't sell you a \u20ac1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 399,
+      "published_at": "2026-11-29T18:35:02+00:00"
+    },
+    {
+      "id": "e8e5191387a2",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 187,
+      "published_at": "2026-11-29T17:02:54+00:00"
+    },
+    {
+      "id": "abb9f28457f6",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 162,
+      "published_at": "2026-11-29T17:12:02+00:00"
+    },
+    {
+      "id": "cdbe3076906c",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 130,
+      "published_at": "2026-11-29T17:26:09+00:00"
+    },
+    {
+      "id": "559349b6d892",
+      "title": "How the US Economy Works \u2013 an interactive map",
+      "url": "https://economy.fogpier.com/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 28,
+      "published_at": "2026-11-29T20:16:21+00:00"
+    },
+    {
+      "id": "319c1a171324",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 546,
+      "published_at": "2026-11-29T10:46:31+00:00"
+    },
+    {
+      "id": "e475c4a6d6e4",
+      "title": "Microplastics in household dust",
+      "url": "https://idw-online.de/en/news881452",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 68,
+      "published_at": "2026-11-29T17:48:42+00:00"
+    },
+    {
+      "id": "6d0539560e02",
+      "title": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 63,
+      "published_at": "2026-11-29T18:03:47+00:00"
+    },
+    {
+      "id": "d3e1deb2f1e0",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 170,
+      "published_at": "2026-11-29T12:51:39+00:00"
+    },
+    {
+      "id": "00d9fb80f81b",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 91,
+      "published_at": "2026-11-29T18:28:11+00:00"
+    },
+    {
+      "id": "8294b9955b98",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 225,
+      "published_at": "2026-11-29T16:24:27+00:00"
+    },
+    {
+      "id": "bd10cfb9fbf6",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 166,
+      "published_at": "2026-11-28T18:57:47+00:00"
+    },
+    {
+      "id": "5c1691e6efa8",
+      "title": "An exhaustive review of design tool hover areas",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 146,
+      "published_at": "2026-11-28T14:49:00+00:00"
+    },
+    {
+      "id": "0829d1a275d8",
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 285,
+      "published_at": "2026-11-29T13:02:00+00:00"
+    },
+    {
+      "id": "3766a2d357cf",
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "url": "https://bbenchoff.com/pages/Salesforce.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 57,
+      "published_at": "2026-11-29T16:32:52+00:00"
+    },
+    {
+      "id": "21aab46584fa",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 212,
+      "published_at": "2026-11-29T06:58:25+00:00"
+    },
+    {
+      "id": "fd87a235be2d",
+      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 476,
+      "published_at": "2026-11-29T02:24:23+00:00"
+    },
+    {
+      "id": "d9c0ad325224",
+      "title": "So you want to build a mainstream formally verifiable language",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 76,
+      "published_at": "2026-11-29T11:37:24+00:00"
+    },
+    {
+      "id": "bfdf724958ec",
+      "title": "Russia's War Transforms Ukraine into a World-Leading Military Producer",
+      "url": "https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 49,
+      "published_at": "2026-11-29T20:11:53+00:00"
+    },
+    {
+      "id": "921489f3e541",
+      "title": "I Like Working on Hard Problems",
+      "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 58,
+      "published_at": "2026-11-29T14:43:03+00:00"
+    },
+    {
+      "id": "5beaf7e2b3dd",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 173,
+      "published_at": "2026-11-29T08:37:49+00:00"
+    },
+    {
+      "id": "bf3fa8cb81a5",
+      "title": "A portable SCTP userland stack",
+      "url": "https://github.com/sctplab/usrsctp",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 30,
+      "published_at": "2026-11-29T15:51:41+00:00"
+    },
+    {
+      "id": "6e04f564c9a8",
+      "title": "A curated selection of Arc-inspired browsers",
+      "url": "https://arclikes.com",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 27,
+      "published_at": "2026-11-29T18:35:45+00:00"
+    },
+    {
+      "id": "780c6d9a7341",
+      "title": "Spectral imaging through time \u2013 Elad Orbach",
+      "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 18,
+      "published_at": "2026-11-29T16:37:15+00:00"
+    },
+    {
+      "id": "edd9dddfc534",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 248,
+      "published_at": "2026-11-29T01:14:32+00:00"
+    },
+    {
+      "id": "609d3a62e00b",
+      "title": "Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T20:20:12+00:00"
+    },
+    {
+      "id": "e3e992f8d686",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T19:46:59+00:00"
+    },
+    {
+      "id": "b29ffdc1fb0b",
+      "title": "Trump-backed crypto token takes another dive",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T18:38:49+00:00"
+    },
+    {
+      "id": "47913146fa67",
+      "title": "QuietOn 4 noise cancellation buds work well in India\u2019s loud surroundings, but I have one big gripe",
+      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "id": "497beb2012c7",
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T17:35:00+00:00"
+    },
+    {
+      "id": "64b5e3ded559",
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo\u2019s turf",
+      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T17:06:00+00:00"
+    },
+    {
+      "id": "ab5e1d380a43",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T15:36:00+00:00"
+    },
+    {
+      "id": "461d1f866462",
+      "title": "The best gadgets to gift the readers in your life this holiday season",
+      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T15:04:15+00:00"
+    },
+    {
+      "id": "82207b12919d",
+      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T20:45:00+00:00"
+    },
+    {
+      "id": "5abb7c783700",
+      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T17:46:47+00:00"
+    },
+    {
+      "id": "1fb67f66e965",
+      "title": "This new sports app is designed specifically for women\u2019s sports",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T16:43:39+00:00"
+    },
+    {
+      "id": "765ab0a36bed",
+      "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-28T14:00:00+00:00"
+    },
+    {
+      "id": "71f888891a2f",
+      "title": "Lip Critic\u2019s Theft World is a thrilling blast of electro-punk",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T21:01:01+00:00"
+    },
+    {
+      "id": "ca1651dd82c9",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T20:30:00+00:00"
+    },
+    {
+      "id": "a77f363508fa",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T20:02:26+00:00"
+    },
+    {
+      "id": "f2b641fe5b36",
+      "title": "Qobuz is my streaming service of choice and it\u2019s on sale during Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T20:00:00+00:00"
+    },
+    {
+      "id": "6b0ef3f83195",
+      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T19:48:46+00:00"
+    },
+    {
+      "id": "61bc2845fc1a",
+      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T17:53:06+00:00"
+    },
+    {
+      "id": "3e59ac106319",
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T17:46:36+00:00"
+    },
+    {
+      "id": "0fc6e1b13a12",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T17:17:00+00:00"
+    },
+    {
+      "id": "ca920e826f92",
+      "title": "How GoPro built a better action camera at the exact right time",
+      "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T17:14:57+00:00"
+    },
+    {
+      "id": "8400b48488a4",
+      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-29T17:12:12+00:00"
+    },
+    {
+      "id": "c6f348b003d4",
+      "title": "Madushka and last-wicket pair hand Sri Lanka A title after see-saw final",
+      "url": "https://www.cricinfo.com/ci/content/story/1564696.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-29T18:58:51+00:00"
+    },
+    {
+      "id": "cf916b5b7f3a",
+      "title": "Chahar asks BCCI to check weight of white balls used in domestic cricket and IPL",
+      "url": "https://www.cricinfo.com/ci/content/story/1564698.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-29T18:57:57+00:00"
+    },
+    {
+      "id": "bb80d2f93455",
+      "title": "Curran hails 'special' performance after Crocombe final-over heroics",
+      "url": "https://www.cricinfo.com/ci/content/story/1564686.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-29T15:13:48+00:00"
+    },
+    {
+      "id": "a0758bb9d365",
+      "title": "Crocombe final over trumps Marsh ton as England seal series",
+      "url": "https://www.cricinfo.com/ci/content/story/1564671.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-29T14:57:06+00:00"
+    },
+    {
+      "id": "5dfc9b5e7a44",
+      "title": "'Still enough there' - discipline the key for quicks at Hagley Oval, says Jamieson",
+      "url": "https://www.cricinfo.com/ci/content/story/1564620.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-29T11:07:49+00:00"
+    },
+    {
+      "id": "1949b78af218",
+      "title": "Adelaide Strikers knocked out off last ball after Lee's 98",
+      "url": "https://www.cricinfo.com/ci/content/story/1564621.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-29T09:24:14+00:00"
+    },
+    {
+      "id": "10eeb113271c",
+      "title": "England bat first; Johnson returns for Australia among three changes",
+      "url": "https://www.cricinfo.com/ci/content/story/1564617.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-29T08:09:31+00:00"
+    },
+    {
+      "id": "acf7199b7aca",
+      "title": "Prasidh comes in as concussion sub for Akash Deep in Christchurch",
+      "url": "https://www.cricinfo.com/ci/content/story/1564588.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-29T07:37:54+00:00"
+    },
+    {
+      "id": "de9670643f28",
+      "title": "India fight back but New Zealand build commanding lead",
+      "url": "https://www.cricinfo.com/ci/content/story/1564601.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-29T06:09:24+00:00"
+    },
+    {
+      "id": "493cb10fb13c",
+      "title": "Hamilton and Redmayne give Heat hope of finals",
+      "url": "https://www.cricinfo.com/ci/content/story/1564600.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-29T05:36:34+00:00"
+    },
+    {
+      "id": "d2373e209711",
+      "title": "Naseem and Shamar ruled out of ILT20 with injuries",
+      "url": "https://www.cricinfo.com/ci/content/story/1564558.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-29T14:31:00+00:00"
+    },
+    {
+      "id": "76c1a8d69047",
+      "title": "Sydney Sixers to host WBBL final after thrilling derby victory",
+      "url": "https://www.cricinfo.com/ci/content/story/1564577.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T23:33:58+00:00"
+    },
+    {
+      "id": "2d01b4e3cb10",
+      "title": "Mushfiqur Rahim to retire from Test cricket in February 2027",
+      "url": "https://www.cricinfo.com/ci/content/story/1564554.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T13:55:38+00:00"
+    },
+    {
+      "id": "f7d366bb2341",
+      "title": "'Hope it's not the end' - Lyon given path to India, if he wants it",
+      "url": "https://www.cricinfo.com/ci/content/story/1564497.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T13:42:53+00:00"
+    },
+    {
+      "id": "de66197aeafa",
+      "title": "Bailey: Bancroft's 2021 ball-tampering comments 'never' part of selection",
+      "url": "https://www.cricinfo.com/ci/content/story/1564537.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-28T11:35:17+00:00"
+    },
+    {
+      "id": "c3580a3cab73",
+      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T20:44:18+00:00"
+    },
+    {
+      "id": "3bbad2dc87d0",
+      "title": "Arsenal not at their best - but do they have realistic title rivals?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T20:30:23+00:00"
+    },
+    {
+      "id": "1f33da246201",
+      "title": "Arsenal and Man City play out controversy-filled draw",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T20:00:10+00:00"
+    },
+    {
+      "id": "e4890a53142a",
+      "title": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T18:34:56+00:00"
+    },
+    {
+      "id": "7cbbc4dc29ef",
+      "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T21:16:24+00:00"
+    },
+    {
+      "id": "91cb7100ea8d",
+      "title": "Impressive Bournemouth emerging as Champions League contenders",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T20:00:30+00:00"
+    },
+    {
+      "id": "827e92ccdc67",
+      "title": "Maddison stars in Spurs victory over 10-man Sunderland",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T20:00:07+00:00"
+    },
+    {
+      "id": "871e9eeac2b8",
+      "title": "Everton hold Liverpool in entertaining Merseyside derby",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T20:00:29+00:00"
+    },
+    {
+      "id": "df66987f515c",
+      "title": "Newcastle earn needed win against high-flying Brighton",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T19:59:57+00:00"
+    },
+    {
+      "id": "7c64351bdacd",
+      "title": "Hull hold off late Palace push for back-to-back wins",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T20:00:02+00:00"
+    },
+    {
+      "id": "6860d5ee66da",
+      "title": "Bournemouth continue incredible run with win at Fulham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T20:00:05+00:00"
+    },
+    {
+      "id": "41f86a8c64d5",
+      "title": "Palace 'embarrassing' in defeat but can they turn it around?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T18:08:47+00:00"
+    },
+    {
+      "id": "dc6b8573a4b5",
+      "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T17:33:55+00:00"
+    },
+    {
+      "id": "35cdb5447d31",
+      "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T15:43:50+00:00"
+    },
+    {
+      "id": "55876c122f15",
+      "title": "'100% sure there was contact' - Bellingham denies diving",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T15:11:52+00:00"
+    }
+  ]
+}
