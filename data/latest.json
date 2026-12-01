@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T21:24:12.434558+00:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T03:59:23.043258+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "url": "https://github.com/QuixiAI/nvdriver",
           "source": "Hacker News",
-          "score": 546,
+          "score": 831,
           "summary": null
         },
         {
-          "title": "Why I can't sell you a \u20ac1 email inbox",
-          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
           "source": "Hacker News",
-          "score": 399,
+          "score": 535,
           "summary": null
         },
         {
-          "title": "Attention Kmart shoppers \u2013 music played over the store PA",
-          "url": "https://www.attentionshoppers.net/",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+          "url": "https://cirg.org/statements/1/?dedupe",
           "source": "Hacker News",
-          "score": 476,
+          "score": 388,
           "summary": null
         },
         {
-          "title": "Your family should have a shared two-factor authentication code",
-          "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+          "url": "https://weights-as-code.pages.dev/",
           "source": "Hacker News",
-          "score": 285,
+          "score": 491,
           "summary": null
         },
         {
-          "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+          "title": "Roc version 0.1.0, eight years in the making",
+          "url": "https://rtfeldman.com/roc-0.1.0",
           "source": "Hacker News",
-          "score": 225,
+          "score": 451,
           "summary": null
         },
         {
-          "title": "If you want failover to work well, use it often",
-          "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+          "url": "https://www.crowdgpt.net/",
           "source": "Hacker News",
-          "score": 187,
+          "score": 348,
           "summary": null
         },
         {
-          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-          "url": "https://arxiv.org/abs/2611.27425",
+          "title": "We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
           "source": "Hacker News",
-          "score": 162,
+          "score": 402,
           "summary": null
         },
         {
-          "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-          "url": "https://arxiv.org/abs/2609.37693",
+          "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+          "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
           "source": "Hacker News",
-          "score": 212,
+          "score": 332,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Madushka and last-wicket pair hand Sri Lanka A title after see-saw final",
-          "url": "https://www.cricinfo.com/ci/content/story/1564696.html?ex_cid=OTC-RSS",
+          "title": "Jansen's IPL retirement: PBKS co-owner wants boards to take 'greater responsibility'",
+          "url": "https://www.cricinfo.com/ci/content/story/1564850.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Chahar asks BCCI to check weight of white balls used in domestic cricket and IPL",
-          "url": "https://www.cricinfo.com/ci/content/story/1564698.html?ex_cid=OTC-RSS",
+          "title": "New Zealand and India play out rare 0-0 series after rain spoils last day",
+          "url": "https://www.cricinfo.com/ci/content/story/1564867.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Curran hails 'special' performance after Crocombe final-over heroics",
-          "url": "https://www.cricinfo.com/ci/content/story/1564686.html?ex_cid=OTC-RSS",
+          "title": "Bangladesh look for repeat of 2022 to end winless streak",
+          "url": "https://www.cricinfo.com/ci/content/story/1564750.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Crocombe final over trumps Marsh ton as England seal series",
-          "url": "https://www.cricinfo.com/ci/content/story/1564671.html?ex_cid=OTC-RSS",
+          "title": "Stuart Law resigns as Nepal men's head coach",
+          "url": "https://www.cricinfo.com/ci/content/story/1564760.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+          "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+          "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Arsenal not at their best - but do they have realistic title rivals?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+          "title": "VAR-style manager challenges set for EFL Trophy trial",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Impressive Bournemouth emerging as Champions League contenders",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=RSS&at_campaign=rss",
+          "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null

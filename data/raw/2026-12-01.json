@@ -1,0 +1,736 @@
+{
+  "date": "2026-12-01",
+  "fetched_at": "2026-12-01T03:59:07.540632+00:00",
+  "item_count": 81,
+  "items": [
+    {
+      "id": "cca000f6b00f",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 388,
+      "published_at": "2026-11-30T22:55:32+00:00"
+    },
+    {
+      "id": "008e79103fab",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 194,
+      "published_at": "2026-11-30T23:00:42+00:00"
+    },
+    {
+      "id": "311197bf6929",
+      "title": "Best Buy will officially sell physical media in stores again",
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 232,
+      "published_at": "2026-11-30T22:58:26+00:00"
+    },
+    {
+      "id": "3117468762f0",
+      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 348,
+      "published_at": "2026-11-30T19:48:01+00:00"
+    },
+    {
+      "id": "bb62c582697b",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 831,
+      "published_at": "2026-11-30T12:24:47+00:00"
+    },
+    {
+      "id": "a034944dd9a6",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 535,
+      "published_at": "2026-11-30T15:41:36+00:00"
+    },
+    {
+      "id": "adb26b603a68",
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 47,
+      "published_at": "2026-12-01T00:50:51+00:00"
+    },
+    {
+      "id": "c8e3a76d5cfb",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://usb2shell.com/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 154,
+      "published_at": "2026-11-30T21:26:04+00:00"
+    },
+    {
+      "id": "8d9c957920a3",
+      "title": "Advent of Puzzles \u2013 An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 84,
+      "published_at": "2026-12-01T00:01:11+00:00"
+    },
+    {
+      "id": "7b01205b9cf0",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 80,
+      "published_at": "2026-11-30T22:27:19+00:00"
+    },
+    {
+      "id": "7bf28fedb3c0",
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 32,
+      "published_at": "2026-12-01T01:34:31+00:00"
+    },
+    {
+      "id": "e357eaaae9c8",
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 402,
+      "published_at": "2026-11-30T13:35:52+00:00"
+    },
+    {
+      "id": "aaf7a170ff7e",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 491,
+      "published_at": "2026-11-30T13:00:19+00:00"
+    },
+    {
+      "id": "95409ecaf4ce",
+      "title": "'Tremendous' sight of bird 106 miles from home",
+      "url": "https://www.bbc.co.uk/news/articles/c54gnz3r8ml2o",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 7,
+      "published_at": "2026-11-30T08:11:00+00:00"
+    },
+    {
+      "id": "359d91d616d9",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 173,
+      "published_at": "2026-11-30T18:49:06+00:00"
+    },
+    {
+      "id": "c66787c5482b",
+      "title": "History of John Backus's functional programming project",
+      "url": "https://softwarepreservation.computerhistory.org/FP/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 4,
+      "published_at": "2026-11-30T19:39:10+00:00"
+    },
+    {
+      "id": "9958920a2059",
+      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+      "url": "https://retrocomputing.stackexchange.com/questions/15611",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 30,
+      "published_at": "2026-12-01T00:27:51+00:00"
+    },
+    {
+      "id": "80679bd01cfa",
+      "title": "ItaliaCiv",
+      "url": "https://italiaciv.it/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 78,
+      "published_at": "2026-11-30T22:18:48+00:00"
+    },
+    {
+      "id": "1a5d51e8d2b7",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 109,
+      "published_at": "2026-11-30T19:18:14+00:00"
+    },
+    {
+      "id": "93049162414a",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 3,
+      "published_at": "2026-12-01T03:08:58+00:00"
+    },
+    {
+      "id": "eba37f589efb",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 451,
+      "published_at": "2026-11-30T12:15:41+00:00"
+    },
+    {
+      "id": "74bd35bb1a96",
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 145,
+      "published_at": "2026-11-30T15:52:05+00:00"
+    },
+    {
+      "id": "1ce9d49b2793",
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 202,
+      "published_at": "2026-11-30T16:45:17+00:00"
+    },
+    {
+      "id": "eb5ae951177a",
+      "title": "FujiKit \u2013 Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+      "url": "https://github.com/maam00/fujikit",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 100,
+      "published_at": "2026-11-30T18:08:05+00:00"
+    },
+    {
+      "id": "dbcf1a1dfa6b",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 332,
+      "published_at": "2026-11-30T13:15:32+00:00"
+    },
+    {
+      "id": "814309aca308",
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 230,
+      "published_at": "2026-11-30T20:35:08+00:00"
+    },
+    {
+      "id": "e147b32a9522",
+      "title": "Allstate\u2019s tech outage enters second week as some systems come back online",
+      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T23:27:25+00:00"
+    },
+    {
+      "id": "45b85183f4d8",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T22:40:40+00:00"
+    },
+    {
+      "id": "2ba6e89eb1d1",
+      "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T21:17:40+00:00"
+    },
+    {
+      "id": "834245360ce3",
+      "title": "Nvidia is reportedly considering \u2018sweeping changes\u2019 to its board following the Jensen Huang crisis",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T20:59:55+00:00"
+    },
+    {
+      "id": "3eadcaf1eff8",
+      "title": "OpenAI\u2019s latest model cracked a  historical mystery. That\u2019s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T20:09:28+00:00"
+    },
+    {
+      "id": "56852ab63251",
+      "title": "Automattic\u2019s troubles continue with more layoffs, sources say",
+      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T19:14:57+00:00"
+    },
+    {
+      "id": "2bd4e64f226d",
+      "title": "UK says cyberattack on pensions department was \u2018AI-enabled\u2019",
+      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T17:28:24+00:00"
+    },
+    {
+      "id": "f9dae32f42f3",
+      "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T17:00:00+00:00"
+    },
+    {
+      "id": "92f5c5934749",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T16:44:41+00:00"
+    },
+    {
+      "id": "bed6adc593b1",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T16:15:45+00:00"
+    },
+    {
+      "id": "acaa4ccd4959",
+      "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+      "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T16:05:58+00:00"
+    },
+    {
+      "id": "f835f19ea21a",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T15:59:45+00:00"
+    },
+    {
+      "id": "1537bfb7e5ee",
+      "title": "Most adults would rather quit social media than comply with digital ID age checks",
+      "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T15:57:46+00:00"
+    },
+    {
+      "id": "5ef5a78ad390",
+      "title": "Taiwan\u2019s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T15:45:19+00:00"
+    },
+    {
+      "id": "b593ddf1cfde",
+      "title": "Apple Music\u2019s Replay 2026 launches alongside new \u2018Replay All Time\u2019 dashboard",
+      "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T15:30:00+00:00"
+    },
+    {
+      "id": "fd29c5b33a19",
+      "title": "The best last-minute deals to grab before Cyber Monday ends",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-01T03:30:28+00:00"
+    },
+    {
+      "id": "cebebd29df37",
+      "title": "Bose\u2019s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-01T03:12:56+00:00"
+    },
+    {
+      "id": "3f39f2c9bcea",
+      "title": "These are the Switch 2 deals we\u2019d pick up before Cyber Monday closes out",
+      "url": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-01T02:46:53+00:00"
+    },
+    {
+      "id": "4dbf22084a20",
+      "title": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-01T01:00:00+00:00"
+    },
+    {
+      "id": "bbf5bbe4ab26",
+      "title": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-01T00:44:30+00:00"
+    },
+    {
+      "id": "6b0ef3f83195",
+      "title": "The 72 best last-minute Cyber Monday deals still available for $100 or less",
+      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-01T00:24:30+00:00"
+    },
+    {
+      "id": "6a845cde9949",
+      "title": "8BitDo\u2019s Ultimate 2 is a Verge-favorite controller that\u2019s rarely under $50 dollars",
+      "url": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "5b99e12f173a",
+      "title": "I love this gaming \u2018laptop,\u2019 and now that it\u2019s $500 off for Cyber Monday, you can too",
+      "url": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T23:10:39+00:00"
+    },
+    {
+      "id": "aee7a0c119df",
+      "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T23:06:28+00:00"
+    },
+    {
+      "id": "ca08b159df1d",
+      "title": "Ugreen\u2019s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+      "url": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-11-30T21:30:00+00:00"
+    },
+    {
+      "id": "54c4500a03c3",
+      "title": "Jansen's IPL retirement: PBKS co-owner wants boards to take 'greater responsibility'",
+      "url": "https://www.cricinfo.com/ci/content/story/1564850.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-01T03:17:43+00:00"
+    },
+    {
+      "id": "e804122b5876",
+      "title": "New Zealand and India play out rare 0-0 series after rain spoils last day",
+      "url": "https://www.cricinfo.com/ci/content/story/1564867.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-01T03:01:19+00:00"
+    },
+    {
+      "id": "c5ad28e434da",
+      "title": "Bangladesh look for repeat of 2022 to end winless streak",
+      "url": "https://www.cricinfo.com/ci/content/story/1564750.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-01T01:49:20+00:00"
+    },
+    {
+      "id": "98434f6c843f",
+      "title": "Stuart Law resigns as Nepal men's head coach",
+      "url": "https://www.cricinfo.com/ci/content/story/1564760.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-30T18:25:49+00:00"
+    },
+    {
+      "id": "1f741208cb9f",
+      "title": "Taide's 53-ball 88 sets up comprehensive Vidarbha win over Kerala",
+      "url": "https://www.cricinfo.com/ci/content/story/1564745.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-30T16:37:26+00:00"
+    },
+    {
+      "id": "87f57233d5bf",
+      "title": "Prasad trumps Suryakumar and Dube as Andhra hand Mumbai first defeat",
+      "url": "https://www.cricinfo.com/ci/content/story/1564766.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-30T16:37:03+00:00"
+    },
+    {
+      "id": "cb278b2ff957",
+      "title": "Chahar leads Rajasthan's demolition of Punjab",
+      "url": "https://www.cricinfo.com/ci/content/story/1564724.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-30T16:36:37+00:00"
+    },
+    {
+      "id": "012fef55fdde",
+      "title": "Litton: Bangladesh 'haven't coped' away from home in ODIs",
+      "url": "https://www.cricinfo.com/ci/content/story/1564823.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-30T16:24:15+00:00"
+    },
+    {
+      "id": "be664a361470",
+      "title": "Jitesh stars in Baroda chase after Delhi lose 7 for 14",
+      "url": "https://www.cricinfo.com/ci/content/story/1564820.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-30T14:58:48+00:00"
+    },
+    {
+      "id": "fcd2a4436786",
+      "title": "Marco Jansen retires from IPL at the age of 26",
+      "url": "https://www.cricinfo.com/ci/content/story/1564729.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-30T12:02:11+00:00"
+    },
+    {
+      "id": "22f1cc312a77",
+      "title": "Rain in Christchurch could impede India, New Zealand's push for a result",
+      "url": "https://www.cricinfo.com/ci/content/story/1564753.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-30T10:22:20+00:00"
+    },
+    {
+      "id": "b7ccb51356b2",
+      "title": "'Very scattered' - Richardson on memories of 2018 ball-tampering saga",
+      "url": "https://www.cricinfo.com/ci/content/story/1564754.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-30T10:02:37+00:00"
+    },
+    {
+      "id": "8a732026597a",
+      "title": "Can India chase down 418? 'I would say yes,' says batting coach Kotak",
+      "url": "https://www.cricinfo.com/ci/content/story/1564734.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-30T09:53:41+00:00"
+    },
+    {
+      "id": "b6cf0c34beda",
+      "title": "Rahul, Padikkal lead India's fight to keep win alive",
+      "url": "https://www.cricinfo.com/ci/content/story/1564722.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-30T09:22:00+00:00"
+    },
+    {
+      "id": "8f28b0e5d6c4",
+      "title": "Life after Lyon: Australia's spin bowling future",
+      "url": "https://www.cricinfo.com/ci/content/story/1564705.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-11-30T02:55:10+00:00"
+    },
+    {
+      "id": "2d5f35d855e6",
+      "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-30T18:08:40+00:00"
+    },
+    {
+      "id": "ae5f4649512c",
+      "title": "VAR-style manager challenges set for EFL Trophy trial",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-30T18:59:27+00:00"
+    },
+    {
+      "id": "5a037b630fde",
+      "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-30T18:28:53+00:00"
+    },
+    {
+      "id": "bbfb22a98def",
+      "title": "Why Chelsea are backing Alonso despite another difficult run",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-30T16:33:34+00:00"
+    },
+    {
+      "id": "b6fc91bbda63",
+      "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-30T20:06:34+00:00"
+    },
+    {
+      "id": "331a4ba2f23a",
+      "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-30T22:31:20+00:00"
+    },
+    {
+      "id": "24993a09a497",
+      "title": "Attempted murder investigation into Marseille violence",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-30T14:48:06+00:00"
+    },
+    {
+      "id": "eeaa7a009f37",
+      "title": "Brazil legend Neymar passes 500 career goals",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-30T08:07:46+00:00"
+    },
+    {
+      "id": "ff93d61e22b4",
+      "title": "In-form McBurnie leading 'surprise package' Hull's rise",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-30T07:37:15+00:00"
+    },
+    {
+      "id": "a1b02f593312",
+      "title": "Sutton's predictions v Radio 1 DJ Jack Saunders",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mvprw0r7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-30T13:47:22+00:00"
+    },
+    {
+      "id": "1f33da246201",
+      "title": "Arsenal and Man City play out controversy-filled draw",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T20:00:10+00:00"
+    },
+    {
+      "id": "827e92ccdc67",
+      "title": "Maddison stars in Spurs victory over 10-man Sunderland",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T20:00:07+00:00"
+    },
+    {
+      "id": "871e9eeac2b8",
+      "title": "Everton hold Liverpool in entertaining Merseyside derby",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T20:00:29+00:00"
+    },
+    {
+      "id": "df66987f515c",
+      "title": "Newcastle earn needed win against high-flying Brighton",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T19:59:57+00:00"
+    },
+    {
+      "id": "7c64351bdacd",
+      "title": "Hull hold off late Palace push for back-to-back wins",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-11-29T20:00:02+00:00"
+    }
+  ]
+}
