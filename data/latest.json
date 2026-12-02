@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T03:59:23.043258+00:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T11:54:16.250842+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-          "url": "https://github.com/QuixiAI/nvdriver",
+          "title": "Warren Buffett has died",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
           "source": "Hacker News",
-          "score": 831,
+          "score": 1905,
           "summary": null
         },
         {
-          "title": "Cryptanalytic result from Anthropic: paper title leaked",
-          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
           "source": "Hacker News",
-          "score": 535,
+          "score": 1535,
           "summary": null
         },
         {
-          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-          "url": "https://cirg.org/statements/1/?dedupe",
+          "title": "Cryptopocalypse",
+          "url": "https://www.argmin.net/p/cryptopocalypse",
           "source": "Hacker News",
-          "score": 388,
+          "score": 641,
           "summary": null
         },
         {
-          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-          "url": "https://weights-as-code.pages.dev/",
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "source": "Hacker News",
+          "score": 614,
+          "summary": null
+        },
+        {
+          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "source": "Hacker News",
+          "score": 408,
+          "summary": null
+        },
+        {
+          "title": "Goals don't work. Rely on your values",
+          "url": "https://adam.ci/train/goals-do-not-work/",
           "source": "Hacker News",
           "score": 491,
           "summary": null
         },
         {
-          "title": "Roc version 0.1.0, eight years in the making",
-          "url": "https://rtfeldman.com/roc-0.1.0",
+          "title": "ATProto's private data protocol is now in beta",
+          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
           "source": "Hacker News",
-          "score": 451,
+          "score": 342,
           "summary": null
         },
         {
-          "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
-          "url": "https://www.crowdgpt.net/",
+          "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
           "source": "Hacker News",
-          "score": 348,
-          "summary": null
-        },
-        {
-          "title": "We Must Pace the Frontier, Part 2",
-          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-          "source": "Hacker News",
-          "score": 402,
-          "summary": null
-        },
-        {
-          "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-          "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-          "source": "Hacker News",
-          "score": 332,
+          "score": 284,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Jansen's IPL retirement: PBKS co-owner wants boards to take 'greater responsibility'",
-          "url": "https://www.cricinfo.com/ci/content/story/1564850.html?ex_cid=OTC-RSS",
+          "title": "The Hundred introduces semi-finals for 2027",
+          "url": "https://www.cricinfo.com/ci/content/story/1565467.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "New Zealand and India play out rare 0-0 series after rain spoils last day",
-          "url": "https://www.cricinfo.com/ci/content/story/1564867.html?ex_cid=OTC-RSS",
+          "title": "Australia bat, bring in Owen; Rew and Tribe debut for England",
+          "url": "https://www.cricinfo.com/ci/content/story/1565426.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Bangladesh look for repeat of 2022 to end winless streak",
-          "url": "https://www.cricinfo.com/ci/content/story/1564750.html?ex_cid=OTC-RSS",
+          "title": "Rew set for debut as England look to keep Australia down",
+          "url": "https://www.cricinfo.com/ci/content/story/1564877.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Stuart Law resigns as Nepal men's head coach",
-          "url": "https://www.cricinfo.com/ci/content/story/1564760.html?ex_cid=OTC-RSS",
+          "title": "New Zealand coach confident quick bowlers will be fresh for Perth",
+          "url": "https://www.cricinfo.com/ci/content/story/1565393.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
+          "title": "Northampton sack boss Hogg after poor start",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
+          "title": "Boy, 10, removed from stadium over alleged racial abuse",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "VAR-style manager challenges set for EFL Trophy trial",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+          "title": "Premier League panel backs Yoro red despite FA overturning ban",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
+          "title": "Ex-Wales boss Coleman named Lithuania head coach",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw23jereknexo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
