@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T11:54:16.250842+00:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T15:58:19.304228+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Warren Buffett has died",
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
           "source": "Hacker News",
-          "score": 1905,
+          "score": 2559,
           "summary": null
         },
         {
-          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "title": "I wish we\u2019d stop talking about how we\u2019re going to cure cancer",
+          "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
           "source": "Hacker News",
-          "score": 1535,
+          "score": 896,
           "summary": null
         },
         {
-          "title": "Cryptopocalypse",
-          "url": "https://www.argmin.net/p/cryptopocalypse",
+          "title": "What to Make of the NSA Advisory",
+          "url": "https://words.filippo.io/nsa-advisory/",
           "source": "Hacker News",
-          "score": 641,
+          "score": 1059,
           "summary": null
         },
         {
-          "title": "Ty 1.0: Fast Python type checker and language server",
-          "url": "https://astral.sh/blog/ty-1.0",
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
           "source": "Hacker News",
-          "score": 614,
+          "score": 931,
           "summary": null
         },
         {
-          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "title": "Cloudflare will be fully post-quantum in 2027",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
           "source": "Hacker News",
-          "score": 408,
+          "score": 374,
           "summary": null
         },
         {
-          "title": "Goals don't work. Rely on your values",
-          "url": "https://adam.ci/train/goals-do-not-work/",
+          "title": "Anatomy of an AI Kill Chain",
+          "url": "https://ai-killchain.airwars.org",
           "source": "Hacker News",
-          "score": 491,
+          "score": 394,
           "summary": null
         },
         {
-          "title": "ATProto's private data protocol is now in beta",
-          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+          "title": "The end of freelance web development",
+          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
           "source": "Hacker News",
-          "score": 342,
+          "score": 585,
           "summary": null
         },
         {
-          "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+          "title": "Nvidia partners with SpaceX to launch datacenters into space",
+          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
           "source": "Hacker News",
-          "score": 284,
+          "score": 533,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "The Hundred introduces semi-finals for 2027",
-          "url": "https://www.cricinfo.com/ci/content/story/1565467.html?ex_cid=OTC-RSS",
+          "title": "'Can't just go from tournament to tournament anymore' - Kapp puts South Africa first",
+          "url": "https://www.cricinfo.com/ci/content/story/1565593.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Australia bat, bring in Owen; Rew and Tribe debut for England",
-          "url": "https://www.cricinfo.com/ci/content/story/1565426.html?ex_cid=OTC-RSS",
+          "title": "Nissanka, Hasaranga return for ODIs against India; uncapped Dinusha called up",
+          "url": "https://www.cricinfo.com/ci/content/story/1565569.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Rew set for debut as England look to keep Australia down",
-          "url": "https://www.cricinfo.com/ci/content/story/1564877.html?ex_cid=OTC-RSS",
+          "title": "Yasir: 'This is the sort of time when we need to stick together as one unit'",
+          "url": "https://www.cricinfo.com/ci/content/story/1565591.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "New Zealand coach confident quick bowlers will be fresh for Perth",
-          "url": "https://www.cricinfo.com/ci/content/story/1565393.html?ex_cid=OTC-RSS",
+          "title": "Super South Africa look to continue hot streak",
+          "url": "https://www.cricinfo.com/ci/content/story/1565549.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Northampton sack boss Hogg after poor start",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo?at_medium=RSS&at_campaign=rss",
+          "title": "From plastic pitch to PSG - Askou's transformational year",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqy7rnmxn014o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Boy, 10, removed from stadium over alleged racial abuse",
-          "url": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
+          "title": "Lamine Yamal out for a month with hamstring injury",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jg8dymdko?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Premier League panel backs Yoro red despite FA overturning ban",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
+          "title": "\u00a365 for seven matches - Women's World Cup praised for not pricing out fans",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx29pk5nplvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Ex-Wales boss Coleman named Lithuania head coach",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw23jereknexo?at_medium=RSS&at_campaign=rss",
+          "title": "Kilmarnock sack manager McCann - reaction, analysis & have your say",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
