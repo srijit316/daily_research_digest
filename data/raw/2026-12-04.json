@@ -1,0 +1,772 @@
+{
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-04T21:34:03.923817+00:00",
+  "item_count": 85,
+  "items": [
+    {
+      "id": "28b623dd60bf",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 587,
+      "published_at": "2026-12-04T16:00:11+00:00"
+    },
+    {
+      "id": "977b13d55e77",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 190,
+      "published_at": "2026-12-04T18:03:19+00:00"
+    },
+    {
+      "id": "d5621efc9913",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 142,
+      "published_at": "2026-12-04T17:56:12+00:00"
+    },
+    {
+      "id": "f4d0cf5080bc",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 276,
+      "published_at": "2026-12-04T15:44:29+00:00"
+    },
+    {
+      "id": "feb46bcae423",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 209,
+      "published_at": "2026-12-04T17:48:54+00:00"
+    },
+    {
+      "id": "c92c9aa6930d",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 107,
+      "published_at": "2026-12-04T18:12:51+00:00"
+    },
+    {
+      "id": "ed911eca189b",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 61,
+      "published_at": "2026-12-04T19:32:35+00:00"
+    },
+    {
+      "id": "1a7d0172129d",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 51,
+      "published_at": "2026-12-04T19:33:25+00:00"
+    },
+    {
+      "id": "0da5c318e73d",
+      "title": "Open Source Volumetric Capture",
+      "url": "https://ritmps.github.io/chumps/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 62,
+      "published_at": "2026-12-04T18:01:59+00:00"
+    },
+    {
+      "id": "a934b42736bf",
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 86,
+      "published_at": "2026-12-04T18:28:08+00:00"
+    },
+    {
+      "id": "e1d8ee8439b6",
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 131,
+      "published_at": "2026-12-04T16:47:29+00:00"
+    },
+    {
+      "id": "f199246e9990",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 380,
+      "published_at": "2026-12-04T07:24:44+00:00"
+    },
+    {
+      "id": "fbd1252b924c",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 147,
+      "published_at": "2026-12-04T15:12:21+00:00"
+    },
+    {
+      "id": "8a932c0e64dc",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 263,
+      "published_at": "2026-12-04T09:34:13+00:00"
+    },
+    {
+      "id": "c6c65620594d",
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 273,
+      "published_at": "2026-12-04T11:50:20+00:00"
+    },
+    {
+      "id": "783244f6f097",
+      "title": "Icewind Dale",
+      "url": "https://www.filfre.net/2026/12/icewind-dale/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 137,
+      "published_at": "2026-12-04T17:08:25+00:00"
+    },
+    {
+      "id": "d004d5b27e17",
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 92,
+      "published_at": "2026-12-04T16:33:53+00:00"
+    },
+    {
+      "id": "13935a87102c",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 167,
+      "published_at": "2026-12-04T16:03:19+00:00"
+    },
+    {
+      "id": "7bbc121f86a6",
+      "title": "Hafenbaron \u2013 an economic simulation in the style of 'Ports of Call'",
+      "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 16,
+      "published_at": "2026-12-04T19:23:31+00:00"
+    },
+    {
+      "id": "145f49263ea4",
+      "title": "Who Is Accountable for the Acts of AI Systems?",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 18,
+      "published_at": "2026-12-04T19:20:57+00:00"
+    },
+    {
+      "id": "7dc5810cf054",
+      "title": "HN Jobs Trends",
+      "url": "https://hnjobs.mathieularose.com/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 247,
+      "published_at": "2026-12-04T15:57:57+00:00"
+    },
+    {
+      "id": "aee9a77e6c0c",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 323,
+      "published_at": "2026-12-04T09:15:31+00:00"
+    },
+    {
+      "id": "2ddac74fa201",
+      "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+      "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 42,
+      "published_at": "2026-12-04T17:31:39+00:00"
+    },
+    {
+      "id": "8cea213a3eed",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 583,
+      "published_at": "2026-12-04T12:37:52+00:00"
+    },
+    {
+      "id": "9cef87e0fc90",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 478,
+      "published_at": "2026-12-04T05:16:56+00:00"
+    },
+    {
+      "id": "674bdc360ecb",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 3,
+      "published_at": "2026-12-04T20:58:12+00:00"
+    },
+    {
+      "id": "cc8fda8b3cd1",
+      "title": "Show HN: Plastic disk force chain simulator",
+      "url": "https://forcechains.jkool.dev/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 11,
+      "published_at": "2026-12-04T19:15:57+00:00"
+    },
+    {
+      "id": "0f23977655c8",
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 409,
+      "published_at": "2026-12-04T07:29:18+00:00"
+    },
+    {
+      "id": "89df08a5f6c2",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 519,
+      "published_at": "2026-12-04T13:35:38+00:00"
+    },
+    {
+      "id": "a0ceeafa65fa",
+      "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+      "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 85,
+      "published_at": "2026-12-03T15:11:15+00:00"
+    },
+    {
+      "id": "a37aed59ac67",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T21:02:42+00:00"
+    },
+    {
+      "id": "ec2a15698833",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T20:51:06+00:00"
+    },
+    {
+      "id": "b8ef15878878",
+      "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T18:52:15+00:00"
+    },
+    {
+      "id": "41af71c3c5c6",
+      "title": "No, Amazon didn\u2019t lay off Goodreads\u2019 entire engineering team (just some of them)",
+      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T14:29:53+00:00"
+    },
+    {
+      "id": "9a6133f4ec3e",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T14:14:01+00:00"
+    },
+    {
+      "id": "dfd920e06629",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T13:00:00+00:00"
+    },
+    {
+      "id": "4b0e4bb5bd06",
+      "title": "A former textile factory in Lithuania aims to become Europe\u2019s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T08:50:43+00:00"
+    },
+    {
+      "id": "b7f74c27be38",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T00:38:56+00:00"
+    },
+    {
+      "id": "8b6fa013cae6",
+      "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T00:35:52+00:00"
+    },
+    {
+      "id": "65c68bfa98c8",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T00:14:12+00:00"
+    },
+    {
+      "id": "7bf895e2113e",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-03T23:49:46+00:00"
+    },
+    {
+      "id": "58f63f616bb0",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-03T22:46:02+00:00"
+    },
+    {
+      "id": "7b3f4e64074c",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-03T22:22:38+00:00"
+    },
+    {
+      "id": "abda87fd795a",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-03T22:10:01+00:00"
+    },
+    {
+      "id": "9142c71d3a1f",
+      "title": "Tesla and SpaceX aren\u2019t merging yet: \u2018We cannot guarantee that we will\u2019",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-03T21:58:21+00:00"
+    },
+    {
+      "id": "89d2a35976f4",
+      "title": "The Verge\u2019s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T19:27:07+00:00"
+    },
+    {
+      "id": "4e02ed2490cf",
+      "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T18:45:03+00:00"
+    },
+    {
+      "id": "7883b7df236b",
+      "title": "Apple\u2019s latest entry-level AirPods are on sale for just $99 today",
+      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T17:53:03+00:00"
+    },
+    {
+      "id": "b3b3c9618e2f",
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T16:00:12+00:00"
+    },
+    {
+      "id": "9ddae4b85f3a",
+      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+      "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T16:00:00+00:00"
+    },
+    {
+      "id": "e6e5063bc333",
+      "title": "Jensen Huang\u2019s testimony does not compute",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T15:03:43+00:00"
+    },
+    {
+      "id": "dfd832859d79",
+      "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+      "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T15:01:58+00:00"
+    },
+    {
+      "id": "867a899a5f85",
+      "title": "The Kindle is finally a great gadget",
+      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T14:00:00+00:00"
+    },
+    {
+      "id": "3acae8b22898",
+      "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T13:57:34+00:00"
+    },
+    {
+      "id": "00c98b283c43",
+      "title": "Valve\u2019s canceled indie showcase has left some developers scrambling",
+      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T13:00:00+00:00"
+    },
+    {
+      "id": "5bc7d75d53f6",
+      "title": "Quaid-e-Azam Silver League final abandoned due to Lahore smog",
+      "url": "https://www.cricinfo.com/ci/content/story/1565689.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T21:13:27+00:00"
+    },
+    {
+      "id": "1285d910e71d",
+      "title": "Pretorius, Stubbs blow Bangladesh away in windy Gqeberha",
+      "url": "https://www.cricinfo.com/ci/content/story/1565674.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T20:04:10+00:00"
+    },
+    {
+      "id": "6ceaca5d1a4e",
+      "title": "Shoriful Islam set to be ruled out of the South Africa ODI series",
+      "url": "https://www.cricinfo.com/ci/content/story/1565682.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T18:03:35+00:00"
+    },
+    {
+      "id": "55862ae8f3f8",
+      "title": "Smog nearly wipes out second day of Quaid-e-Azam Trophy Silver League final",
+      "url": "https://www.cricinfo.com/ci/content/story/1565677.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T17:38:03+00:00"
+    },
+    {
+      "id": "5f3740649e98",
+      "title": "India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs",
+      "url": "https://www.cricinfo.com/ci/content/story/1565639.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T17:04:10+00:00"
+    },
+    {
+      "id": "6e84a51329a5",
+      "title": "Aliss Al Islam suspended for illegal bowling action",
+      "url": "https://www.cricinfo.com/ci/content/story/1565678.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T16:55:55+00:00"
+    },
+    {
+      "id": "cfde29d9308e",
+      "title": "Women's Test between South Africa and India in Gqeberha to have DRS",
+      "url": "https://www.cricinfo.com/ci/content/story/1565654.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T16:05:25+00:00"
+    },
+    {
+      "id": "7df929a48223",
+      "title": "Trott to take over as Bangladesh coach after South Africa tour",
+      "url": "https://www.cricinfo.com/ci/content/story/1565649.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T15:39:13+00:00"
+    },
+    {
+      "id": "e8a8c6adce25",
+      "title": "ECB to block NOCs for inaugural Afghanistan Premier League",
+      "url": "https://www.cricinfo.com/ci/content/story/1565645.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T14:52:37+00:00"
+    },
+    {
+      "id": "35deb8c70d52",
+      "title": "Bangladesh bowl, South Africa make three changes in windy Gqeberha",
+      "url": "https://www.cricinfo.com/ci/content/story/1565634.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T12:25:34+00:00"
+    },
+    {
+      "id": "529b05395dba",
+      "title": "SA recall Pretorius, Bedingham for England Tests; Bavuma, Ngidi also back",
+      "url": "https://www.cricinfo.com/ci/content/story/1565627.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T10:34:29+00:00"
+    },
+    {
+      "id": "d28c7cd22268",
+      "title": "Webster unable to build on start as tight contest unfolds",
+      "url": "https://www.cricinfo.com/ci/content/story/1565609.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T09:51:01+00:00"
+    },
+    {
+      "id": "d8c7d53fbedc",
+      "title": "Labuschagne left fuming by dismissal as lean run continues",
+      "url": "https://www.cricinfo.com/ci/content/story/1565608.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T09:31:10+00:00"
+    },
+    {
+      "id": "f6a571b9818f",
+      "title": "Bancroft tons up amid absorbing battle with Lyon",
+      "url": "https://www.cricinfo.com/ci/content/story/1565613.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T09:27:57+00:00"
+    },
+    {
+      "id": "a1cddd9a898e",
+      "title": "Mayank Yadav sidelined for weeks after another injury",
+      "url": "https://www.cricinfo.com/ci/content/story/1565623.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T07:05:06+00:00"
+    },
+    {
+      "id": "67fb774eac4f",
+      "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T15:14:51+00:00"
+    },
+    {
+      "id": "0c6db72c4170",
+      "title": "Fans will start to trust me when Man Utd win games - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T18:49:00+00:00"
+    },
+    {
+      "id": "c373fb653c37",
+      "title": "England unthinkable without 150-cap Bronze",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T13:37:14+00:00"
+    },
+    {
+      "id": "9c6fda325a03",
+      "title": "'No plans' to loan out teenager Dowman - Arteta",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T16:00:12+00:00"
+    },
+    {
+      "id": "14be5c4a1b5e",
+      "title": "The quickest FA Cup goal that will never be watched again",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T06:35:58+00:00"
+    },
+    {
+      "id": "003cb4605e98",
+      "title": "Wales ready to deliver in World Cup play-off",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T16:19:28+00:00"
+    },
+    {
+      "id": "4fb15854928d",
+      "title": "No Italian scorer in Serie A - a quirk or a warning?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T16:26:00+00:00"
+    },
+    {
+      "id": "76b61ca01024",
+      "title": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T15:37:59+00:00"
+    },
+    {
+      "id": "0da3a7203175",
+      "title": "Who is talking rubbish? Sutton's predictions v Count Binface",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-03T22:53:08+00:00"
+    },
+    {
+      "id": "9019bcc8daa0",
+      "title": "Bristol Rovers appoint Evatt as boss",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T20:48:21+00:00"
+    },
+    {
+      "id": "44245ea08419",
+      "title": "Two WSL players apologise for racist language",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T11:39:33+00:00"
+    },
+    {
+      "id": "7da1e38134f9",
+      "title": "Time to bring in Bournemouth players? FPL gameweek 14 dilemmas",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T14:58:17+00:00"
+    },
+    {
+      "id": "cc5021fa535e",
+      "title": "What to expect in three-way Scottish title race this weekend",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3vg2n1p5725o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T13:33:18+00:00"
+    },
+    {
+      "id": "ce5b95038936",
+      "title": "How Brighton-style data helped Swans hire new boss",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-04T15:26:14+00:00"
+    },
+    {
+      "id": "b350989eea63",
+      "title": "Bergvall rescues a point for Spurs against Fulham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-03T22:34:40+00:00"
+    }
+  ]
+}
