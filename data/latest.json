@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T21:34:09.606076+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T21:23:36.559763+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "url": "https://an.dywa.ng/ecc.html",
+          "title": "Your Attention Costs $100k",
+          "url": "https://tornikeo.com/your-attention-costs-100k/",
+          "source": "Hacker News",
+          "score": 935,
+          "summary": null
+        },
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
           "source": "Hacker News",
           "score": 587,
           "summary": null
         },
         {
-          "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-          "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+          "title": "Google Play Integrity locks out alternative operating systems",
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
           "source": "Hacker News",
-          "score": 583,
+          "score": 731,
           "summary": null
         },
         {
-          "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+          "title": "California to require businesses to provide customers with human support",
+          "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
           "source": "Hacker News",
-          "score": 519,
+          "score": 601,
           "summary": null
         },
         {
-          "title": "Keeping HTTPS Connections Safe in Chrome",
-          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
           "source": "Hacker News",
-          "score": 478,
+          "score": 466,
           "summary": null
         },
         {
-          "title": "Avoiding embarrassment is getting expensive",
-          "url": "https://tornikeo.com/avoiding-embarrassment/",
+          "title": "FreeHand",
+          "url": "https://microsoft.github.io/FreeHand/",
           "source": "Hacker News",
-          "score": 409,
+          "score": 332,
           "summary": null
         },
         {
-          "title": "Intellectual Debt After Generative AI",
-          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/",
           "source": "Hacker News",
-          "score": 380,
+          "score": 227,
           "summary": null
         },
         {
-          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-          "url": "https://cleanyour.tv",
+          "title": "Website where an animated cat generates your password",
+          "url": "https://www.catpassword.com",
           "source": "Hacker News",
-          "score": 276,
-          "summary": null
-        },
-        {
-          "title": "How I almost found the eMudhra d=4 Private Key",
-          "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-          "source": "Hacker News",
-          "score": 323,
+          "score": 204,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Quaid-e-Azam Silver League final abandoned due to Lahore smog",
-          "url": "https://www.cricinfo.com/ci/content/story/1565689.html?ex_cid=OTC-RSS",
+          "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
+          "url": "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Pretorius, Stubbs blow Bangladesh away in windy Gqeberha",
-          "url": "https://www.cricinfo.com/ci/content/story/1565674.html?ex_cid=OTC-RSS",
+          "title": "Weatherald makes it four tons in six innings ahead of Test decision",
+          "url": "https://www.cricinfo.com/ci/content/story/1565705.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Shoriful Islam set to be ruled out of the South Africa ODI series",
-          "url": "https://www.cricinfo.com/ci/content/story/1565682.html?ex_cid=OTC-RSS",
+          "title": "Gardner brilliance ends Sixers' title drought in dramatic final",
+          "url": "https://www.cricinfo.com/ci/content/story/1565754.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Smog nearly wipes out second day of Quaid-e-Azam Trophy Silver League final",
-          "url": "https://www.cricinfo.com/ci/content/story/1565677.html?ex_cid=OTC-RSS",
+          "title": "PBKS set to trade Shedge to Gujarat Titans for Gurnoor Brar",
+          "url": "https://www.cricinfo.com/ci/content/story/1565743.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Bristol Rovers appoint Evatt as boss",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+          "title": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Fans will start to trust me when Man Utd win games - Pochettino",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
+          "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "No Italian scorer in Serie A - a quirk or a warning?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
+          "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Wales ready to deliver in World Cup play-off",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
+          "title": "Leicester put five past non-league Dover to reach third round",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null

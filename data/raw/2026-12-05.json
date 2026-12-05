@@ -1,0 +1,718 @@
+{
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-05T21:23:26.206812+00:00",
+  "item_count": 79,
+  "items": [
+    {
+      "id": "e60e38ec0b08",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 587,
+      "published_at": "2026-12-05T17:22:31+00:00"
+    },
+    {
+      "id": "e92f17161892",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 53,
+      "published_at": "2026-12-05T20:43:01+00:00"
+    },
+    {
+      "id": "063580fd709b",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 86,
+      "published_at": "2026-12-05T19:12:56+00:00"
+    },
+    {
+      "id": "6fb3a0fe553a",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 466,
+      "published_at": "2026-12-05T12:51:07+00:00"
+    },
+    {
+      "id": "9de5b8e68768",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 227,
+      "published_at": "2026-12-05T15:38:36+00:00"
+    },
+    {
+      "id": "82592450e9ba",
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 99,
+      "published_at": "2026-12-05T17:37:21+00:00"
+    },
+    {
+      "id": "0994248539d0",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 731,
+      "published_at": "2026-12-05T06:44:19+00:00"
+    },
+    {
+      "id": "0ff6fe705a29",
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 181,
+      "published_at": "2026-12-05T13:19:55+00:00"
+    },
+    {
+      "id": "1455379c26d3",
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "url": "https://rlvrbook.com/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 88,
+      "published_at": "2026-12-05T14:18:04+00:00"
+    },
+    {
+      "id": "efc461748eb8",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 82,
+      "published_at": "2026-12-05T14:23:49+00:00"
+    },
+    {
+      "id": "4b60ea51a865",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 108,
+      "published_at": "2026-12-05T12:37:21+00:00"
+    },
+    {
+      "id": "ea3ead4e6420",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 70,
+      "published_at": "2026-12-05T13:36:57+00:00"
+    },
+    {
+      "id": "fde640dfb22c",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 97,
+      "published_at": "2026-12-05T13:06:08+00:00"
+    },
+    {
+      "id": "91eb38beb508",
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://ibexlang.org/polars.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 15,
+      "published_at": "2026-12-05T18:37:56+00:00"
+    },
+    {
+      "id": "fe22f5ee66ee",
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 143,
+      "published_at": "2026-12-05T17:09:04+00:00"
+    },
+    {
+      "id": "61a3fec9e200",
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 332,
+      "published_at": "2026-12-05T05:29:40+00:00"
+    },
+    {
+      "id": "97932e8d3a49",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "url": "https://github.com/microtun/microtun-boot",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 73,
+      "published_at": "2026-12-05T12:50:49+00:00"
+    },
+    {
+      "id": "490e1485cd02",
+      "title": "A growing number of heists target cargoes of kit for data centres",
+      "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 44,
+      "published_at": "2026-12-05T13:46:02+00:00"
+    },
+    {
+      "id": "0be79c41bea7",
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 7,
+      "published_at": "2026-12-05T19:30:07+00:00"
+    },
+    {
+      "id": "97b75efaaf2a",
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 935,
+      "published_at": "2026-12-05T10:41:53+00:00"
+    },
+    {
+      "id": "a8c9b48d842c",
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 60,
+      "published_at": "2026-12-05T14:00:02+00:00"
+    },
+    {
+      "id": "4664779bd9a6",
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 601,
+      "published_at": "2026-12-05T08:00:58+00:00"
+    },
+    {
+      "id": "749f30f38ebf",
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 143,
+      "published_at": "2026-12-05T14:34:08+00:00"
+    },
+    {
+      "id": "ab5ccaf6ca78",
+      "title": "Website where an animated cat generates your password",
+      "url": "https://www.catpassword.com",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 204,
+      "published_at": "2026-12-05T13:49:49+00:00"
+    },
+    {
+      "id": "03ab832ce195",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T20:22:40+00:00"
+    },
+    {
+      "id": "ad0bab3d154f",
+      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T18:51:03+00:00"
+    },
+    {
+      "id": "601ea175c07c",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T17:00:00+00:00"
+    },
+    {
+      "id": "8925283b2a21",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T16:45:11+00:00"
+    },
+    {
+      "id": "f2f0fc4c3414",
+      "title": "Pebble\u2019s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T16:15:00+00:00"
+    },
+    {
+      "id": "6837082ad86e",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T15:18:36+00:00"
+    },
+    {
+      "id": "b60826091ad0",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T01:29:08+00:00"
+    },
+    {
+      "id": "dde2fffd59d4",
+      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T00:14:47+00:00"
+    },
+    {
+      "id": "82746d557295",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T22:22:13+00:00"
+    },
+    {
+      "id": "0e8759300aa8",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T22:07:35+00:00"
+    },
+    {
+      "id": "a37aed59ac67",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T21:02:42+00:00"
+    },
+    {
+      "id": "ec2a15698833",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T20:51:06+00:00"
+    },
+    {
+      "id": "b8ef15878878",
+      "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T18:52:15+00:00"
+    },
+    {
+      "id": "41af71c3c5c6",
+      "title": "No, Amazon didn\u2019t lay off Goodreads\u2019 entire engineering team (just some of them)",
+      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T14:29:53+00:00"
+    },
+    {
+      "id": "9a6133f4ec3e",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T14:14:01+00:00"
+    },
+    {
+      "id": "69cd96645768",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T20:55:57+00:00"
+    },
+    {
+      "id": "522bd8ee1c33",
+      "title": "Fortnite launches its \u2018next era\u2019 with a new way to play",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T20:33:04+00:00"
+    },
+    {
+      "id": "aa094c677227",
+      "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T19:49:32+00:00"
+    },
+    {
+      "id": "4fa12ebb52f0",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels \u2018gross\u2019 about how much he relies on Google",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T16:00:00+00:00"
+    },
+    {
+      "id": "169b2362f1e2",
+      "title": "Hallmark\u2019s PlayStation ornament is a great console replica for just $20",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T15:58:00+00:00"
+    },
+    {
+      "id": "84099a80f39a",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T15:00:00+00:00"
+    },
+    {
+      "id": "70c809c48ec1",
+      "title": "Solitaire is having a moment",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T13:00:00+00:00"
+    },
+    {
+      "id": "bc4948da7c35",
+      "title": "A great new app for saving almost anything",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T13:00:00+00:00"
+    },
+    {
+      "id": "175b0aa52e14",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T23:32:35+00:00"
+    },
+    {
+      "id": "558c594cb6d2",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-04T22:57:28+00:00"
+    },
+    {
+      "id": "cadcd89144f7",
+      "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
+      "url": "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T17:53:12+00:00"
+    },
+    {
+      "id": "5dcb06f63d88",
+      "title": "Weatherald makes it four tons in six innings ahead of Test decision",
+      "url": "https://www.cricinfo.com/ci/content/story/1565705.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T14:02:39+00:00"
+    },
+    {
+      "id": "4209963a824a",
+      "title": "Gardner brilliance ends Sixers' title drought in dramatic final",
+      "url": "https://www.cricinfo.com/ci/content/story/1565754.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T13:39:13+00:00"
+    },
+    {
+      "id": "bda173d89902",
+      "title": "PBKS set to trade Shedge to Gujarat Titans for Gurnoor Brar",
+      "url": "https://www.cricinfo.com/ci/content/story/1565743.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T12:52:10+00:00"
+    },
+    {
+      "id": "723aea19112f",
+      "title": "Lyon takes five in push for India but Elliott stars to put WA in control",
+      "url": "https://www.cricinfo.com/ci/content/story/1565703.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T07:47:10+00:00"
+    },
+    {
+      "id": "aa2142f0d4d2",
+      "title": "Murphy stars as Victoria surge to innings victory",
+      "url": "https://www.cricinfo.com/ci/content/story/1565704.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T07:22:49+00:00"
+    },
+    {
+      "id": "6747a0803847",
+      "title": "Australia's selections for New Zealand make sense, but not all have done",
+      "url": "https://www.cricinfo.com/ci/content/story/1565630.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T06:48:24+00:00"
+    },
+    {
+      "id": "324fcf881d22",
+      "title": "Samarawickrama replaces Athapaththu as Sri Lanka white-ball captain",
+      "url": "https://www.cricinfo.com/ci/content/story/1565715.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T06:33:42+00:00"
+    },
+    {
+      "id": "ccf2ce114123",
+      "title": "'A coach won't take our catches': Shanto rues fielding lapses",
+      "url": "https://www.cricinfo.com/ci/content/story/1565713.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T06:01:36+00:00"
+    },
+    {
+      "id": "9ed6d4b79872",
+      "title": "McDonald: Bancroft's relationship with Cummins won't affect Test selection",
+      "url": "https://www.cricinfo.com/ci/content/story/1565710.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T04:05:11+00:00"
+    },
+    {
+      "id": "5bc7d75d53f6",
+      "title": "Quaid-e-Azam Silver League final abandoned due to Lahore smog",
+      "url": "https://www.cricinfo.com/ci/content/story/1565689.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T06:33:40+00:00"
+    },
+    {
+      "id": "e8a8c6adce25",
+      "title": "ECB to block NOCs for inaugural Afghanistan Premier League",
+      "url": "https://www.cricinfo.com/ci/content/story/1565645.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T21:38:25+00:00"
+    },
+    {
+      "id": "1285d910e71d",
+      "title": "Pretorius, Stubbs blow Bangladesh away in windy Gqeberha",
+      "url": "https://www.cricinfo.com/ci/content/story/1565674.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T20:04:10+00:00"
+    },
+    {
+      "id": "6ceaca5d1a4e",
+      "title": "Shoriful Islam set to be ruled out of the South Africa ODI series",
+      "url": "https://www.cricinfo.com/ci/content/story/1565682.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T18:03:35+00:00"
+    },
+    {
+      "id": "55862ae8f3f8",
+      "title": "Smog nearly wipes out second day of Quaid-e-Azam Trophy Silver League final",
+      "url": "https://www.cricinfo.com/ci/content/story/1565677.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-04T17:38:03+00:00"
+    },
+    {
+      "id": "4b7acc66e52a",
+      "title": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T20:45:30+00:00"
+    },
+    {
+      "id": "48df50ac26ad",
+      "title": "Wiegman building England 2.0 as World Cup beckons",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T19:31:15+00:00"
+    },
+    {
+      "id": "f6e0002225af",
+      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T19:27:35+00:00"
+    },
+    {
+      "id": "fc5bd33fe486",
+      "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T20:32:02+00:00"
+    },
+    {
+      "id": "74a88d9971a0",
+      "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T20:17:11+00:00"
+    },
+    {
+      "id": "d4f686e39142",
+      "title": "Leicester put five past non-league Dover to reach third round",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T20:10:12+00:00"
+    },
+    {
+      "id": "af2c5dcdbcc8",
+      "title": "York put six past Carlisle to reach third round",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T18:31:23+00:00"
+    },
+    {
+      "id": "a2a2658082e7",
+      "title": "Grimsby score stoppage-time winner to beat Oldham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm742wp33013o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T18:34:42+00:00"
+    },
+    {
+      "id": "2a1dbd91cf19",
+      "title": "Pochettino credits players after 'tough' day",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T19:40:41+00:00"
+    },
+    {
+      "id": "bd8efd92d00c",
+      "title": "Exeter upset League One Stevenage to reach FA Cup third round",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwdd1g8639n1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T17:21:00+00:00"
+    },
+    {
+      "id": "124abf92b923",
+      "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T16:36:06+00:00"
+    },
+    {
+      "id": "7dc47e9a838a",
+      "title": "Frank stunned as Palace suffer late heartbreak twice in four days",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T18:48:04+00:00"
+    },
+    {
+      "id": "0fcf24311b9b",
+      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T16:39:43+00:00"
+    },
+    {
+      "id": "1ba82a23010c",
+      "title": "Former Stockport County player Stokes  hits double to send Reading through",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T17:30:38+00:00"
+    },
+    {
+      "id": "7376293e679f",
+      "title": "Sang strikes twice in Shrewsbury comeback win against Burton",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm702lpew3dro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-05T18:10:15+00:00"
+    }
+  ]
+}
