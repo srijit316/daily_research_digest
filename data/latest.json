@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T21:23:36.559763+00:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T21:24:24.861156+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Your Attention Costs $100k",
-          "url": "https://tornikeo.com/your-attention-costs-100k/",
+          "title": "Making open-source models reliable research assistants for mathematicians",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
           "source": "Hacker News",
-          "score": 935,
+          "score": 635,
           "summary": null
         },
         {
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "title": "LLM UI Smells and How to Avoid Them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
           "source": "Hacker News",
-          "score": 587,
+          "score": 498,
           "summary": null
         },
         {
-          "title": "Google Play Integrity locks out alternative operating systems",
-          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+          "title": "Local models are good enough now",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
           "source": "Hacker News",
-          "score": 731,
+          "score": 440,
           "summary": null
         },
         {
-          "title": "California to require businesses to provide customers with human support",
-          "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
           "source": "Hacker News",
-          "score": 601,
+          "score": 510,
           "summary": null
         },
         {
-          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+          "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
           "source": "Hacker News",
-          "score": 466,
+          "score": 322,
           "summary": null
         },
         {
-          "title": "FreeHand",
-          "url": "https://microsoft.github.io/FreeHand/",
+          "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
           "source": "Hacker News",
-          "score": 332,
+          "score": 295,
           "summary": null
         },
         {
-          "title": "Mistral Vibe: The coding agent for chonky codebases",
-          "url": "https://mistral.ai/products/vibe/",
+          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
           "source": "Hacker News",
-          "score": 227,
+          "score": 387,
           "summary": null
         },
         {
-          "title": "Website where an animated cat generates your password",
-          "url": "https://www.catpassword.com",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
           "source": "Hacker News",
-          "score": 204,
+          "score": 392,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
-          "url": "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS",
+          "title": "Deflated Bangladesh desperate to get on the board",
+          "url": "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Weatherald makes it four tons in six innings ahead of Test decision",
-          "url": "https://www.cricinfo.com/ci/content/story/1565705.html?ex_cid=OTC-RSS",
+          "title": "Safvan, Salam power Baroda to third Syed Mushtaq Ali Trophy title",
+          "url": "https://www.cricinfo.com/ci/content/story/1565893.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Gardner brilliance ends Sixers' title drought in dramatic final",
-          "url": "https://www.cricinfo.com/ci/content/story/1565754.html?ex_cid=OTC-RSS",
+          "title": "BCB cancels nine Bangladesh players' NOCs for Super 90 League",
+          "url": "https://www.cricinfo.com/ci/content/story/1565887.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "PBKS set to trade Shedge to Gujarat Titans for Gurnoor Brar",
-          "url": "https://www.cricinfo.com/ci/content/story/1565743.html?ex_cid=OTC-RSS",
+          "title": "Devine, Burns retire from the WBBL",
+          "url": "https://www.cricinfo.com/ci/content/story/1565881.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
+          "title": "Hibs & Rangers ready for dry run before Hampden final",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
+          "title": "Watch: Bundesliga highlights",
+          "url": "https://www.bbc.co.uk/iplayer/episode/l00594sr?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
+          "title": "Hulme penalty earns Sunderland Tyne-Wear derby victory",
+          "url": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Leicester put five past non-league Dover to reach third round",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
+          "title": "Fulham twice come from behind to draw with Everton",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
@@ -137,7 +137,36 @@
     {
       "category": "nba",
       "title": "NBA",
-      "items": []
+      "items": [
+        {
+          "title": "NBA Cup: Quarterfinal takeaways, updates and more",
+          "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Klay Thompson's impressive journey up the NBA's 3-point list",
+          "url": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Tatum, rounding into form, takes 'big step' in Celtics' NBA Cup win",
+          "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
+          "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        }
+      ]
     }
   ]
 }

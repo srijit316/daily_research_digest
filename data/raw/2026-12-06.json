@@ -1,0 +1,772 @@
+{
+  "date": "2026-12-06",
+  "fetched_at": "2026-12-06T21:24:14.299530+00:00",
+  "item_count": 85,
+  "items": [
+    {
+      "id": "f2d94beae2b6",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 635,
+      "published_at": "2026-12-06T16:04:41+00:00"
+    },
+    {
+      "id": "6fab362a94cc",
+      "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 295,
+      "published_at": "2026-12-06T16:20:37+00:00"
+    },
+    {
+      "id": "0d84139e1919",
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 147,
+      "published_at": "2026-12-06T17:44:04+00:00"
+    },
+    {
+      "id": "9365393c5cb8",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 89,
+      "published_at": "2026-12-06T20:21:36+00:00"
+    },
+    {
+      "id": "4b3fac51bd36",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 18,
+      "published_at": "2026-12-06T20:02:17+00:00"
+    },
+    {
+      "id": "889cf8bf0a04",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 187,
+      "published_at": "2026-12-06T14:28:54+00:00"
+    },
+    {
+      "id": "ee15c5b8f713",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 498,
+      "published_at": "2026-12-06T13:36:11+00:00"
+    },
+    {
+      "id": "1d03317a9339",
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 60,
+      "published_at": "2026-12-06T16:38:31+00:00"
+    },
+    {
+      "id": "cc1f9018dde7",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 68,
+      "published_at": "2026-12-06T17:08:35+00:00"
+    },
+    {
+      "id": "35a245119986",
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 22,
+      "published_at": "2026-12-06T18:38:33+00:00"
+    },
+    {
+      "id": "b80fe27342d8",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 46,
+      "published_at": "2026-12-06T16:35:19+00:00"
+    },
+    {
+      "id": "5995cf01a403",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 387,
+      "published_at": "2026-12-06T05:37:18+00:00"
+    },
+    {
+      "id": "a7a4aabf90b2",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 392,
+      "published_at": "2026-12-06T04:03:56+00:00"
+    },
+    {
+      "id": "87d1cf356f2b",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 322,
+      "published_at": "2026-12-06T14:46:23+00:00"
+    },
+    {
+      "id": "59391ecc1c09",
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 440,
+      "published_at": "2026-12-06T12:32:50+00:00"
+    },
+    {
+      "id": "d3b2ccd359cb",
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 38,
+      "published_at": "2026-12-06T20:48:15+00:00"
+    },
+    {
+      "id": "a95398b28961",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 318,
+      "published_at": "2026-12-06T02:14:12+00:00"
+    },
+    {
+      "id": "2fd1b547f226",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 21,
+      "published_at": "2026-12-06T20:29:13+00:00"
+    },
+    {
+      "id": "096e562cfe0f",
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 191,
+      "published_at": "2026-12-06T06:49:14+00:00"
+    },
+    {
+      "id": "98cd7671b794",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 280,
+      "published_at": "2026-12-06T07:53:47+00:00"
+    },
+    {
+      "id": "ed059d0987ae",
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 96,
+      "published_at": "2026-12-06T16:32:32+00:00"
+    },
+    {
+      "id": "25ccf90f4c6e",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 510,
+      "published_at": "2026-12-06T00:06:28+00:00"
+    },
+    {
+      "id": "1280a6591c24",
+      "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-06T21:03:40+00:00"
+    },
+    {
+      "id": "ab3860f6a0d5",
+      "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-06T20:29:22+00:00"
+    },
+    {
+      "id": "f59df39c0dc9",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai\u2019s role in scaling robotaxis",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-06T17:05:00+00:00"
+    },
+    {
+      "id": "e6b718ed3859",
+      "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-06T16:32:36+00:00"
+    },
+    {
+      "id": "0751495b12c9",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-06T16:00:00+00:00"
+    },
+    {
+      "id": "03ab832ce195",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T20:22:40+00:00"
+    },
+    {
+      "id": "ad0bab3d154f",
+      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T18:51:03+00:00"
+    },
+    {
+      "id": "601ea175c07c",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T17:00:00+00:00"
+    },
+    {
+      "id": "8925283b2a21",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T16:45:11+00:00"
+    },
+    {
+      "id": "f2f0fc4c3414",
+      "title": "Pebble\u2019s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T16:15:00+00:00"
+    },
+    {
+      "id": "6837082ad86e",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T15:18:36+00:00"
+    },
+    {
+      "id": "de9e873ad996",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-06T19:11:59+00:00"
+    },
+    {
+      "id": "356d99c3a25b",
+      "title": "The uncredited father of the CD has died",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-06T18:25:27+00:00"
+    },
+    {
+      "id": "59c6f2f7c7df",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-06T16:21:15+00:00"
+    },
+    {
+      "id": "b68409c2c496",
+      "title": "Framework\u2019s Laptop 12 is still flawed but it\u2019s more fun with Linux",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-06T14:00:00+00:00"
+    },
+    {
+      "id": "43fd9c9978f8",
+      "title": "There are too many yearly app recaps",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-06T13:00:00+00:00"
+    },
+    {
+      "id": "f9c8f6bb2c9b",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T22:46:47+00:00"
+    },
+    {
+      "id": "69cd96645768",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T20:55:57+00:00"
+    },
+    {
+      "id": "522bd8ee1c33",
+      "title": "Fortnite launches its \u2018next era\u2019 with a new way to play",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T20:33:04+00:00"
+    },
+    {
+      "id": "aa094c677227",
+      "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T19:49:32+00:00"
+    },
+    {
+      "id": "4fa12ebb52f0",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels \u2018gross\u2019 about how much he relies on Google",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-05T16:00:00+00:00"
+    },
+    {
+      "id": "93ee5e66250c",
+      "title": "Deflated Bangladesh desperate to get on the board",
+      "url": "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T16:29:48+00:00"
+    },
+    {
+      "id": "f3d7be5749e1",
+      "title": "Safvan, Salam power Baroda to third Syed Mushtaq Ali Trophy title",
+      "url": "https://www.cricinfo.com/ci/content/story/1565893.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T15:57:02+00:00"
+    },
+    {
+      "id": "97807bfdb058",
+      "title": "BCB cancels nine Bangladesh players' NOCs for Super 90 League",
+      "url": "https://www.cricinfo.com/ci/content/story/1565887.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T14:42:21+00:00"
+    },
+    {
+      "id": "de1e4981321b",
+      "title": "Devine, Burns retire from the WBBL",
+      "url": "https://www.cricinfo.com/ci/content/story/1565881.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T12:12:40+00:00"
+    },
+    {
+      "id": "7f20bd5d2f6d",
+      "title": "Tongue ruled out of South Africa series with long-term toe injury",
+      "url": "https://www.cricinfo.com/ci/content/story/1565877.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T10:27:16+00:00"
+    },
+    {
+      "id": "763a16abef6b",
+      "title": "Perth pitch set for a different look as curator braces for extreme heat",
+      "url": "https://www.cricinfo.com/ci/content/story/1565875.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T09:38:21+00:00"
+    },
+    {
+      "id": "97992fd85cb5",
+      "title": "Du Plessis: Jansen has put value on international cricket and ODI World Cup",
+      "url": "https://www.cricinfo.com/ci/content/story/1565790.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T09:08:15+00:00"
+    },
+    {
+      "id": "43dc8ab9fa23",
+      "title": "'I hope it doesn't happen' - Head on Australia potentially getting booed in Perth",
+      "url": "https://www.cricinfo.com/ci/content/story/1565788.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T08:02:54+00:00"
+    },
+    {
+      "id": "c3d774856a6f",
+      "title": "Weatherald earns Australia recall after stunning Shield run",
+      "url": "https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T07:59:31+00:00"
+    },
+    {
+      "id": "6cfd44499e92",
+      "title": "NZC CEO 'categorically' rules out NZ team in BBL",
+      "url": "https://www.cricinfo.com/ci/content/story/1565785.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T07:09:48+00:00"
+    },
+    {
+      "id": "4f968458c2bb",
+      "title": "Doggett takes four as South Australia revive Sheffield Shield hat-trick bid",
+      "url": "https://www.cricinfo.com/ci/content/story/1565780.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T06:00:34+00:00"
+    },
+    {
+      "id": "577690773141",
+      "title": "Malajczuk spins Western Australia to victory on first-class debut",
+      "url": "https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T05:47:25+00:00"
+    },
+    {
+      "id": "7831ed7e3030",
+      "title": "Gardner on WBBL final nerves: 'I felt like I could have vomited'",
+      "url": "https://www.cricinfo.com/ci/content/story/1565777.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-06T03:42:21+00:00"
+    },
+    {
+      "id": "cadcd89144f7",
+      "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
+      "url": "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T17:53:12+00:00"
+    },
+    {
+      "id": "5dcb06f63d88",
+      "title": "Weatherald makes it four tons in six innings ahead of Test decision",
+      "url": "https://www.cricinfo.com/ci/content/story/1565705.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-05T14:02:39+00:00"
+    },
+    {
+      "id": "845a16bca8a3",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T18:46:09+00:00"
+    },
+    {
+      "id": "8adad559b78e",
+      "title": "Man City spent \u00a3420m on players after learning of charges verdict",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T19:23:54+00:00"
+    },
+    {
+      "id": "cf738f50f032",
+      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T18:56:29+00:00"
+    },
+    {
+      "id": "dd93da5ac500",
+      "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T19:26:15+00:00"
+    },
+    {
+      "id": "f8e7c221a9ab",
+      "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T20:00:11+00:00"
+    },
+    {
+      "id": "d8c46ce2eb40",
+      "title": "Hulme penalty earns Sunderland Tyne-Wear derby victory",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T20:00:18+00:00"
+    },
+    {
+      "id": "7c9ea6786ffa",
+      "title": "Watch: Bundesliga highlights",
+      "url": "https://www.bbc.co.uk/iplayer/episode/l00594sr?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T20:12:52+00:00"
+    },
+    {
+      "id": "bc055e0f3d7e",
+      "title": "Hibs & Rangers ready for dry run before Hampden final",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T20:19:00+00:00"
+    },
+    {
+      "id": "78290bfb1922",
+      "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T18:29:57+00:00"
+    },
+    {
+      "id": "7afefaf1099e",
+      "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T11:59:19+00:00"
+    },
+    {
+      "id": "fe9993022611",
+      "title": "Fulham twice come from behind to draw with Everton",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T20:00:15+00:00"
+    },
+    {
+      "id": "f13155a0ec00",
+      "title": "Crewe earn extra-time victory over nine-man Plymouth",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmvg2p673lg4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T19:55:59+00:00"
+    },
+    {
+      "id": "2388f58e864d",
+      "title": "Arsenal performance 'incredible' but team must 'improve' - Arteta",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T19:30:57+00:00"
+    },
+    {
+      "id": "5eed8dfe88fe",
+      "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T17:13:21+00:00"
+    },
+    {
+      "id": "24f763ecc2df",
+      "title": "Luton score four in FA Cup win over Fylde",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-06T18:26:09+00:00"
+    },
+    {
+      "id": "61d2d00673cb",
+      "title": "NBA Cup: Quarterfinal takeaways, updates and more",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-06T18:30:25+00:00"
+    },
+    {
+      "id": "a25743fb4ecb",
+      "title": "Tatum, rounding into form, takes 'big step' in Celtics' NBA Cup win",
+      "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-06T05:43:31+00:00"
+    },
+    {
+      "id": "63de97446344",
+      "title": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
+      "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-06T05:43:31+00:00"
+    },
+    {
+      "id": "8579359c8285",
+      "title": "Sources: Warriors expect Curry back vs. Pels on Monday",
+      "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-06T05:43:31+00:00"
+    },
+    {
+      "id": "3feb6e3110be",
+      "title": "Wemby calls Spurs' starting five NBA's best after powering team to Cup semis",
+      "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-06T05:43:31+00:00"
+    },
+    {
+      "id": "48ce53658162",
+      "title": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
+      "url": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-06T05:43:31+00:00"
+    },
+    {
+      "id": "7af96b78ea05",
+      "title": "Tight ankle kept Kings G Monk from entering Christie's penultimate game as coach",
+      "url": "https://www.espn.com/nba/story/_/id/50687617/tight-ankle-kept-monk-dnp-days-kings-fired-christie",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-06T05:43:31+00:00"
+    },
+    {
+      "id": "f51b456d6d9a",
+      "title": "Dort injures shoulder in Hawks' NBA Cup quarterfinal win",
+      "url": "https://www.espn.com/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-06T05:43:31+00:00"
+    },
+    {
+      "id": "4417c2f0cd73",
+      "title": "76ers' Embiid: Injury-plagued seasons tested his love for basketball",
+      "url": "https://www.espn.com/nba/story/_/id/50685355/76ers-embiid-injuries-tested-love-basketball",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-06T05:43:31+00:00"
+    },
+    {
+      "id": "9591f5bf93bd",
+      "title": "\ud83c\udfc0 New 2027 mock draft: Predicting all 60 picks",
+      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-06T05:43:31+00:00"
+    },
+    {
+      "id": "bbc3387ef9c0",
+      "title": "'This is his team': Why a team of champions and MVPs defers to Tyrese Maxey",
+      "url": "https://www.espn.com/nba/story/_/id/50666436/philadelphia-76ers-team-mvp-tyrese-maxey",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-05T14:45:36+00:00"
+    },
+    {
+      "id": "7124b28efc55",
+      "title": "Klay Thompson's impressive journey up the NBA's 3-point list",
+      "url": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-06T06:24:45+00:00"
+    }
+  ]
+}
