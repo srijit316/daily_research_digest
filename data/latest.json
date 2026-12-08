@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T21:24:24.861156+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T03:04:25.439626+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Making open-source models reliable research assistants for mathematicians",
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "title": "Thank You HN: Six Years of Mathematics",
+          "url": "https://news.ycombinator.com/item?id=50798828",
           "source": "Hacker News",
-          "score": 635,
+          "score": 705,
           "summary": null
         },
         {
-          "title": "LLM UI Smells and How to Avoid Them",
-          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "title": "They are vibecoding in the field",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
           "source": "Hacker News",
-          "score": 498,
+          "score": 458,
           "summary": null
         },
         {
-          "title": "Local models are good enough now",
-          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "title": "Critical Vulnerability Chain in TeamViewer Clients",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
           "source": "Hacker News",
-          "score": 440,
+          "score": 527,
           "summary": null
         },
         {
-          "title": "The bitter lesson for agent memory",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
           "source": "Hacker News",
-          "score": 510,
+          "score": 411,
           "summary": null
         },
         {
-          "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
           "source": "Hacker News",
-          "score": 322,
+          "score": 514,
           "summary": null
         },
         {
-          "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
-          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+          "title": "Ask HN: Is Learning a Waste of Time?",
+          "url": "https://news.ycombinator.com/item?id=50797973",
           "source": "Hacker News",
-          "score": 295,
+          "score": 389,
           "summary": null
         },
         {
-          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-          "source": "Hacker News",
-          "score": 387,
-          "summary": null
-        },
-        {
-          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+          "url": "https://www.int08h.com/post/p-256-obituary/",
           "source": "Hacker News",
           "score": 392,
+          "summary": null
+        },
+        {
+          "title": "Small acts of kindness matter more than you think (2023)",
+          "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+          "source": "Hacker News",
+          "score": 293,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Deflated Bangladesh desperate to get on the board",
-          "url": "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS",
+          "title": "Heather Knight retires from professional cricket",
+          "url": "https://www.cricinfo.com/ci/content/story/1565993.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Safvan, Salam power Baroda to third Syed Mushtaq Ali Trophy title",
-          "url": "https://www.cricinfo.com/ci/content/story/1565893.html?ex_cid=OTC-RSS",
+          "title": "Qeshile, van Vuuren, Stubbs star as South Africa hold nerve",
+          "url": "https://www.cricinfo.com/ci/content/story/1565979.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "BCB cancels nine Bangladesh players' NOCs for Super 90 League",
-          "url": "https://www.cricinfo.com/ci/content/story/1565887.html?ex_cid=OTC-RSS",
+          "title": "Courtney Walsh appointed Zimbabwe men's head coach",
+          "url": "https://www.cricinfo.com/ci/content/story/1565983.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Devine, Burns retire from the WBBL",
-          "url": "https://www.cricinfo.com/ci/content/story/1565881.html?ex_cid=OTC-RSS",
+          "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years",
+          "url": "https://www.cricinfo.com/ci/content/story/1565973.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Hibs & Rangers ready for dry run before Hampden final",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o?at_medium=RSS&at_campaign=rss",
+          "title": "The best goals from round two of the FA Cup",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Watch: Bundesliga highlights",
-          "url": "https://www.bbc.co.uk/iplayer/episode/l00594sr?at_medium=RSS&at_campaign=rss",
+          "title": "VAR dominates narrative in cup final dress rehearsal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Hulme penalty earns Sunderland Tyne-Wear derby victory",
-          "url": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
+          "title": "Notts County hold off Guiseley fightback to reach FA Cup third round",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Fulham twice come from behind to draw with Everton",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss",
+          "title": "Somali ref denied World Cup duty is given Conference League game",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
@@ -137,36 +137,7 @@
     {
       "category": "nba",
       "title": "NBA",
-      "items": [
-        {
-          "title": "NBA Cup: Quarterfinal takeaways, updates and more",
-          "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-          "source": "ESPN NBA",
-          "score": null,
-          "summary": null
-        },
-        {
-          "title": "Klay Thompson's impressive journey up the NBA's 3-point list",
-          "url": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
-          "source": "ESPN NBA",
-          "score": null,
-          "summary": null
-        },
-        {
-          "title": "Tatum, rounding into form, takes 'big step' in Celtics' NBA Cup win",
-          "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons",
-          "source": "ESPN NBA",
-          "score": null,
-          "summary": null
-        },
-        {
-          "title": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
-          "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
-          "source": "ESPN NBA",
-          "score": null,
-          "summary": null
-        }
-      ]
+      "items": []
     }
   ]
 }

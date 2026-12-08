@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T03:04:25.439626+00:00",
+  "mode": "fallback",
+  "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
+  "sections": [
+    {
+      "category": "tech",
+      "title": "Tech",
+      "items": [
+        {
+          "title": "Thank You HN: Six Years of Mathematics",
+          "url": "https://news.ycombinator.com/item?id=50798828",
+          "source": "Hacker News",
+          "score": 705,
+          "summary": null
+        },
+        {
+          "title": "They are vibecoding in the field",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "source": "Hacker News",
+          "score": 458,
+          "summary": null
+        },
+        {
+          "title": "Critical Vulnerability Chain in TeamViewer Clients",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "source": "Hacker News",
+          "score": 527,
+          "summary": null
+        },
+        {
+          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "source": "Hacker News",
+          "score": 411,
+          "summary": null
+        },
+        {
+          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+          "source": "Hacker News",
+          "score": 514,
+          "summary": null
+        },
+        {
+          "title": "Ask HN: Is Learning a Waste of Time?",
+          "url": "https://news.ycombinator.com/item?id=50797973",
+          "source": "Hacker News",
+          "score": 389,
+          "summary": null
+        },
+        {
+          "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+          "url": "https://www.int08h.com/post/p-256-obituary/",
+          "source": "Hacker News",
+          "score": 392,
+          "summary": null
+        },
+        {
+          "title": "Small acts of kindness matter more than you think (2023)",
+          "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+          "source": "Hacker News",
+          "score": 293,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "cricket",
+      "title": "Cricket",
+      "items": [
+        {
+          "title": "Heather Knight retires from professional cricket",
+          "url": "https://www.cricinfo.com/ci/content/story/1565993.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Qeshile, van Vuuren, Stubbs star as South Africa hold nerve",
+          "url": "https://www.cricinfo.com/ci/content/story/1565979.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Courtney Walsh appointed Zimbabwe men's head coach",
+          "url": "https://www.cricinfo.com/ci/content/story/1565983.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years",
+          "url": "https://www.cricinfo.com/ci/content/story/1565973.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "football",
+      "title": "Football",
+      "items": [
+        {
+          "title": "The best goals from round two of the FA Cup",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "VAR dominates narrative in cup final dress rehearsal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Notts County hold off Guiseley fightback to reach FA Cup third round",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Somali ref denied World Cup duty is given Conference League game",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "nba",
+      "title": "NBA",
+      "items": []
+    }
+  ]
+}
