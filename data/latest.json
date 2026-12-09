@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T03:04:25.439626+00:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T00:12:21.267842+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Thank You HN: Six Years of Mathematics",
-          "url": "https://news.ycombinator.com/item?id=50798828",
+          "title": "Tell HN: Ten years ago I asked HN for help",
+          "url": "https://news.ycombinator.com/item?id=50805617",
           "source": "Hacker News",
-          "score": 705,
+          "score": 1403,
           "summary": null
         },
         {
-          "title": "They are vibecoding in the field",
-          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "title": "Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
           "source": "Hacker News",
-          "score": 458,
+          "score": 776,
           "summary": null
         },
         {
-          "title": "Critical Vulnerability Chain in TeamViewer Clients",
-          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "title": "Security Update Regarding HashiCorp CI Systems",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
           "source": "Hacker News",
-          "score": 527,
+          "score": 746,
           "summary": null
         },
         {
-          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "title": "The EU is sneaking Chat Control through the backdoor",
+          "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
           "source": "Hacker News",
-          "score": 411,
+          "score": 604,
           "summary": null
         },
         {
-          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+          "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
           "source": "Hacker News",
-          "score": 514,
+          "score": 606,
           "summary": null
         },
         {
-          "title": "Ask HN: Is Learning a Waste of Time?",
-          "url": "https://news.ycombinator.com/item?id=50797973",
+          "title": "Ask HN: I'm burned out",
+          "url": "https://news.ycombinator.com/item?id=50808749",
           "source": "Hacker News",
-          "score": 389,
+          "score": 584,
           "summary": null
         },
         {
-          "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-          "url": "https://www.int08h.com/post/p-256-obituary/",
+          "title": "State of AI, 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026",
           "source": "Hacker News",
-          "score": 392,
+          "score": 272,
           "summary": null
         },
         {
-          "title": "Small acts of kindness matter more than you think (2023)",
-          "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+          "title": "Vega",
+          "url": "https://www.nianticspatial.com/blog/vega",
           "source": "Hacker News",
-          "score": 293,
+          "score": 247,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Heather Knight retires from professional cricket",
-          "url": "https://www.cricinfo.com/ci/content/story/1565993.html?ex_cid=OTC-RSS",
+          "title": "Perth Scorchers start sales process, to meet an IPL club in Chennai",
+          "url": "https://www.cricinfo.com/ci/content/story/1566018.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Qeshile, van Vuuren, Stubbs star as South Africa hold nerve",
-          "url": "https://www.cricinfo.com/ci/content/story/1565979.html?ex_cid=OTC-RSS",
+          "title": "Carse, Crocombe head Lions pace pack pushing for Test spots",
+          "url": "https://www.cricinfo.com/ci/content/story/1566112.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Courtney Walsh appointed Zimbabwe men's head coach",
-          "url": "https://www.cricinfo.com/ci/content/story/1565983.html?ex_cid=OTC-RSS",
+          "title": "Ben Stokes signs 'flexible' contract with Durham for 2027 season",
+          "url": "https://www.cricinfo.com/ci/content/story/1566103.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years",
-          "url": "https://www.cricinfo.com/ci/content/story/1565973.html?ex_cid=OTC-RSS",
+          "title": "Wolvaardt: 'I feel like I would be well-suited to Test cricket'",
+          "url": "https://www.cricinfo.com/ci/content/story/1566089.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "The best goals from round two of the FA Cup",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
+          "title": "Football Daily",
+          "url": "https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "VAR dominates narrative in cup final dress rehearsal",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
+          "title": "No protests, but no win - Man Utd continue with baby steps",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Notts County hold off Guiseley fightback to reach FA Cup third round",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
+          "title": "Greedy Wrexham take nothing for granted amid upturn",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Somali ref denied World Cup duty is given Conference League game",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o?at_medium=RSS&at_campaign=rss",
+          "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null

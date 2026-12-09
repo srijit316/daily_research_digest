@@ -1,0 +1,664 @@
+{
+  "date": "2026-12-09",
+  "fetched_at": "2026-12-09T00:12:12.593465+00:00",
+  "item_count": 73,
+  "items": [
+    {
+      "id": "822d43672cad",
+      "title": "After the Lead Detonation in Iowa",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 235,
+      "published_at": "2026-12-08T20:58:32+00:00"
+    },
+    {
+      "id": "e57e32f7c1be",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 776,
+      "published_at": "2026-12-08T17:03:55+00:00"
+    },
+    {
+      "id": "c4d12c020c93",
+      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 140,
+      "published_at": "2026-12-08T19:57:30+00:00"
+    },
+    {
+      "id": "35c58d1d62c1",
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 247,
+      "published_at": "2026-12-08T19:19:10+00:00"
+    },
+    {
+      "id": "88d5387b9160",
+      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 606,
+      "published_at": "2026-12-08T14:48:53+00:00"
+    },
+    {
+      "id": "bb3d53942d34",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 272,
+      "published_at": "2026-12-08T17:00:16+00:00"
+    },
+    {
+      "id": "ddd3db91e11a",
+      "title": "The New Autodidacts",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 92,
+      "published_at": "2026-12-08T05:33:10+00:00"
+    },
+    {
+      "id": "11a77dd5a0e9",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 174,
+      "published_at": "2026-12-08T16:36:12+00:00"
+    },
+    {
+      "id": "719fb748b2d4",
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 218,
+      "published_at": "2026-12-08T11:43:29+00:00"
+    },
+    {
+      "id": "c76ae3362f17",
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 584,
+      "published_at": "2026-12-08T14:25:02+00:00"
+    },
+    {
+      "id": "fe0f0e23c00a",
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 1403,
+      "published_at": "2026-12-08T08:17:34+00:00"
+    },
+    {
+      "id": "9e5d683e023b",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 99,
+      "published_at": "2026-12-08T17:19:39+00:00"
+    },
+    {
+      "id": "c35d5278e12b",
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 604,
+      "published_at": "2026-12-08T16:59:41+00:00"
+    },
+    {
+      "id": "0025f535e1f2",
+      "title": "The War Thunder Forum Closure",
+      "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 118,
+      "published_at": "2026-12-07T21:11:10+00:00"
+    },
+    {
+      "id": "984b97d61b2c",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 746,
+      "published_at": "2026-12-08T12:57:15+00:00"
+    },
+    {
+      "id": "fdbeda72aadb",
+      "title": "Frank Miller has died",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 225,
+      "published_at": "2026-12-08T17:15:28+00:00"
+    },
+    {
+      "id": "93dba85b8cfa",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 28,
+      "published_at": "2026-12-08T20:39:37+00:00"
+    },
+    {
+      "id": "0d5f0719e6b2",
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 143,
+      "published_at": "2026-12-08T17:50:55+00:00"
+    },
+    {
+      "id": "650077d09765",
+      "title": "Plasma physics progress towards fusion energy",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 113,
+      "published_at": "2026-12-08T16:04:57+00:00"
+    },
+    {
+      "id": "663ac73a4391",
+      "title": "Every infra tool eventually hosts a Minecraft server",
+      "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 55,
+      "published_at": "2026-12-08T14:01:33+00:00"
+    },
+    {
+      "id": "a12e08a19c6f",
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 43,
+      "published_at": "2026-12-08T19:15:16+00:00"
+    },
+    {
+      "id": "523b063e82e9",
+      "title": "The Singularity",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 119,
+      "published_at": "2026-12-08T16:16:49+00:00"
+    },
+    {
+      "id": "5913f6a41785",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 159,
+      "published_at": "2026-12-08T12:47:49+00:00"
+    },
+    {
+      "id": "8f283be08d28",
+      "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T23:54:44+00:00"
+    },
+    {
+      "id": "20245a4e49f5",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T23:06:51+00:00"
+    },
+    {
+      "id": "4207a7e95a73",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T22:54:27+00:00"
+    },
+    {
+      "id": "e7d39140dfd9",
+      "title": "Vevo is shutting down in 2027",
+      "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T21:26:35+00:00"
+    },
+    {
+      "id": "060f092dad15",
+      "title": "Making sense of Silicon Valley\u2019s fears of broken web encryption",
+      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T21:20:00+00:00"
+    },
+    {
+      "id": "ca039f23cbf9",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T20:32:13+00:00"
+    },
+    {
+      "id": "cc13536b529a",
+      "title": "Interesting fact: Nvidia took Enron\u2019s place on the S&P 500",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T20:08:46+00:00"
+    },
+    {
+      "id": "0c74f7b722d8",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T19:45:07+00:00"
+    },
+    {
+      "id": "ccbd5e3cd687",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T18:04:02+00:00"
+    },
+    {
+      "id": "fe45116b5387",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T18:00:00+00:00"
+    },
+    {
+      "id": "13623f9ec077",
+      "title": "Uber backs Brazil\u2019s newest unicorn Mottu in $125M deal",
+      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T18:00:00+00:00"
+    },
+    {
+      "id": "ff8d7327501c",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T17:00:38+00:00"
+    },
+    {
+      "id": "2bf5ef28f4dd",
+      "title": "Google\u2019s Nano Banana 3 adds layers to take on pro image editing",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T17:00:00+00:00"
+    },
+    {
+      "id": "148490d6ff1e",
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI\u2019s fundamental cybersecurity problem",
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T16:41:00+00:00"
+    },
+    {
+      "id": "c72215c4114c",
+      "title": "Nothing\u2019s $199 notetaking earbuds are the company\u2019s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T16:00:00+00:00"
+    },
+    {
+      "id": "797e3e7eedfd",
+      "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+      "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T22:37:20+00:00"
+    },
+    {
+      "id": "e94cbfe69674",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T21:31:00+00:00"
+    },
+    {
+      "id": "0ddbb4ba87da",
+      "title": "Apple\u2019s robot HomeView may launch next year",
+      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T21:25:51+00:00"
+    },
+    {
+      "id": "be4c144508ab",
+      "title": "Brand-new PS5 games can ship on disc in 2028",
+      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T20:34:50+00:00"
+    },
+    {
+      "id": "f496d4dac334",
+      "title": "With battery, MagSafe and kickstand, Mophie\u2019s Juice Pack Extreme is the do-it-all iPhone case",
+      "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T20:31:25+00:00"
+    },
+    {
+      "id": "a2c35f269a2e",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T19:40:46+00:00"
+    },
+    {
+      "id": "6f4cdc2f5053",
+      "title": "Vampire Survivors is joining Netflix\u2019s TV games lineup",
+      "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T19:23:46+00:00"
+    },
+    {
+      "id": "21e46bc44c89",
+      "title": "A data center trade group set new standards for companies",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T18:46:52+00:00"
+    },
+    {
+      "id": "4904b6c2b0b1",
+      "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T18:21:20+00:00"
+    },
+    {
+      "id": "cb2805b3c93e",
+      "title": "Xbox brings GTA VI to Samsung\u2019s smart TVs, no console required",
+      "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-08T18:14:38+00:00"
+    },
+    {
+      "id": "b1386c7dec27",
+      "title": "Perth Scorchers start sales process, to meet an IPL club in Chennai",
+      "url": "https://www.cricinfo.com/ci/content/story/1566018.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T18:35:19+00:00"
+    },
+    {
+      "id": "0a43a8c13e36",
+      "title": "Carse, Crocombe head Lions pace pack pushing for Test spots",
+      "url": "https://www.cricinfo.com/ci/content/story/1566112.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T18:20:34+00:00"
+    },
+    {
+      "id": "a2142e0b5a1b",
+      "title": "Ben Stokes signs 'flexible' contract with Durham for 2027 season",
+      "url": "https://www.cricinfo.com/ci/content/story/1566103.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T18:20:20+00:00"
+    },
+    {
+      "id": "21a55c8ab6a5",
+      "title": "Wolvaardt: 'I feel like I would be well-suited to Test cricket'",
+      "url": "https://www.cricinfo.com/ci/content/story/1566089.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T15:58:04+00:00"
+    },
+    {
+      "id": "c0c5e42d85ea",
+      "title": "'I can only control what I can control' - Jaiswal stresses 'patience' amid white-ball uncertainty",
+      "url": "https://www.cricinfo.com/ci/content/story/1566087.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T15:53:41+00:00"
+    },
+    {
+      "id": "53ed4237f775",
+      "title": "India's red-ball experience meets South Africa's homecoming ambition",
+      "url": "https://www.cricinfo.com/ci/content/story/1566058.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T15:53:16+00:00"
+    },
+    {
+      "id": "d4710f137266",
+      "title": "Mhatre targets IPL 2027 comeback after lengthy injury layoff",
+      "url": "https://www.cricinfo.com/ci/content/story/1566083.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T15:10:50+00:00"
+    },
+    {
+      "id": "efff14635d82",
+      "title": "Mandhana: Playing the longer format helps getting a lot of things right",
+      "url": "https://www.cricinfo.com/ci/content/story/1566068.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T14:30:51+00:00"
+    },
+    {
+      "id": "ee1a0bb5e052",
+      "title": "Australia are vulnerable, but history is against New Zealand",
+      "url": "https://www.cricinfo.com/ci/content/story/1566048.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T13:21:15+00:00"
+    },
+    {
+      "id": "403886285ad1",
+      "title": "England to make Test debut in Sylhet as Bangladesh confirm tour dates",
+      "url": "https://www.cricinfo.com/ci/content/story/1566054.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T11:51:01+00:00"
+    },
+    {
+      "id": "56a030e99b06",
+      "title": "Rocchiccioli to debut in Perth; Boland picked over Hazlewood",
+      "url": "https://www.cricinfo.com/ci/content/story/1566025.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T07:58:56+00:00"
+    },
+    {
+      "id": "417e6d3ee2ee",
+      "title": "Cummins yet to reply to Khawaja but 'glad' Bancroft told his story",
+      "url": "https://www.cricinfo.com/ci/content/story/1566030.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T07:46:11+00:00"
+    },
+    {
+      "id": "73c69fa11021",
+      "title": "Bevon Jacobs moves to casual contract with Auckland after committing to full BBL season",
+      "url": "https://www.cricinfo.com/ci/content/story/1566021.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T07:38:22+00:00"
+    },
+    {
+      "id": "dc7ad3a9d4c9",
+      "title": "Fielding lapses sour Naim's maiden hundred",
+      "url": "https://www.cricinfo.com/ci/content/story/1566031.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T07:08:14+00:00"
+    },
+    {
+      "id": "7e4f3d28e788",
+      "title": "Jacob Oram appointed New Zealand women's head coach",
+      "url": "https://www.cricinfo.com/ci/content/story/1566008.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-08T05:24:48+00:00"
+    },
+    {
+      "id": "043edeede7cf",
+      "title": "No protests, but no win - Man Utd continue with baby steps",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-08T23:51:39+00:00"
+    },
+    {
+      "id": "5a94e540a2d8",
+      "title": "Manchester City say their defence is irrefutable - this is their argument",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-08T16:11:05+00:00"
+    },
+    {
+      "id": "d3eab679294e",
+      "title": "Arsenal midfielder Rice commits to new long-term contract",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-08T08:11:06+00:00"
+    },
+    {
+      "id": "ddae70cfdc71",
+      "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-08T21:06:21+00:00"
+    },
+    {
+      "id": "5727e4b88404",
+      "title": "Premier League",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0036dhq?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "id": "c30c794a0282",
+      "title": "Watch: Rangers go top by beating Hibs amid controversy",
+      "url": "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-08T09:04:50+00:00"
+    },
+    {
+      "id": "e0f15487c538",
+      "title": "Notts County hold off Guiseley fightback to reach FA Cup third round",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-07T23:21:30+00:00"
+    },
+    {
+      "id": "7616ea8136b1",
+      "title": "The best goals from round two of the FA Cup",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-07T23:59:39+00:00"
+    },
+    {
+      "id": "f2d28d941520",
+      "title": "Football Daily",
+      "url": "https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-08T23:56:00+00:00"
+    },
+    {
+      "id": "bb4179fa12a1",
+      "title": "Greedy Wrexham take nothing for granted amid upturn",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-08T22:48:02+00:00"
+    }
+  ]
+}
