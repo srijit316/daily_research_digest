@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-10T04:19:05.916421+00:00",
+  "item_count": 80,
+  "items": [
+    {
+      "id": "8c04a1104380",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 855,
+      "published_at": "2026-12-09T18:16:47+00:00"
+    },
+    {
+      "id": "32bd2eb2a5cc",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 87,
+      "published_at": "2026-12-10T01:10:32+00:00"
+    },
+    {
+      "id": "e48dacd50913",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 45,
+      "published_at": "2026-12-10T02:39:35+00:00"
+    },
+    {
+      "id": "0fd77dbf1b86",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 111,
+      "published_at": "2026-12-10T00:10:33+00:00"
+    },
+    {
+      "id": "0308e45488a4",
+      "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 285,
+      "published_at": "2026-12-09T21:29:44+00:00"
+    },
+    {
+      "id": "fb3aef2c67cb",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 460,
+      "published_at": "2026-12-09T21:16:45+00:00"
+    },
+    {
+      "id": "fb9cf41af9f4",
+      "title": "Theta \u2013 A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 507,
+      "published_at": "2026-12-09T14:59:58+00:00"
+    },
+    {
+      "id": "0032c2ba63d6",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 134,
+      "published_at": "2026-12-09T21:03:04+00:00"
+    },
+    {
+      "id": "4819570b9f88",
+      "title": "Oil Wells Hidden in Plain Sight in L.A",
+      "url": "https://lamag.com/technology/hidden-oil-wells/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 28,
+      "published_at": "2026-12-10T00:34:37+00:00"
+    },
+    {
+      "id": "0d82f49dcbda",
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 184,
+      "published_at": "2026-12-09T19:05:35+00:00"
+    },
+    {
+      "id": "5f4091683812",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 759,
+      "published_at": "2026-12-09T18:43:50+00:00"
+    },
+    {
+      "id": "7f620094f3e0",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 89,
+      "published_at": "2026-12-09T21:50:25+00:00"
+    },
+    {
+      "id": "01e446e724c0",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 453,
+      "published_at": "2026-12-09T19:55:07+00:00"
+    },
+    {
+      "id": "a507283dc2b1",
+      "title": "Plants That Live Off Fungi",
+      "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 80,
+      "published_at": "2026-12-09T20:29:36+00:00"
+    },
+    {
+      "id": "f9f30098e3a7",
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 186,
+      "published_at": "2026-12-09T18:22:51+00:00"
+    },
+    {
+      "id": "34d2663a43ca",
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 298,
+      "published_at": "2026-12-09T10:29:58+00:00"
+    },
+    {
+      "id": "0c723064f3e2",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 433,
+      "published_at": "2026-12-09T17:01:47+00:00"
+    },
+    {
+      "id": "82dc249d76d6",
+      "title": "SwiftCrossUI",
+      "url": "https://swiftcrossui.dev",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 191,
+      "published_at": "2026-12-09T13:57:57+00:00"
+    },
+    {
+      "id": "6a22cbe12112",
+      "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+      "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 76,
+      "published_at": "2026-12-10T01:02:39+00:00"
+    },
+    {
+      "id": "1a0feb354722",
+      "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 72,
+      "published_at": "2026-12-10T00:38:34+00:00"
+    },
+    {
+      "id": "5d93c3fbfd5a",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 214,
+      "published_at": "2026-12-09T21:12:15+00:00"
+    },
+    {
+      "id": "b46677a2a66b",
+      "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+      "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 107,
+      "published_at": "2026-12-09T13:08:53+00:00"
+    },
+    {
+      "id": "177911766bc5",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 365,
+      "published_at": "2026-12-09T18:24:12+00:00"
+    },
+    {
+      "id": "694019fc3312",
+      "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+      "url": "https://canaryfile.com",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 17,
+      "published_at": "2026-12-10T00:56:54+00:00"
+    },
+    {
+      "id": "f85facc6f37f",
+      "title": "Zerostack Client SDK \u2013 the Unix-like library for building agents",
+      "url": "https://crates.io/crates/zerostack-client-sdk",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 26,
+      "published_at": "2026-12-09T22:15:10+00:00"
+    },
+    {
+      "id": "a4efc965a737",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 211,
+      "published_at": "2026-12-09T21:02:22+00:00"
+    },
+    {
+      "id": "df4c6874f536",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-10T02:00:00+00:00"
+    },
+    {
+      "id": "a0d5e8bba767",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T22:26:39+00:00"
+    },
+    {
+      "id": "0a521836f987",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T22:19:32+00:00"
+    },
+    {
+      "id": "151246065bbc",
+      "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T21:48:56+00:00"
+    },
+    {
+      "id": "d69fe83d1e87",
+      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T21:43:58+00:00"
+    },
+    {
+      "id": "950960376221",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T21:17:22+00:00"
+    },
+    {
+      "id": "c8daf44ca4b7",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T20:53:13+00:00"
+    },
+    {
+      "id": "8716d92078f7",
+      "title": "You might be able to get an iPhone Duo for the holidays after all",
+      "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T20:21:26+00:00"
+    },
+    {
+      "id": "35de322c1006",
+      "title": "AI\u2019s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T20:04:30+00:00"
+    },
+    {
+      "id": "3890e33a6f13",
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T19:11:23+00:00"
+    },
+    {
+      "id": "827b8056b75b",
+      "title": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T19:00:00+00:00"
+    },
+    {
+      "id": "78515a54a9d5",
+      "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T17:50:19+00:00"
+    },
+    {
+      "id": "6567bd8cced0",
+      "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T17:47:47+00:00"
+    },
+    {
+      "id": "ad7824c4b950",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T17:00:00+00:00"
+    },
+    {
+      "id": "200589bae3fe",
+      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+      "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-10T00:45:02+00:00"
+    },
+    {
+      "id": "ec8b3cc9d965",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T23:19:04+00:00"
+    },
+    {
+      "id": "4d84c35cc4ae",
+      "title": "Dune: Part Three ends the trilogy in breathtaking form",
+      "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T22:00:00+00:00"
+    },
+    {
+      "id": "dfabe622bb0a",
+      "title": "Just how shady is Trump\u2019s Nvidia stock?",
+      "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T21:00:00+00:00"
+    },
+    {
+      "id": "b8d97a97ed48",
+      "title": "The Verge\u2019s 2026 gift guide for dads",
+      "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T20:30:00+00:00"
+    },
+    {
+      "id": "888e87bc4a0a",
+      "title": "Here are the shipping deadlines to send your holiday gifts on time",
+      "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T20:00:00+00:00"
+    },
+    {
+      "id": "2ddb9ed1a0f0",
+      "title": "YouTube now shows different thumbnails to different people",
+      "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T19:47:51+00:00"
+    },
+    {
+      "id": "dbf496854ff1",
+      "title": "Anker\u2019s 140W charger can power four gadgets at once, and it\u2019s down to $60",
+      "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T19:30:00+00:00"
+    },
+    {
+      "id": "82601bf9e3ce",
+      "title": "SteelSeries\u2019 lightweight gaming headset is on sale for under $70 for the first time",
+      "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T18:31:46+00:00"
+    },
+    {
+      "id": "f7dad23ebb3d",
+      "title": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-09T18:20:18+00:00"
+    },
+    {
+      "id": "5d5cc49314fa",
+      "title": "KL Rahul to replace Axar Patel as Delhi Capitals captain",
+      "url": "https://www.cricinfo.com/ci/content/story/1566278.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-10T02:58:58+00:00"
+    },
+    {
+      "id": "3104416b2602",
+      "title": "Bangladesh desperate to break duck as gruelling tour moves to T20 leg",
+      "url": "https://www.cricinfo.com/ci/content/story/1566259.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T20:22:12+00:00"
+    },
+    {
+      "id": "0326535370b7",
+      "title": "Tom Haines named Sussex's County Championship captain",
+      "url": "https://www.cricinfo.com/ci/content/story/1566281.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T18:37:29+00:00"
+    },
+    {
+      "id": "227a0a6648a2",
+      "title": "RR-DC Jaiswal trade in limbo as deadline passes",
+      "url": "https://www.cricinfo.com/ci/content/story/1566269.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T17:56:49+00:00"
+    },
+    {
+      "id": "2cfe77a1bda9",
+      "title": "Atkinson four-for, Cox 79 on low-intensity first day for England",
+      "url": "https://www.cricinfo.com/ci/content/story/1566271.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T16:46:35+00:00"
+    },
+    {
+      "id": "8e375a74abde",
+      "title": "Atkinson reclaims new-ball role ahead of Johannesburg Test",
+      "url": "https://www.cricinfo.com/ci/content/story/1566268.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T16:17:49+00:00"
+    },
+    {
+      "id": "71403753e1f0",
+      "title": "Sooryavanshi to captain Bihar in Vijay Hazare Trophy",
+      "url": "https://www.cricinfo.com/ci/content/story/1566264.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T15:59:18+00:00"
+    },
+    {
+      "id": "4e4d2ae46c7a",
+      "title": "Satghare, Rana skittle South Africa for 276",
+      "url": "https://www.cricinfo.com/ci/content/story/1566267.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T15:57:53+00:00"
+    },
+    {
+      "id": "659d6871f60a",
+      "title": "Stokes: Entering IPL auction was last-minute call",
+      "url": "https://www.cricinfo.com/ci/content/story/1566244.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T12:44:53+00:00"
+    },
+    {
+      "id": "ca8e573be08e",
+      "title": "'It personifies what we're about' - Ravindra hails 'the Kiwi way'",
+      "url": "https://www.cricinfo.com/ci/content/story/1566239.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T12:28:02+00:00"
+    },
+    {
+      "id": "3950f8595434",
+      "title": "Derbyshire bring in Connor Esterhuizen for 2027 season",
+      "url": "https://www.cricinfo.com/ci/content/story/1566232.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T12:23:16+00:00"
+    },
+    {
+      "id": "b29794d62109",
+      "title": "Cummins booed to the crease, but runs bring cheers",
+      "url": "https://www.cricinfo.com/ci/content/story/1566224.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T11:35:46+00:00"
+    },
+    {
+      "id": "aecab31a34fc",
+      "title": "Clayton's debut hundred gives Australia the edge in Perth heat",
+      "url": "https://www.cricinfo.com/ci/content/story/1566163.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T10:10:14+00:00"
+    },
+    {
+      "id": "272e591c86df",
+      "title": "South Africa field six debutants, ask India to bowl in Gqeberha",
+      "url": "https://www.cricinfo.com/ci/content/story/1566203.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T09:34:41+00:00"
+    },
+    {
+      "id": "d6482adc7a96",
+      "title": "PBKS and GT complete Shedge-Brar trade ahead of IPL 2027",
+      "url": "https://www.cricinfo.com/ci/content/story/1566197.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-09T09:24:29+00:00"
+    },
+    {
+      "id": "c2d63a5f346f",
+      "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T23:24:53+00:00"
+    },
+    {
+      "id": "786619e6ba81",
+      "title": "Arsenal equal unwanted 63-year record as winless run goes on",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-10T00:19:27+00:00"
+    },
+    {
+      "id": "80a1045d5258",
+      "title": "How Liverpool's comeback kings were dethroned",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-10T00:18:14+00:00"
+    },
+    {
+      "id": "e699b712f316",
+      "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T22:17:22+00:00"
+    },
+    {
+      "id": "9662f8957ec0",
+      "title": "Liverpool stunned as Porto fight back to win at Anfield",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T22:26:09+00:00"
+    },
+    {
+      "id": "62b587605413",
+      "title": "Norwich City boss Clement diagnosed with cancer",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T17:37:23+00:00"
+    },
+    {
+      "id": "bea61e0991ea",
+      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T22:40:46+00:00"
+    },
+    {
+      "id": "d4fdb4508e3a",
+      "title": "One in five women unpaid at recent international tournaments",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T17:01:50+00:00"
+    },
+    {
+      "id": "3ffabd89fc51",
+      "title": "Alessia Russo receives MBE alongside Lionesses",
+      "url": "https://www.bbc.co.uk/news/articles/c60742y4ye4ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T16:02:04+00:00"
+    },
+    {
+      "id": "957ca5dce370",
+      "title": "Barcelona strike late to beat Manchester City",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T21:59:38+00:00"
+    },
+    {
+      "id": "9fbf0dc55fe3",
+      "title": "Villa fall short of impressive win as PSG snatch late draw",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T21:59:35+00:00"
+    },
+    {
+      "id": "b94bbc33075c",
+      "title": "Man Utd hang on for stuttering draw against Leipzig",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx1l0975vpe6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T21:59:33+00:00"
+    },
+    {
+      "id": "c359ff9c294b",
+      "title": "Beier scores stoppage-time winner as Dortmund beat Inter",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T22:21:31+00:00"
+    },
+    {
+      "id": "a4ba731497c8",
+      "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T23:17:37+00:00"
+    },
+    {
+      "id": "36e34c251fcf",
+      "title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-09T13:17:52+00:00"
+    }
+  ]
+}

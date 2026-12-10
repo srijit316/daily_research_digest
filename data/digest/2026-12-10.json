@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T04:19:11.889611+00:00",
+  "mode": "fallback",
+  "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
+  "sections": [
+    {
+      "category": "tech",
+      "title": "Tech",
+      "items": [
+        {
+          "title": "The internet needs new locks. Don't let NSA pick them",
+          "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+          "source": "Hacker News",
+          "score": 855,
+          "summary": null
+        },
+        {
+          "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+          "url": "https://twitter.com/i/trending/2130681329087906197",
+          "source": "Hacker News",
+          "score": 759,
+          "summary": null
+        },
+        {
+          "title": "After Oakland installed classroom air purifiers, kids missed less school",
+          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+          "source": "Hacker News",
+          "score": 460,
+          "summary": null
+        },
+        {
+          "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+          "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+          "source": "Hacker News",
+          "score": 453,
+          "summary": null
+        },
+        {
+          "title": "Theta \u2013 A foundation model trained on neural network weights directly",
+          "url": "https://weightspacelabs.ai/theta/",
+          "source": "Hacker News",
+          "score": 507,
+          "summary": null
+        },
+        {
+          "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+          "source": "Hacker News",
+          "score": 433,
+          "summary": null
+        },
+        {
+          "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "source": "Hacker News",
+          "score": 365,
+          "summary": null
+        },
+        {
+          "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
+          "url": "https://olo-desktop.com/",
+          "source": "Hacker News",
+          "score": 285,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "cricket",
+      "title": "Cricket",
+      "items": [
+        {
+          "title": "KL Rahul to replace Axar Patel as Delhi Capitals captain",
+          "url": "https://www.cricinfo.com/ci/content/story/1566278.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Bangladesh desperate to break duck as gruelling tour moves to T20 leg",
+          "url": "https://www.cricinfo.com/ci/content/story/1566259.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Tom Haines named Sussex's County Championship captain",
+          "url": "https://www.cricinfo.com/ci/content/story/1566281.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "RR-DC Jaiswal trade in limbo as deadline passes",
+          "url": "https://www.cricinfo.com/ci/content/story/1566269.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "football",
+      "title": "Football",
+      "items": [
+        {
+          "title": "Arsenal equal unwanted 63-year record as winless run goes on",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "How Liverpool's comeback kings were dethroned",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "nba",
+      "title": "NBA",
+      "items": []
+    }
+  ]
+}
