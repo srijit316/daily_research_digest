@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T04:19:11.889611+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:42:35.266125+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "The internet needs new locks. Don't let NSA pick them",
-          "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+          "title": "Worst Car Rental Ever",
+          "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
           "source": "Hacker News",
-          "score": 855,
+          "score": 633,
           "summary": null
         },
         {
-          "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-          "url": "https://twitter.com/i/trending/2130681329087906197",
+          "title": "Qwen-SVG",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
           "source": "Hacker News",
-          "score": 759,
+          "score": 699,
           "summary": null
         },
         {
-          "title": "After Oakland installed classroom air purifiers, kids missed less school",
-          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+          "title": "GitLab pushes a prompt injection to every instance",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
           "source": "Hacker News",
-          "score": 460,
+          "score": 551,
           "summary": null
         },
         {
-          "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-          "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+          "title": "Evangelion UI",
+          "url": "https://www.ff.bio/ui/evangelion",
           "source": "Hacker News",
-          "score": 453,
+          "score": 543,
           "summary": null
         },
         {
-          "title": "Theta \u2013 A foundation model trained on neural network weights directly",
-          "url": "https://weightspacelabs.ai/theta/",
+          "title": "Private equity is making pet care worse, vets and owners say",
+          "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
           "source": "Hacker News",
-          "score": 507,
+          "score": 502,
           "summary": null
         },
         {
-          "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+          "title": "Attention really is all you need",
+          "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
           "source": "Hacker News",
-          "score": 433,
+          "score": 480,
           "summary": null
         },
         {
-          "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
           "source": "Hacker News",
-          "score": 365,
+          "score": 395,
           "summary": null
         },
         {
-          "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-          "url": "https://olo-desktop.com/",
+          "title": "Gemini Transcribe 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
           "source": "Hacker News",
-          "score": 285,
+          "score": 483,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "KL Rahul to replace Axar Patel as Delhi Capitals captain",
-          "url": "https://www.cricinfo.com/ci/content/story/1566278.html?ex_cid=OTC-RSS",
+          "title": "Pakistan level series after Shamas' 53 and three-wicket final over",
+          "url": "https://www.cricinfo.com/ci/content/story/1566515.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Bangladesh desperate to break duck as gruelling tour moves to T20 leg",
-          "url": "https://www.cricinfo.com/ci/content/story/1566259.html?ex_cid=OTC-RSS",
+          "title": "Paine: Sandpaper saga has 'harmed the game' in Australia",
+          "url": "https://www.cricinfo.com/ci/content/story/1566521.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Tom Haines named Sussex's County Championship captain",
-          "url": "https://www.cricinfo.com/ci/content/story/1566281.html?ex_cid=OTC-RSS",
+          "title": "Starc strikes with new ball as Nicholls continues golden run",
+          "url": "https://www.cricinfo.com/ci/content/story/1566519.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "RR-DC Jaiswal trade in limbo as deadline passes",
-          "url": "https://www.cricinfo.com/ci/content/story/1566269.html?ex_cid=OTC-RSS",
+          "title": "Hermann, Brevis gun down Bangladesh after Tanzid hundred",
+          "url": "https://www.cricinfo.com/ci/content/story/1566502.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Arsenal equal unwanted 63-year record as winless run goes on",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+          "title": "Professional footballers face 'double the risk' of motor neurone disease",
+          "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "How Liverpool's comeback kings were dethroned",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+          "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+          "title": "'Non-negotiable' - Frank rules out January Palace exit for Mateta",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
+          "title": "Chelsea in race for Nusa - Friday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
@@ -137,7 +137,36 @@
     {
       "category": "nba",
       "title": "NBA",
-      "items": []
+      "items": [
+        {
+          "title": "Grading this fascinating Nets-Pelicans trade: What it really means for both teams",
+          "url": "https://www.espn.com/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Sources: Nets acquiring Murphy, Poole from Pelicans for Porter, two 1st-round picks",
+          "url": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Dwyane Wade's son Zaire charged with attempted murder after June arrest",
+          "url": "https://www.espn.com/nba/story/_/id/50747556/dwyane-wade-son-zaire-charged-attempted-murder",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Cavs' 50-point loss sparks team meeting; Harden calls for less talk, more action",
+          "url": "https://www.espn.com/nba/story/_/id/50748890/james-harden-calls-action-cavs-50-point-loss-heat",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        }
+      ]
     }
   ]
 }
