@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T06:38:19.937376+00:00",
+  "mode": "fallback",
+  "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
+  "sections": [
+    {
+      "category": "tech",
+      "title": "Tech",
+      "items": [
+        {
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "source": "Hacker News",
+          "score": 1930,
+          "summary": null
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source": "Hacker News",
+          "score": 1320,
+          "summary": null
+        },
+        {
+          "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+          "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+          "source": "Hacker News",
+          "score": 548,
+          "summary": null
+        },
+        {
+          "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "Hacker News",
+          "score": 421,
+          "summary": null
+        },
+        {
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "Hacker News",
+          "score": 366,
+          "summary": null
+        },
+        {
+          "title": "Jank is being renamed to ClojureNative",
+          "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+          "source": "Hacker News",
+          "score": 350,
+          "summary": null
+        },
+        {
+          "title": "A Statement from Cryptography Researchers",
+          "url": "https://cryptography-letter.ai",
+          "source": "Hacker News",
+          "score": 407,
+          "summary": null
+        },
+        {
+          "title": "Portable Markdown \u2013 A PDF Alternative",
+          "url": "https://portablemarkdown.com",
+          "source": "Hacker News",
+          "score": 322,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "cricket",
+      "title": "Cricket",
+      "items": [
+        {
+          "title": "Maddy Green, bowlers give New Zealand series win",
+          "url": "https://www.cricinfo.com/ci/content/story/1566647.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Rocchiccioli sent for scans after suffering finger injury",
+          "url": "https://www.cricinfo.com/ci/content/story/1566646.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Blundell century lifts New Zealand to lead of 101",
+          "url": "https://www.cricinfo.com/ci/content/story/1566636.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Gay fifty eases finger fears after van Schalkwyk century",
+          "url": "https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "football",
+      "title": "Football",
+      "items": [
+        {
+          "title": "How quiet man Morrison put the boing back in the Baggies",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+          "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Parkinson criticises referee in Wrexham loss by Bolton",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c60md7zdemw3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "nba",
+      "title": "NBA",
+      "items": []
+    }
+  ]
+}
