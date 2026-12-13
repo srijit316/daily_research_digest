@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T06:38:19.937376+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T05:19:32.917835+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "title": "The abc conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
           "source": "Hacker News",
-          "score": 1930,
+          "score": 519,
           "summary": null
         },
         {
-          "title": "GPT-6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "title": "I found re-used images in Alzheimer's papers",
+          "url": "https://science.caseyhandmer.com/alzheimers/",
           "source": "Hacker News",
-          "score": 1320,
+          "score": 422,
           "summary": null
         },
         {
-          "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-          "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+          "title": "How Diplomats See the World",
+          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
           "source": "Hacker News",
-          "score": 548,
+          "score": 707,
           "summary": null
         },
         {
-          "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "url": "https://math.mit.edu/~drew/erh/",
           "source": "Hacker News",
-          "score": 421,
+          "score": 272,
           "summary": null
         },
         {
-          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+          "url": "https://github.com/McFredward/TableTop-Beamer",
           "source": "Hacker News",
-          "score": 366,
+          "score": 312,
           "summary": null
         },
         {
-          "title": "Jank is being renamed to ClojureNative",
-          "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
           "source": "Hacker News",
-          "score": 350,
+          "score": 306,
           "summary": null
         },
         {
-          "title": "A Statement from Cryptography Researchers",
-          "url": "https://cryptography-letter.ai",
+          "title": "Ask HN: What are your favorite niche books?",
+          "url": "https://news.ycombinator.com/item?id=50865757",
           "source": "Hacker News",
-          "score": 407,
+          "score": 307,
           "summary": null
         },
         {
-          "title": "Portable Markdown \u2013 A PDF Alternative",
-          "url": "https://portablemarkdown.com",
+          "title": "Cat Petting Simulator",
+          "url": "https://pet-the-cat.pages.dev/",
           "source": "Hacker News",
-          "score": 322,
+          "score": 197,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Maddy Green, bowlers give New Zealand series win",
-          "url": "https://www.cricinfo.com/ci/content/story/1566647.html?ex_cid=OTC-RSS",
+          "title": "Matthews tops Zulfiqar to take West Indies to T20I series win",
+          "url": "https://www.cricinfo.com/ci/content/story/1566789.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Rocchiccioli sent for scans after suffering finger injury",
-          "url": "https://www.cricinfo.com/ci/content/story/1566646.html?ex_cid=OTC-RSS",
+          "title": "O'Rourke's five keeps New Zealand's victory hopes alive",
+          "url": "https://www.cricinfo.com/ci/content/story/1566784.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Blundell century lifts New Zealand to lead of 101",
-          "url": "https://www.cricinfo.com/ci/content/story/1566636.html?ex_cid=OTC-RSS",
+          "title": "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
+          "url": "https://www.cricinfo.com/ci/content/story/1566404.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Gay fifty eases finger fears after van Schalkwyk century",
-          "url": "https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS",
+          "title": "Ferreira century drives South Africa in rain-wrecked second T20I",
+          "url": "https://www.cricinfo.com/ci/content/story/1566761.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "How quiet man Morrison put the boing back in the Baggies",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo?at_medium=RSS&at_campaign=rss",
+          "title": "Should Liverpool be concerned about a lack of goals at home?",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-          "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+          "title": "Catch up on Saturday's Match of the Day",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035m4p?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Parkinson criticises referee in Wrexham loss by Bolton",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c60md7zdemw3o?at_medium=RSS&at_campaign=rss",
+          "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
+          "url": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
+          "title": "No Lankshear, no problem for Boro - Sam Parkin's EFL takeaways",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
