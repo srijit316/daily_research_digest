@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T05:19:32.917835+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T04:30:12.871729+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "The abc conjecture [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "url": "https://gravitylinux.org/blog/m4-release/",
           "source": "Hacker News",
-          "score": 519,
+          "score": 420,
           "summary": null
         },
         {
-          "title": "I found re-used images in Alzheimer's papers",
-          "url": "https://science.caseyhandmer.com/alzheimers/",
+          "title": "First steps on a new server",
+          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
           "source": "Hacker News",
-          "score": 422,
+          "score": 443,
           "summary": null
         },
         {
-          "title": "How Diplomats See the World",
-          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
           "source": "Hacker News",
-          "score": 707,
+          "score": 376,
           "summary": null
         },
         {
-          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-          "url": "https://math.mit.edu/~drew/erh/",
+          "title": "Disappearing White Christmas",
+          "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+          "source": "Hacker News",
+          "score": 412,
+          "summary": null
+        },
+        {
+          "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
+          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+          "source": "Hacker News",
+          "score": 324,
+          "summary": null
+        },
+        {
+          "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+          "url": "https://vurt.org/articles/leaving-canonical/",
+          "source": "Hacker News",
+          "score": 217,
+          "summary": null
+        },
+        {
+          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
           "source": "Hacker News",
           "score": 272,
           "summary": null
         },
         {
-          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-          "url": "https://github.com/McFredward/TableTop-Beamer",
+          "title": "Young viewers are losing interest in AI-made content",
+          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
           "source": "Hacker News",
-          "score": 312,
-          "summary": null
-        },
-        {
-          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-          "source": "Hacker News",
-          "score": 306,
-          "summary": null
-        },
-        {
-          "title": "Ask HN: What are your favorite niche books?",
-          "url": "https://news.ycombinator.com/item?id=50865757",
-          "source": "Hacker News",
-          "score": 307,
-          "summary": null
-        },
-        {
-          "title": "Cat Petting Simulator",
-          "url": "https://pet-the-cat.pages.dev/",
-          "source": "Hacker News",
-          "score": 197,
+          "score": 192,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Matthews tops Zulfiqar to take West Indies to T20I series win",
-          "url": "https://www.cricinfo.com/ci/content/story/1566789.html?ex_cid=OTC-RSS",
+          "title": "Dale Steyn on playing under Glenn Maxwell: 'I said to him, don't you ever talk to me like that again'",
+          "url": "https://www.cricinfo.com/ci/content/story/1566009.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "O'Rourke's five keeps New Zealand's victory hopes alive",
-          "url": "https://www.cricinfo.com/ci/content/story/1566784.html?ex_cid=OTC-RSS",
+          "title": "Rain has final say as South Africa secure series in five-over washout",
+          "url": "https://www.cricinfo.com/ci/content/story/1566907.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
-          "url": "https://www.cricinfo.com/ci/content/story/1566404.html?ex_cid=OTC-RSS",
+          "title": "Kusal Mendis considering re-entering IPL auction despite PSL deal with Zalmi",
+          "url": "https://www.cricinfo.com/ci/content/story/1566176.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Ferreira century drives South Africa in rain-wrecked second T20I",
-          "url": "https://www.cricinfo.com/ci/content/story/1566761.html?ex_cid=OTC-RSS",
+          "title": "Kusal, Rathnayake outdo Ro-Ko in high-scoring series opener",
+          "url": "https://www.cricinfo.com/ci/content/story/1566894.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Should Liverpool be concerned about a lack of goals at home?",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o?at_medium=RSS&at_campaign=rss",
+          "title": "'They're in a relegation fight' - Rooney's warning to Man Utd",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Catch up on Saturday's Match of the Day",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035m4p?at_medium=RSS&at_campaign=rss",
+          "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
-          "url": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
+          "title": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "No Lankshear, no problem for Boro - Sam Parkin's EFL takeaways",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
+          "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
