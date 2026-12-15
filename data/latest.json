@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T04:30:12.871729+00:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T10:55:14.082767+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-          "url": "https://gravitylinux.org/blog/m4-release/",
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
           "source": "Hacker News",
-          "score": 420,
+          "score": 2184,
           "summary": null
         },
         {
-          "title": "First steps on a new server",
-          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+          "title": "Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
           "source": "Hacker News",
-          "score": 443,
+          "score": 1439,
           "summary": null
         },
         {
-          "title": "AI is writing the equivalent of the public internet every 15 days",
-          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "title": "Permission received from Arm to keep running this site",
+          "url": "https://arm.jonpalmisc.com/?date=20261214",
           "source": "Hacker News",
-          "score": 376,
+          "score": 814,
           "summary": null
         },
         {
-          "title": "Disappearing White Christmas",
-          "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
           "source": "Hacker News",
-          "score": 412,
+          "score": 639,
           "summary": null
         },
         {
-          "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
-          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+          "title": "HashiCorp HCP Terraform is still down after the weekend",
+          "url": "https://status.hashicorp.com",
           "source": "Hacker News",
-          "score": 324,
+          "score": 646,
           "summary": null
         },
         {
-          "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
-          "url": "https://vurt.org/articles/leaving-canonical/",
+          "title": "Gemini Agent",
+          "url": "https://gemini.google/overview/agent/",
           "source": "Hacker News",
-          "score": 217,
+          "score": 544,
           "summary": null
         },
         {
-          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "title": "No home",
+          "url": "https://ethanmarcotte.com/wrote/no-home/",
           "source": "Hacker News",
-          "score": 272,
+          "score": 456,
           "summary": null
         },
         {
-          "title": "Young viewers are losing interest in AI-made content",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+          "title": "Technical Review at Oxide",
+          "url": "https://rfd.shared.oxide.computer/rfd/0801",
           "source": "Hacker News",
-          "score": 192,
+          "score": 379,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Dale Steyn on playing under Glenn Maxwell: 'I said to him, don't you ever talk to me like that again'",
-          "url": "https://www.cricinfo.com/ci/content/story/1566009.html?ex_cid=OTC-RSS",
+          "title": "Bracewell signs PSL deal despite being in IPL auction; Brook declines Sultans offer",
+          "url": "https://www.cricinfo.com/ci/content/story/1567079.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Rain has final say as South Africa secure series in five-over washout",
-          "url": "https://www.cricinfo.com/ci/content/story/1566907.html?ex_cid=OTC-RSS",
+          "title": "India look to restore normalcy as Sri Lanka eye milestone win",
+          "url": "https://www.cricinfo.com/ci/content/story/1567068.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Kusal Mendis considering re-entering IPL auction despite PSL deal with Zalmi",
-          "url": "https://www.cricinfo.com/ci/content/story/1566176.html?ex_cid=OTC-RSS",
+          "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
+          "url": "https://www.cricinfo.com/ci/content/story/1567033.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Kusal, Rathnayake outdo Ro-Ko in high-scoring series opener",
-          "url": "https://www.cricinfo.com/ci/content/story/1566894.html?ex_cid=OTC-RSS",
+          "title": "Sharp to the fore again as New Zealand canter to T20I series sweep",
+          "url": "https://www.cricinfo.com/ci/content/story/1567060.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "'They're in a relegation fight' - Rooney's warning to Man Utd",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
+          "title": "European football agrees deal to protect player welfare",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+          "title": "Ex-Scotland defender Pressley resigns as Dundee boss",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss",
+          "title": "Bradford expect 'world class' Man City opposition",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+          "title": "The Irishman thriving in Norway after leaving Liverpool",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null

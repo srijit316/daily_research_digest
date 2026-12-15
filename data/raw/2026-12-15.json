@@ -1,0 +1,709 @@
+{
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-15T10:55:08.353457+00:00",
+  "item_count": 78,
+  "items": [
+    {
+      "id": "ae819e39d3f5",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 639,
+      "published_at": "2026-12-15T00:41:50+00:00"
+    },
+    {
+      "id": "a05cb07b4c06",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 1439,
+      "published_at": "2026-12-14T19:02:44+00:00"
+    },
+    {
+      "id": "1f8e1fd86fa0",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 2184,
+      "published_at": "2026-12-14T12:40:17+00:00"
+    },
+    {
+      "id": "f82cca77255a",
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 379,
+      "published_at": "2026-12-14T19:25:33+00:00"
+    },
+    {
+      "id": "baeb5cb495d6",
+      "title": "Beal's Conjecture Solved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 69,
+      "published_at": "2026-12-15T08:37:12+00:00"
+    },
+    {
+      "id": "a93e48f13411",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 344,
+      "published_at": "2026-12-14T20:43:21+00:00"
+    },
+    {
+      "id": "ecfcf8a89c39",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 238,
+      "published_at": "2026-12-14T21:12:33+00:00"
+    },
+    {
+      "id": "63400dc6d7e5",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "url": "https://taggart-tech.com/edge/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 118,
+      "published_at": "2026-12-15T01:44:10+00:00"
+    },
+    {
+      "id": "02e057cfc93d",
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 456,
+      "published_at": "2026-12-14T18:15:13+00:00"
+    },
+    {
+      "id": "b9456b2e0643",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 544,
+      "published_at": "2026-12-14T17:12:31+00:00"
+    },
+    {
+      "id": "e10e49d05efc",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 646,
+      "published_at": "2026-12-14T12:58:59+00:00"
+    },
+    {
+      "id": "2dfb82b18cc3",
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 316,
+      "published_at": "2026-12-14T19:14:50+00:00"
+    },
+    {
+      "id": "909d9f3ffd2d",
+      "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
+      "url": "https://erdos.dev/polyhedra/#cuboctahedron",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 6,
+      "published_at": "2026-12-14T11:12:09+00:00"
+    },
+    {
+      "id": "cd810a923d14",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 358,
+      "published_at": "2026-12-14T18:00:33+00:00"
+    },
+    {
+      "id": "dc160bbf8123",
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 814,
+      "published_at": "2026-12-14T18:28:49+00:00"
+    },
+    {
+      "id": "d56d88630d63",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 199,
+      "published_at": "2026-12-14T18:25:33+00:00"
+    },
+    {
+      "id": "87ab48479900",
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 85,
+      "published_at": "2026-12-15T01:41:33+00:00"
+    },
+    {
+      "id": "1135b00329c4",
+      "title": "Verification of the Alp\u00f6ge\u2013Anonymous\u2013Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 106,
+      "published_at": "2026-12-15T00:05:28+00:00"
+    },
+    {
+      "id": "117294a9d4e1",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 262,
+      "published_at": "2026-12-14T17:30:31+00:00"
+    },
+    {
+      "id": "8d930c901fd0",
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 300,
+      "published_at": "2026-12-14T15:21:29+00:00"
+    },
+    {
+      "id": "4718acfa4fcf",
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 122,
+      "published_at": "2026-12-14T16:01:18+00:00"
+    },
+    {
+      "id": "ebe1fc65cf24",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 192,
+      "published_at": "2026-12-14T16:41:25+00:00"
+    },
+    {
+      "id": "2d99a3143649",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 61,
+      "published_at": "2026-12-15T01:24:02+00:00"
+    },
+    {
+      "id": "946b2566fade",
+      "title": "Simulating iOS and Android",
+      "url": "https://peachsim.com/why",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 221,
+      "published_at": "2026-12-14T18:45:56+00:00"
+    },
+    {
+      "id": "34bcc91bb8c4",
+      "title": "Oracle said it immediately sold Microsoft\u2019s abandoned GPUs",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-15T01:06:42+00:00"
+    },
+    {
+      "id": "aa83af113eb3",
+      "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-15T00:46:47+00:00"
+    },
+    {
+      "id": "2d11116426ae",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T23:13:28+00:00"
+    },
+    {
+      "id": "84ba1eb00f30",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T20:41:52+00:00"
+    },
+    {
+      "id": "dd0a1ccf9ed9",
+      "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T19:38:11+00:00"
+    },
+    {
+      "id": "91f91bd975c7",
+      "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T19:32:28+00:00"
+    },
+    {
+      "id": "6af685b932d8",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T19:20:57+00:00"
+    },
+    {
+      "id": "72bca0343884",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T19:13:47+00:00"
+    },
+    {
+      "id": "827379ded956",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T18:17:53+00:00"
+    },
+    {
+      "id": "c2e665a36abd",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T17:49:03+00:00"
+    },
+    {
+      "id": "5194aaaa867e",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T17:00:00+00:00"
+    },
+    {
+      "id": "9c625edf745d",
+      "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T17:00:00+00:00"
+    },
+    {
+      "id": "a4419ff3cd8c",
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T16:42:43+00:00"
+    },
+    {
+      "id": "f752e7317286",
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T16:38:52+00:00"
+    },
+    {
+      "id": "8be2ffb87a34",
+      "title": "This iPhone app re-creates the iPod \u2014 and turns the Duo into an iTunes library",
+      "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T16:21:38+00:00"
+    },
+    {
+      "id": "ea08f0eeeb30",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T23:29:12+00:00"
+    },
+    {
+      "id": "7b20c8fa65c9",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T22:00:00+00:00"
+    },
+    {
+      "id": "e5a75c64fc58",
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T20:48:44+00:00"
+    },
+    {
+      "id": "0c460222c995",
+      "title": "One label is about to change how you shop online",
+      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T19:41:50+00:00"
+    },
+    {
+      "id": "a88f38f77d6d",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T19:00:00+00:00"
+    },
+    {
+      "id": "6766033d8d60",
+      "title": "Apple\u2019s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T18:32:19+00:00"
+    },
+    {
+      "id": "be787ef52f61",
+      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+      "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T18:17:55+00:00"
+    },
+    {
+      "id": "568ba423a4c2",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T18:16:12+00:00"
+    },
+    {
+      "id": "ae77276cff23",
+      "title": "Apple CEO John Ternus says he uses AI \u2018many times a day,\u2019 and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T17:37:01+00:00"
+    },
+    {
+      "id": "beb531d9ede5",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-14T17:00:00+00:00"
+    },
+    {
+      "id": "484a10251893",
+      "title": "Bracewell signs PSL deal despite being in IPL auction; Brook declines Sultans offer",
+      "url": "https://www.cricinfo.com/ci/content/story/1567079.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-15T10:06:45+00:00"
+    },
+    {
+      "id": "215d4710889e",
+      "title": "India look to restore normalcy as Sri Lanka eye milestone win",
+      "url": "https://www.cricinfo.com/ci/content/story/1567068.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-15T08:23:21+00:00"
+    },
+    {
+      "id": "7fa4cc57d443",
+      "title": "Sharp to the fore again as New Zealand canter to T20I series sweep",
+      "url": "https://www.cricinfo.com/ci/content/story/1567060.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-15T06:57:28+00:00"
+    },
+    {
+      "id": "85b738c2ebd9",
+      "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
+      "url": "https://www.cricinfo.com/ci/content/story/1567033.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-15T07:06:57+00:00"
+    },
+    {
+      "id": "eee25b7ca891",
+      "title": "Explainer: How PSL has found a way to poach players from IPL",
+      "url": "https://www.cricinfo.com/ci/content/story/1566972.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-15T06:54:37+00:00"
+    },
+    {
+      "id": "f4c9f2e77ea2",
+      "title": "BBL previews: Stokes vs Warner to start Strikers, Thunder seasons",
+      "url": "https://www.cricinfo.com/ci/content/story/1566504.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-14T20:03:37+00:00"
+    },
+    {
+      "id": "148587e5b210",
+      "title": "Marsh signs record USD 8.4 million three-year deal with Hyderabad Kingsmen",
+      "url": "https://www.cricinfo.com/ci/content/story/1567028.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-14T17:58:20+00:00"
+    },
+    {
+      "id": "550b4ced714b",
+      "title": "ACB issues Hundred threat amid NOCs tussle with ECB",
+      "url": "https://www.cricinfo.com/ci/content/story/1567027.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-14T17:33:08+00:00"
+    },
+    {
+      "id": "045279c7e7c6",
+      "title": "Brydon Carse comes in from the cold with Test, ODI squad recalls",
+      "url": "https://www.cricinfo.com/ci/content/story/1566953.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-14T17:07:15+00:00"
+    },
+    {
+      "id": "ced0b152c4a1",
+      "title": "Home-spun Lawrence faces test of his allround credentials",
+      "url": "https://www.cricinfo.com/ci/content/story/1567017.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-14T16:46:31+00:00"
+    },
+    {
+      "id": "156a74fd145e",
+      "title": "Naqvi gets maiden ODI call-up for Zimbabwe's historic tour of India; Ngarava still unavailable",
+      "url": "https://www.cricinfo.com/ci/content/story/1567007.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-14T16:00:00+00:00"
+    },
+    {
+      "id": "ee608661beae",
+      "title": "Paul Franks named Glamorgan head coach",
+      "url": "https://www.cricinfo.com/ci/content/story/1566965.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-14T12:51:30+00:00"
+    },
+    {
+      "id": "7116f5427a92",
+      "title": "IPL open to reviewing players' salaries to deter overseas talent exodus",
+      "url": "https://www.cricinfo.com/ci/content/story/1566963.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-14T12:30:48+00:00"
+    },
+    {
+      "id": "de14ce4bd080",
+      "title": "Raza decides not to put his name in IPL auction despite BCCI's request",
+      "url": "https://www.cricinfo.com/ci/content/story/1566961.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-14T11:51:17+00:00"
+    },
+    {
+      "id": "353a4d330ce7",
+      "title": "DC appoint KL Rahul as captain for IPL 2027",
+      "url": "https://www.cricinfo.com/ci/content/story/1566958.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-14T10:34:37+00:00"
+    },
+    {
+      "id": "b755e89cf5bf",
+      "title": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-14T23:10:23+00:00"
+    },
+    {
+      "id": "96218babd3b0",
+      "title": "The weird and wonderful phenomenon of 'positionless' players",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-15T07:03:21+00:00"
+    },
+    {
+      "id": "f5cf59e68e4f",
+      "title": "Ex-Scotland defender Pressley resigns as Dundee boss",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-15T10:14:09+00:00"
+    },
+    {
+      "id": "0e43ae82e891",
+      "title": "Bradford expect 'world class' Man City opposition",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-15T09:43:04+00:00"
+    },
+    {
+      "id": "64191d20feda",
+      "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-14T23:43:46+00:00"
+    },
+    {
+      "id": "4c18e82abfea",
+      "title": "'A lot of confusion' - why isn't Earps starting for London City?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-15T07:16:16+00:00"
+    },
+    {
+      "id": "4cdfec493f03",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-14T23:05:20+00:00"
+    },
+    {
+      "id": "ed6151effb7c",
+      "title": "The Irishman thriving in Norway after leaving Liverpool",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-15T07:51:12+00:00"
+    },
+    {
+      "id": "130c4cbe4c3a",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn704rkepv3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-15T06:34:04+00:00"
+    },
+    {
+      "id": "b2c44a343f04",
+      "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-14T23:25:21+00:00"
+    },
+    {
+      "id": "deb29d4f1a39",
+      "title": "European football agrees deal to protect player welfare",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-15T10:46:04+00:00"
+    },
+    {
+      "id": "4cbf0e26f497",
+      "title": "'Brain team & the professor' - how Hull City are defying the odds",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-14T22:00:38+00:00"
+    },
+    {
+      "id": "90ef12f1a827",
+      "title": "Hull punish Spurs' early errors to extend unbeaten run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-14T22:32:57+00:00"
+    },
+    {
+      "id": "357afdfd48f9",
+      "title": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-14T23:06:09+00:00"
+    }
+  ]
+}

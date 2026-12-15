@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T10:55:14.082767+00:00",
+  "mode": "fallback",
+  "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
+  "sections": [
+    {
+      "category": "tech",
+      "title": "Tech",
+      "items": [
+        {
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "source": "Hacker News",
+          "score": 2184,
+          "summary": null
+        },
+        {
+          "title": "Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "source": "Hacker News",
+          "score": 1439,
+          "summary": null
+        },
+        {
+          "title": "Permission received from Arm to keep running this site",
+          "url": "https://arm.jonpalmisc.com/?date=20261214",
+          "source": "Hacker News",
+          "score": 814,
+          "summary": null
+        },
+        {
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "source": "Hacker News",
+          "score": 639,
+          "summary": null
+        },
+        {
+          "title": "HashiCorp HCP Terraform is still down after the weekend",
+          "url": "https://status.hashicorp.com",
+          "source": "Hacker News",
+          "score": 646,
+          "summary": null
+        },
+        {
+          "title": "Gemini Agent",
+          "url": "https://gemini.google/overview/agent/",
+          "source": "Hacker News",
+          "score": 544,
+          "summary": null
+        },
+        {
+          "title": "No home",
+          "url": "https://ethanmarcotte.com/wrote/no-home/",
+          "source": "Hacker News",
+          "score": 456,
+          "summary": null
+        },
+        {
+          "title": "Technical Review at Oxide",
+          "url": "https://rfd.shared.oxide.computer/rfd/0801",
+          "source": "Hacker News",
+          "score": 379,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "cricket",
+      "title": "Cricket",
+      "items": [
+        {
+          "title": "Bracewell signs PSL deal despite being in IPL auction; Brook declines Sultans offer",
+          "url": "https://www.cricinfo.com/ci/content/story/1567079.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "India look to restore normalcy as Sri Lanka eye milestone win",
+          "url": "https://www.cricinfo.com/ci/content/story/1567068.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
+          "url": "https://www.cricinfo.com/ci/content/story/1567033.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Sharp to the fore again as New Zealand canter to T20I series sweep",
+          "url": "https://www.cricinfo.com/ci/content/story/1567060.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "football",
+      "title": "Football",
+      "items": [
+        {
+          "title": "European football agrees deal to protect player welfare",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Ex-Scotland defender Pressley resigns as Dundee boss",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Bradford expect 'world class' Man City opposition",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "The Irishman thriving in Norway after leaving Liverpool",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "nba",
+      "title": "NBA",
+      "items": []
+    }
+  ]
+}
