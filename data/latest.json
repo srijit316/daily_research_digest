@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:55:14.082767+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T06:41:27.397168+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "DeepSeek-v4.1-Flash-1214",
-          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "url": "https://github.com/lostfnm/hotd0g",
           "source": "Hacker News",
-          "score": 2184,
+          "score": 2021,
           "summary": null
         },
         {
-          "title": "Skydive",
-          "url": "https://openai.com/index/meet-skydive/",
+          "title": "OpenPilot 1.0",
+          "url": "https://blog.comma.ai/openpilot1.0/",
           "source": "Hacker News",
-          "score": 1439,
+          "score": 748,
           "summary": null
         },
         {
-          "title": "Permission received from Arm to keep running this site",
-          "url": "https://arm.jonpalmisc.com/?date=20261214",
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "url": "https://openintelligence.foundation/protect-open-models/",
           "source": "Hacker News",
-          "score": 814,
+          "score": 637,
           "summary": null
         },
         {
-          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
           "source": "Hacker News",
-          "score": 639,
+          "score": 485,
           "summary": null
         },
         {
-          "title": "HashiCorp HCP Terraform is still down after the weekend",
-          "url": "https://status.hashicorp.com",
+          "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+          "url": "https://www.health100.com/phr_privacy_policy",
           "source": "Hacker News",
-          "score": 646,
+          "score": 362,
           "summary": null
         },
         {
-          "title": "Gemini Agent",
-          "url": "https://gemini.google/overview/agent/",
+          "title": "Gemini Decision 2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
           "source": "Hacker News",
-          "score": 544,
+          "score": 339,
           "summary": null
         },
         {
-          "title": "No home",
-          "url": "https://ethanmarcotte.com/wrote/no-home/",
+          "title": "Go Contributions in the LLM Era",
+          "url": "https://go.dev/blog/llm-era",
           "source": "Hacker News",
-          "score": 456,
+          "score": 390,
           "summary": null
         },
         {
-          "title": "Technical Review at Oxide",
-          "url": "https://rfd.shared.oxide.computer/rfd/0801",
+          "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+          "url": "https://news.ycombinator.com/item?id=50908326",
           "source": "Hacker News",
-          "score": 379,
+          "score": 306,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Bracewell signs PSL deal despite being in IPL auction; Brook declines Sultans offer",
-          "url": "https://www.cricinfo.com/ci/content/story/1567079.html?ex_cid=OTC-RSS",
+          "title": "BBL previews: Ellis, David key for Hurricanes; Stars lose Stoinis",
+          "url": "https://www.cricinfo.com/ci/content/story/1566693.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "India look to restore normalcy as Sri Lanka eye milestone win",
-          "url": "https://www.cricinfo.com/ci/content/story/1567068.html?ex_cid=OTC-RSS",
+          "title": "Fatima Sana does it with ball and bat as Pakistan go 1-0 up against West Indies",
+          "url": "https://www.cricinfo.com/ci/content/story/1567181.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
-          "url": "https://www.cricinfo.com/ci/content/story/1567033.html?ex_cid=OTC-RSS",
+          "title": "IPL 2027 to be played from March 27 to May 30",
+          "url": "https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Sharp to the fore again as New Zealand canter to T20I series sweep",
-          "url": "https://www.cricinfo.com/ci/content/story/1567060.html?ex_cid=OTC-RSS",
+          "title": "Test of endurance ramps up as injuries hit both Australia and New Zealand",
+          "url": "https://www.cricinfo.com/ci/content/story/1567173.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "European football agrees deal to protect player welfare",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
+          "title": "Cherki's perfect response serves as reminder of magical talent",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Ex-Scotland defender Pressley resigns as Dundee boss",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no?at_medium=RSS&at_campaign=rss",
+          "title": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Bradford expect 'world class' Man City opposition",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo?at_medium=RSS&at_campaign=rss",
+          "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
+          "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "The Irishman thriving in Norway after leaving Liverpool",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
+          "title": "Swansea City stronger after Matos exit - Gorringe",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
@@ -137,7 +137,36 @@
     {
       "category": "nba",
       "title": "NBA",
-      "items": []
+      "items": [
+        {
+          "title": "What's next for Damian Lillard? Here's everything we know so far",
+          "url": "https://www.espn.com/nba/story/_/id/50791892/damian-lillard-portland-trail-blazers-blood-clots-next",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "\ud83d\udcca Newcomer rankings: Where LeBron, Giannis and others check in",
+          "url": "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Blazers' Lillard says he doesn't have blood clot",
+          "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "DOJ: Ex-Lakers asst. Jones sold injury info from Lue without Clips coach knowing",
+          "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        }
+      ]
     }
   ]
 }

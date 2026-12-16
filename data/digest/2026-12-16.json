@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T06:41:27.397168+00:00",
+  "mode": "fallback",
+  "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
+  "sections": [
+    {
+      "category": "tech",
+      "title": "Tech",
+      "items": [
+        {
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "url": "https://github.com/lostfnm/hotd0g",
+          "source": "Hacker News",
+          "score": 2021,
+          "summary": null
+        },
+        {
+          "title": "OpenPilot 1.0",
+          "url": "https://blog.comma.ai/openpilot1.0/",
+          "source": "Hacker News",
+          "score": 748,
+          "summary": null
+        },
+        {
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "url": "https://openintelligence.foundation/protect-open-models/",
+          "source": "Hacker News",
+          "score": 637,
+          "summary": null
+        },
+        {
+          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+          "source": "Hacker News",
+          "score": 485,
+          "summary": null
+        },
+        {
+          "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+          "url": "https://www.health100.com/phr_privacy_policy",
+          "source": "Hacker News",
+          "score": 362,
+          "summary": null
+        },
+        {
+          "title": "Gemini Decision 2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "source": "Hacker News",
+          "score": 339,
+          "summary": null
+        },
+        {
+          "title": "Go Contributions in the LLM Era",
+          "url": "https://go.dev/blog/llm-era",
+          "source": "Hacker News",
+          "score": 390,
+          "summary": null
+        },
+        {
+          "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+          "url": "https://news.ycombinator.com/item?id=50908326",
+          "source": "Hacker News",
+          "score": 306,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "cricket",
+      "title": "Cricket",
+      "items": [
+        {
+          "title": "BBL previews: Ellis, David key for Hurricanes; Stars lose Stoinis",
+          "url": "https://www.cricinfo.com/ci/content/story/1566693.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Fatima Sana does it with ball and bat as Pakistan go 1-0 up against West Indies",
+          "url": "https://www.cricinfo.com/ci/content/story/1567181.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "IPL 2027 to be played from March 27 to May 30",
+          "url": "https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Test of endurance ramps up as injuries hit both Australia and New Zealand",
+          "url": "https://www.cricinfo.com/ci/content/story/1567173.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "football",
+      "title": "Football",
+      "items": [
+        {
+          "title": "Cherki's perfect response serves as reminder of magical talent",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
+          "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Swansea City stronger after Matos exit - Gorringe",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "nba",
+      "title": "NBA",
+      "items": [
+        {
+          "title": "What's next for Damian Lillard? Here's everything we know so far",
+          "url": "https://www.espn.com/nba/story/_/id/50791892/damian-lillard-portland-trail-blazers-blood-clots-next",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "\ud83d\udcca Newcomer rankings: Where LeBron, Giannis and others check in",
+          "url": "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Blazers' Lillard says he doesn't have blood clot",
+          "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "DOJ: Ex-Lakers asst. Jones sold injury info from Lue without Clips coach knowing",
+          "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        }
+      ]
+    }
+  ]
+}
