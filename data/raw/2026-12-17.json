@@ -1,0 +1,754 @@
+{
+  "date": "2026-12-17",
+  "fetched_at": "2026-12-17T18:33:23.207250+00:00",
+  "item_count": 83,
+  "items": [
+    {
+      "id": "45a93c46fa75",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 775,
+      "published_at": "2026-12-17T14:24:52+00:00"
+    },
+    {
+      "id": "883d468a9108",
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 496,
+      "published_at": "2026-12-17T15:01:06+00:00"
+    },
+    {
+      "id": "773bfe3304b7",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 172,
+      "published_at": "2026-12-17T16:45:43+00:00"
+    },
+    {
+      "id": "4f282129605c",
+      "title": "Mistral 5 Flash and Nano",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 278,
+      "published_at": "2026-12-17T16:05:10+00:00"
+    },
+    {
+      "id": "98485e87b11c",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 141,
+      "published_at": "2026-12-17T17:05:34+00:00"
+    },
+    {
+      "id": "1d46e6945cb8",
+      "title": "1Password incident fake interview to production in 21 minutes",
+      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 67,
+      "published_at": "2026-12-17T17:40:40+00:00"
+    },
+    {
+      "id": "e621cbb3e635",
+      "title": "Mistral 5 Flash",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 48,
+      "published_at": "2026-12-17T17:56:25+00:00"
+    },
+    {
+      "id": "9006d171ebc7",
+      "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+      "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 208,
+      "published_at": "2026-12-17T15:52:14+00:00"
+    },
+    {
+      "id": "3d0c313841b4",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 2363,
+      "published_at": "2026-12-16T23:44:46+00:00"
+    },
+    {
+      "id": "2dca75d021ad",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 411,
+      "published_at": "2026-12-17T14:24:41+00:00"
+    },
+    {
+      "id": "ea1cc6005f36",
+      "title": "1Password Autofill Leaked Name, Email and Card Digits",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 30,
+      "published_at": "2026-12-17T17:43:42+00:00"
+    },
+    {
+      "id": "867f4f31e36a",
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 164,
+      "published_at": "2026-12-17T14:22:02+00:00"
+    },
+    {
+      "id": "80ce1a27b74a",
+      "title": "WebKit Features for Safari 27.3",
+      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 51,
+      "published_at": "2026-12-17T16:40:27+00:00"
+    },
+    {
+      "id": "b2935d86292c",
+      "title": "Go 1.28 Release Candidate is released",
+      "url": "https://go.dev/doc/go1.28",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 36,
+      "published_at": "2026-12-17T17:08:18+00:00"
+    },
+    {
+      "id": "8590f9f1609f",
+      "title": "USB Lidar",
+      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 97,
+      "published_at": "2026-12-17T15:17:25+00:00"
+    },
+    {
+      "id": "694621226899",
+      "title": "The Shrinking Half-Life of an Inference Advantage",
+      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 26,
+      "published_at": "2026-12-17T17:02:18+00:00"
+    },
+    {
+      "id": "9d4497b24d3e",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 3780,
+      "published_at": "2026-12-16T18:58:40+00:00"
+    },
+    {
+      "id": "29fb05998b75",
+      "title": "Evolving a Coding Font for Astigmatism",
+      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 82,
+      "published_at": "2026-12-16T21:03:11+00:00"
+    },
+    {
+      "id": "ff35ffb912af",
+      "title": "Bumbition \u2013 An alternative route to success in life",
+      "url": "https://www.noahpinion.blog/p/bumbition",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 11,
+      "published_at": "2026-12-17T07:21:02+00:00"
+    },
+    {
+      "id": "4c09a37bc957",
+      "title": "A newly discovered material superconducts at a record-breaking 0\u00b0C",
+      "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 10,
+      "published_at": "2026-12-17T17:45:38+00:00"
+    },
+    {
+      "id": "5305cc29dec7",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 570,
+      "published_at": "2026-12-17T09:18:12+00:00"
+    },
+    {
+      "id": "5f3d43427512",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 1641,
+      "published_at": "2026-12-16T19:58:25+00:00"
+    },
+    {
+      "id": "e3a83759ed4e",
+      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+      "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 164,
+      "published_at": "2026-12-17T14:45:10+00:00"
+    },
+    {
+      "id": "c9db9385ff1f",
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 796,
+      "published_at": "2026-12-16T22:05:48+00:00"
+    },
+    {
+      "id": "4fee585be288",
+      "title": "US population sees sharp decline in growth as more leave country than enter",
+      "url": "https://www.bbc.com/news/articles/cq4gnn299rddo",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 98,
+      "published_at": "2026-12-17T16:29:24+00:00"
+    },
+    {
+      "id": "b5bd8a025f35",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 600,
+      "published_at": "2026-12-17T00:04:32+00:00"
+    },
+    {
+      "id": "728bc3adf455",
+      "title": "Is it time to build a new Vulkan runtime?",
+      "url": "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 10,
+      "published_at": "2026-12-17T16:17:13+00:00"
+    },
+    {
+      "id": "323953da4085",
+      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+      "url": "https://news.ycombinator.com/item?id=50936068",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 99,
+      "published_at": "2026-12-17T14:18:13+00:00"
+    },
+    {
+      "id": "76c0668f7fa6",
+      "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T18:29:37+00:00"
+    },
+    {
+      "id": "c202a2d7eca8",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T18:09:35+00:00"
+    },
+    {
+      "id": "c8730a398a65",
+      "title": "Meta\u2019s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T18:00:31+00:00"
+    },
+    {
+      "id": "c2548b031d4f",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T18:00:08+00:00"
+    },
+    {
+      "id": "20d7738e2d90",
+      "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T17:42:57+00:00"
+    },
+    {
+      "id": "130d159fbca7",
+      "title": "Suno\u2019s new Spin feature lets users remix AI music without writing prompts",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T17:30:00+00:00"
+    },
+    {
+      "id": "bf1d22588e66",
+      "title": "Pool introduces \u2018Sign in with Photos\u2019 to give apps smarter access to your camera roll",
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "id": "fbd471c91c49",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "id": "9cbe9561140a",
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T16:57:03+00:00"
+    },
+    {
+      "id": "ac77a2305e26",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T16:00:00+00:00"
+    },
+    {
+      "id": "5537250a4071",
+      "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T15:21:16+00:00"
+    },
+    {
+      "id": "68b2281ef8dc",
+      "title": "TikTok fined $2B by EU over harmful impact of its \u2018addictive design\u2019",
+      "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T15:14:50+00:00"
+    },
+    {
+      "id": "e8db62dccb81",
+      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+      "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T15:00:00+00:00"
+    },
+    {
+      "id": "0ce3a2b94200",
+      "title": "Spotify now lets users upload and stream their own audio across devices",
+      "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T14:39:21+00:00"
+    },
+    {
+      "id": "837108cf9ff0",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T14:30:22+00:00"
+    },
+    {
+      "id": "bd3f7bc849b7",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T18:12:25+00:00"
+    },
+    {
+      "id": "afc9bbeb56b5",
+      "title": "Nintendo\u2019s Switch 2 Sports Resort bundle is $50 off for the holidays",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T18:12:00+00:00"
+    },
+    {
+      "id": "76c879caa8eb",
+      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+      "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T16:32:31+00:00"
+    },
+    {
+      "id": "d94a5a114e02",
+      "title": "The Halide camera app is now faster at capturing photos",
+      "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T15:50:56+00:00"
+    },
+    {
+      "id": "805d32395b3e",
+      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+      "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T15:41:55+00:00"
+    },
+    {
+      "id": "0fefa541990c",
+      "title": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T15:00:00+00:00"
+    },
+    {
+      "id": "bc5e14e13c76",
+      "title": "GTA VI had the biggest game launch in US history",
+      "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T14:54:28+00:00"
+    },
+    {
+      "id": "ced7ace1ba48",
+      "title": "GTA VI has made me obsessed with virtual photography",
+      "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T14:00:00+00:00"
+    },
+    {
+      "id": "beea060f0914",
+      "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T13:30:00+00:00"
+    },
+    {
+      "id": "08f2e8ddc01e",
+      "title": "TikTok hit with record $1.6 billion EU fine over \u2018addictive\u2019 design",
+      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-17T13:07:21+00:00"
+    },
+    {
+      "id": "6a7f5e5d90f9",
+      "title": "Tribe relishes Test debut, bat raise, bruises and all",
+      "url": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T18:04:41+00:00"
+    },
+    {
+      "id": "b2a66677411f",
+      "title": "ECB introduce new financial framework to guard against county overspending",
+      "url": "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T18:01:29+00:00"
+    },
+    {
+      "id": "0f0d15622226",
+      "title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
+      "url": "https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T17:24:45+00:00"
+    },
+    {
+      "id": "cdd8f1a48bc7",
+      "title": "Steve Elworthy to step down as Surrey chief executive",
+      "url": "https://www.cricinfo.com/ci/content/story/1567490.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T17:18:15+00:00"
+    },
+    {
+      "id": "78b21ae19beb",
+      "title": "Danny Briggs to captain Sussex in T20 Blast",
+      "url": "https://www.cricinfo.com/ci/content/story/1567489.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T16:51:30+00:00"
+    },
+    {
+      "id": "3c94b788f9a0",
+      "title": "Anrich Nortje busts a gut to turn opening day South Africa's way",
+      "url": "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T16:16:37+00:00"
+    },
+    {
+      "id": "f96fb171056c",
+      "title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone",
+      "url": "https://www.cricinfo.com/ci/content/story/1567480.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T14:51:49+00:00"
+    },
+    {
+      "id": "91cd87b67566",
+      "title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
+      "url": "https://www.cricinfo.com/ci/content/story/1567473.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T13:25:07+00:00"
+    },
+    {
+      "id": "ebf3535c249c",
+      "title": "Mark Alleyne departs as Gloucestershire head coach",
+      "url": "https://www.cricinfo.com/ci/content/story/1567453.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T10:20:55+00:00"
+    },
+    {
+      "id": "0b12c07fc85e",
+      "title": "Starc brings Australia back after Latham and Conway hit fifties",
+      "url": "https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T08:36:38+00:00"
+    },
+    {
+      "id": "62faf517fa01",
+      "title": "Tribe makes Test debut at Wanderers as Smith is ruled out with illness",
+      "url": "https://www.cricinfo.com/ci/content/story/1567431.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T08:25:26+00:00"
+    },
+    {
+      "id": "eabb07e44d36",
+      "title": "Kishan on Siraj: 'We all feel for him and we all want him to get those wickets'",
+      "url": "https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T08:22:44+00:00"
+    },
+    {
+      "id": "27924f2c4d53",
+      "title": "CA CEO: Perth pitch lacked 'true characteristics' for the venue",
+      "url": "https://www.cricinfo.com/ci/content/story/1567412.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T05:31:39+00:00"
+    },
+    {
+      "id": "15e529f15d28",
+      "title": "Sangakkara: Jaiswal 'wanted to explore some options' but is 'fully committed' to Rajasthan Royals",
+      "url": "https://www.cricinfo.com/ci/content/story/1567406.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T04:43:47+00:00"
+    },
+    {
+      "id": "f552074a8411",
+      "title": "Warner, Bancroft club fifties but Rauf seals Adelaide Strikers victory",
+      "url": "https://www.cricinfo.com/ci/content/story/1567380.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-17T00:44:23+00:00"
+    },
+    {
+      "id": "b070837a4f43",
+      "title": "Will Sheikh Mansour be forced to sell Man City?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T09:55:54+00:00"
+    },
+    {
+      "id": "a8d11ac38558",
+      "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T16:29:22+00:00"
+    },
+    {
+      "id": "f7ced1f3964a",
+      "title": "Ex-England star Ince charged with assaulting police officer",
+      "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T15:31:35+00:00"
+    },
+    {
+      "id": "3a17aea8dbf2",
+      "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+      "url": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T06:24:11+00:00"
+    },
+    {
+      "id": "906f4b54eb76",
+      "title": "Edwards in Norwich frame as Canaries assess options",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T14:54:53+00:00"
+    },
+    {
+      "id": "8715c0606f73",
+      "title": "England's World Cup group stage TV picks revealed",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T13:00:10+00:00"
+    },
+    {
+      "id": "092f65059846",
+      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T17:35:39+00:00"
+    },
+    {
+      "id": "d7ae06b2a108",
+      "title": "Rangers' Neil out for two months after operation",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T14:20:42+00:00"
+    },
+    {
+      "id": "2c106f9b97bd",
+      "title": "Earps saves five penalties in London City shootout win",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T10:06:15+00:00"
+    },
+    {
+      "id": "2bfc815c17b7",
+      "title": "Belgian FA considers legal action against Fifa over Balogun",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T11:05:43+00:00"
+    },
+    {
+      "id": "d2c2d6d04461",
+      "title": "Can Palmer salvage his season with Chelsea?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T07:13:29+00:00"
+    },
+    {
+      "id": "ab1e040b93a6",
+      "title": "Ipswich boss O'Neil's future uncertain before Brighton match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T12:50:33+00:00"
+    },
+    {
+      "id": "31d685e2d4e1",
+      "title": "The evolution of Arsenal - what is the next step for Arteta?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T08:43:19+00:00"
+    },
+    {
+      "id": "bcaf8a742af4",
+      "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T12:03:43+00:00"
+    },
+    {
+      "id": "4113947ac263",
+      "title": "Football Daily",
+      "url": "https://www.bbc.co.uk/sounds/play/m00361tt?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-17T16:37:00+00:00"
+    }
+  ]
+}

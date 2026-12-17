@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T18:33:32.238177+00:00",
+  "mode": "fallback",
+  "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
+  "sections": [
+    {
+      "category": "tech",
+      "title": "Tech",
+      "items": [
+        {
+          "title": "The end of Anna's Archive",
+          "url": "https://annas-archive.gl/",
+          "source": "Hacker News",
+          "score": 3780,
+          "summary": null
+        },
+        {
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "url": "https://news.ycombinator.com/item?id=50927980",
+          "source": "Hacker News",
+          "score": 2363,
+          "summary": null
+        },
+        {
+          "title": "Own Your Phone",
+          "url": "https://www.ownyourphone.org/",
+          "source": "Hacker News",
+          "score": 1641,
+          "summary": null
+        },
+        {
+          "title": "Bill C-22's passage is a generational mistake",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "source": "Hacker News",
+          "score": 775,
+          "summary": null
+        },
+        {
+          "title": "Windscribe Is Leaving Canada",
+          "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+          "source": "Hacker News",
+          "score": 796,
+          "summary": null
+        },
+        {
+          "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+          "url": "https://news.ycombinator.com/item?id=50933107",
+          "source": "Hacker News",
+          "score": 570,
+          "summary": null
+        },
+        {
+          "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+          "url": "https://opencode.ai/changelog/v2.6.0",
+          "source": "Hacker News",
+          "score": 496,
+          "summary": null
+        },
+        {
+          "title": "Linux privilege escalation on every kernel from v4.20",
+          "url": "https://seclists.org/oss-sec/2026/q4/1214",
+          "source": "Hacker News",
+          "score": 600,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "cricket",
+      "title": "Cricket",
+      "items": [
+        {
+          "title": "Tribe relishes Test debut, bat raise, bruises and all",
+          "url": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "ECB introduce new financial framework to guard against county overspending",
+          "url": "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
+          "url": "https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Steve Elworthy to step down as Surrey chief executive",
+          "url": "https://www.cricinfo.com/ci/content/story/1567490.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "football",
+      "title": "Football",
+      "items": [
+        {
+          "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Football Daily",
+          "url": "https://www.bbc.co.uk/sounds/play/m00361tt?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Ex-England star Ince charged with assaulting police officer",
+          "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "nba",
+      "title": "NBA",
+      "items": []
+    }
+  ]
+}

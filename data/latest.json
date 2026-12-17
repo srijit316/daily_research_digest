@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T21:52:31.080478+00:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T18:33:32.238177+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -12,56 +12,56 @@
           "title": "The end of Anna's Archive",
           "url": "https://annas-archive.gl/",
           "source": "Hacker News",
-          "score": 1386,
+          "score": 3780,
           "summary": null
         },
         {
-          "title": "Gemini Titanium",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "url": "https://news.ycombinator.com/item?id=50927980",
           "source": "Hacker News",
-          "score": 572,
+          "score": 2363,
           "summary": null
         },
         {
-          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-          "source": "Hacker News",
-          "score": 489,
-          "summary": null
-        },
-        {
-          "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-          "url": "https://cloud-lab-lovis.vercel.app",
-          "source": "Hacker News",
-          "score": 418,
-          "summary": null
-        },
-        {
-          "title": "Micron and Apple expand partnership with American-made memory",
-          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-          "source": "Hacker News",
-          "score": 368,
-          "summary": null
-        },
-        {
-          "title": "Allstate has been attacked almost continuously by AI tools",
-          "url": "https://www.allstate.com/serviceupdate",
-          "source": "Hacker News",
-          "score": 340,
-          "summary": null
-        },
-        {
-          "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
-          "url": "https://github.com/saadkamal/opensky",
-          "source": "Hacker News",
-          "score": 339,
-          "summary": null
-        },
-        {
-          "title": "Own Your Phone Initiative",
+          "title": "Own Your Phone",
           "url": "https://www.ownyourphone.org/",
           "source": "Hacker News",
-          "score": 272,
+          "score": 1641,
+          "summary": null
+        },
+        {
+          "title": "Bill C-22's passage is a generational mistake",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "source": "Hacker News",
+          "score": 775,
+          "summary": null
+        },
+        {
+          "title": "Windscribe Is Leaving Canada",
+          "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+          "source": "Hacker News",
+          "score": 796,
+          "summary": null
+        },
+        {
+          "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+          "url": "https://news.ycombinator.com/item?id=50933107",
+          "source": "Hacker News",
+          "score": 570,
+          "summary": null
+        },
+        {
+          "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+          "url": "https://opencode.ai/changelog/v2.6.0",
+          "source": "Hacker News",
+          "score": 496,
+          "summary": null
+        },
+        {
+          "title": "Linux privilege escalation on every kernel from v4.20",
+          "url": "https://seclists.org/oss-sec/2026/q4/1214",
+          "source": "Hacker News",
+          "score": 600,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "How Sonny Baker became the IPL's highest-paid Englishman",
-          "url": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
+          "title": "Tribe relishes Test debut, bat raise, bruises and all",
+          "url": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
-          "url": "https://www.cricinfo.com/ci/content/story/1567361.html?ex_cid=OTC-RSS",
+          "title": "ECB introduce new financial framework to guard against county overspending",
+          "url": "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "PCB denies Shadab NOC to play in BBL for Melbourne Stars",
-          "url": "https://www.cricinfo.com/ci/content/story/1567362.html?ex_cid=OTC-RSS",
+          "title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
+          "url": "https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Bairstow joins Islamabad United, two-year deal worth USD 600,000",
-          "url": "https://www.cricinfo.com/ci/content/story/1567334.html?ex_cid=OTC-RSS",
+          "title": "Steve Elworthy to step down as Surrey chief executive",
+          "url": "https://www.cricinfo.com/ci/content/story/1567490.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+          "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Vrancken demands 'top level' as Hearts enter defining four days",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&at_campaign=rss",
+          "title": "Football Daily",
+          "url": "https://www.bbc.co.uk/sounds/play/m00361tt?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+          "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Watford owner Pozzo in talks to sell Championship club",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+          "title": "Ex-England star Ince charged with assaulting police officer",
+          "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
