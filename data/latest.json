@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T18:33:32.238177+00:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T18:13:19.845944+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "The end of Anna's Archive",
-          "url": "https://annas-archive.gl/",
+          "title": "Mistral 5 Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
           "source": "Hacker News",
-          "score": 3780,
-          "summary": null
-        },
-        {
-          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-          "url": "https://news.ycombinator.com/item?id=50927980",
-          "source": "Hacker News",
-          "score": 2363,
-          "summary": null
-        },
-        {
-          "title": "Own Your Phone",
-          "url": "https://www.ownyourphone.org/",
-          "source": "Hacker News",
-          "score": 1641,
+          "score": 1595,
           "summary": null
         },
         {
           "title": "Bill C-22's passage is a generational mistake",
           "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
           "source": "Hacker News",
-          "score": 775,
+          "score": 1601,
           "summary": null
         },
         {
-          "title": "Windscribe Is Leaving Canada",
-          "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+          "title": "Long Live Anna's Archive",
+          "url": "https://murugappan.com/long-live-annas-archive/",
           "source": "Hacker News",
-          "score": 796,
+          "score": 781,
           "summary": null
         },
         {
-          "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-          "url": "https://news.ycombinator.com/item?id=50933107",
+          "title": "The Hacker News community in your city",
+          "url": "https://meet.hn",
           "source": "Hacker News",
-          "score": 570,
+          "score": 716,
           "summary": null
         },
         {
-          "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+          "title": "Goodbye Electron: Native desktop and web on Rune",
           "url": "https://opencode.ai/changelog/v2.6.0",
           "source": "Hacker News",
-          "score": 496,
+          "score": 1003,
           "summary": null
         },
         {
-          "title": "Linux privilege escalation on every kernel from v4.20",
-          "url": "https://seclists.org/oss-sec/2026/q4/1214",
+          "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "url": "https://github.com/jonathanmuller/NoModem",
           "source": "Hacker News",
-          "score": 600,
+          "score": 542,
+          "summary": null
+        },
+        {
+          "title": "IP address retention by ISPs approved in Germany",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+          "source": "Hacker News",
+          "score": 385,
+          "summary": null
+        },
+        {
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "source": "Hacker News",
+          "score": 357,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Tribe relishes Test debut, bat raise, bruises and all",
-          "url": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
+          "title": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
+          "url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "ECB introduce new financial framework to guard against county overspending",
-          "url": "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS",
+          "title": "England in control after Baker spearheads ruthless bowling display",
+          "url": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
-          "url": "https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS",
+          "title": "Chapman stays with United; Turner retained as Sultans captain",
+          "url": "https://www.cricinfo.com/ci/content/story/1567599.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Steve Elworthy to step down as Surrey chief executive",
-          "url": "https://www.cricinfo.com/ci/content/story/1567490.html?ex_cid=OTC-RSS",
+          "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
+          "url": "https://www.cricinfo.com/ci/content/story/1567596.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
+          "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Football Daily",
-          "url": "https://www.bbc.co.uk/sounds/play/m00361tt?at_medium=RSS&at_campaign=rss",
+          "title": "Ipswich boss O'Neil feels supported despite uncertainty over future",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+          "title": "Why Arsenal spent \u00a3850k to make Cushing head coach",
+          "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Ex-England star Ince charged with assaulting police officer",
-          "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
+          "title": "Football regulator opens investigation into Hull City",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null

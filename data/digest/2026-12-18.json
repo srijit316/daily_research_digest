@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T18:13:19.845944+00:00",
+  "mode": "fallback",
+  "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
+  "sections": [
+    {
+      "category": "tech",
+      "title": "Tech",
+      "items": [
+        {
+          "title": "Mistral 5 Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "source": "Hacker News",
+          "score": 1595,
+          "summary": null
+        },
+        {
+          "title": "Bill C-22's passage is a generational mistake",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "source": "Hacker News",
+          "score": 1601,
+          "summary": null
+        },
+        {
+          "title": "Long Live Anna's Archive",
+          "url": "https://murugappan.com/long-live-annas-archive/",
+          "source": "Hacker News",
+          "score": 781,
+          "summary": null
+        },
+        {
+          "title": "The Hacker News community in your city",
+          "url": "https://meet.hn",
+          "source": "Hacker News",
+          "score": 716,
+          "summary": null
+        },
+        {
+          "title": "Goodbye Electron: Native desktop and web on Rune",
+          "url": "https://opencode.ai/changelog/v2.6.0",
+          "source": "Hacker News",
+          "score": 1003,
+          "summary": null
+        },
+        {
+          "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "url": "https://github.com/jonathanmuller/NoModem",
+          "source": "Hacker News",
+          "score": 542,
+          "summary": null
+        },
+        {
+          "title": "IP address retention by ISPs approved in Germany",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+          "source": "Hacker News",
+          "score": 385,
+          "summary": null
+        },
+        {
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "source": "Hacker News",
+          "score": 357,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "cricket",
+      "title": "Cricket",
+      "items": [
+        {
+          "title": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
+          "url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "England in control after Baker spearheads ruthless bowling display",
+          "url": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Chapman stays with United; Turner retained as Sultans captain",
+          "url": "https://www.cricinfo.com/ci/content/story/1567599.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
+          "url": "https://www.cricinfo.com/ci/content/story/1567596.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "football",
+      "title": "Football",
+      "items": [
+        {
+          "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Ipswich boss O'Neil feels supported despite uncertainty over future",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Why Arsenal spent \u00a3850k to make Cushing head coach",
+          "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Football regulator opens investigation into Hull City",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "nba",
+      "title": "NBA",
+      "items": []
+    }
+  ]
+}
