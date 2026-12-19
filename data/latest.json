@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T18:13:19.845944+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T17:44:25.986822+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Mistral 5 Nano and Flash",
-          "url": "https://mistral.ai/news/mistral-5/",
+          "title": "Anna's Archive Torrent Swarm Triage",
+          "url": "https://project-elyx.github.io/ATor/",
           "source": "Hacker News",
-          "score": 1595,
+          "score": 1385,
           "summary": null
         },
         {
-          "title": "Bill C-22's passage is a generational mistake",
-          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
           "source": "Hacker News",
-          "score": 1601,
+          "score": 771,
           "summary": null
         },
         {
-          "title": "Long Live Anna's Archive",
-          "url": "https://murugappan.com/long-live-annas-archive/",
+          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+          "url": "https://news.ycombinator.com/item?id=50962809",
           "source": "Hacker News",
-          "score": 781,
+          "score": 777,
           "summary": null
         },
         {
-          "title": "The Hacker News community in your city",
-          "url": "https://meet.hn",
+          "title": "Muse Glimmer 1.5",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
           "source": "Hacker News",
-          "score": 716,
+          "score": 688,
           "summary": null
         },
         {
-          "title": "Goodbye Electron: Native desktop and web on Rune",
-          "url": "https://opencode.ai/changelog/v2.6.0",
+          "title": "Mitnc \u2013 MIT for everyone except Anthropic license",
+          "url": "https://github.com/the-shop/mitnc",
           "source": "Hacker News",
-          "score": 1003,
+          "score": 413,
           "summary": null
         },
         {
-          "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-          "url": "https://github.com/jonathanmuller/NoModem",
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
           "source": "Hacker News",
-          "score": 542,
+          "score": 783,
           "summary": null
         },
         {
-          "title": "IP address retention by ISPs approved in Germany",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+          "title": "GTA VI Now Playable at 30 FPS on Linux",
+          "url": "https://portwatch-vi.xyz/",
           "source": "Hacker News",
-          "score": 385,
+          "score": 640,
           "summary": null
         },
         {
-          "title": "Lies, Damned Lies, and AI Benchmarks",
-          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "title": "Anthropic's Rattle Language",
+          "url": "https://github.com/anthropics/rattle",
           "source": "Hacker News",
-          "score": 357,
+          "score": 757,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
+          "title": "Lhuan-dre Pretorius ruled out of series as SA back struggling Aiden Markram",
+          "url": "https://www.cricinfo.com/ci/content/story/1567670.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Ackerman dares to dream after Root ton sets lofty target",
+          "url": "https://www.cricinfo.com/ci/content/story/1567664.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
+          "url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
           "url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
-          "source": "ESPNcricinfo",
-          "score": null,
-          "summary": null
-        },
-        {
-          "title": "England in control after Baker spearheads ruthless bowling display",
-          "url": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
-          "source": "ESPNcricinfo",
-          "score": null,
-          "summary": null
-        },
-        {
-          "title": "Chapman stays with United; Turner retained as Sultans captain",
-          "url": "https://www.cricinfo.com/ci/content/story/1567599.html?ex_cid=OTC-RSS",
-          "source": "ESPNcricinfo",
-          "score": null,
-          "summary": null
-        },
-        {
-          "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
-          "url": "https://www.cricinfo.com/ci/content/story/1567596.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
+          "title": "Improving Newcastle are Premier League's best away team",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Ipswich boss O'Neil feels supported despite uncertainty over future",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
+          "title": "Door 'even more closed' on Endrick exit - Mourinho",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Why Arsenal spent \u00a3850k to make Cushing head coach",
-          "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+          "title": "Muller and Gauld help Vancouver win first MLS Cup",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Football regulator opens investigation into Hull City",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
+          "title": "Rangers 'deeply concerned' over Rommens penalty denial",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
@@ -137,7 +137,36 @@
     {
       "category": "nba",
       "title": "NBA",
-      "items": []
+      "items": [
+        {
+          "title": "Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
+          "url": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Sources: Pacers' Haliburton (hamstring) to miss extended time",
+          "url": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Sources: NBA floats plan for teams to protect full rosters in expansion draft",
+          "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Sources: NBA, union negotiated minimized Kawhi punishment",
+          "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        }
+      ]
     }
   ]
 }
