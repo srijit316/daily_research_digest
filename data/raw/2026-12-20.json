@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-20",
+  "fetched_at": "2026-12-20T17:52:17.312328+00:00",
+  "item_count": 64,
+  "items": [
+    {
+      "id": "9cd9f5edad64",
+      "title": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 275,
+      "published_at": "2026-12-20T16:41:00+00:00"
+    },
+    {
+      "id": "d8bb5bc31996",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 275,
+      "published_at": "2026-12-20T09:50:06+00:00"
+    },
+    {
+      "id": "293a93e68933",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 1033,
+      "published_at": "2026-12-20T12:37:23+00:00"
+    },
+    {
+      "id": "6d89e8592c1d",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 418,
+      "published_at": "2026-12-20T07:48:49+00:00"
+    },
+    {
+      "id": "cc531210f5bb",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 26,
+      "published_at": "2026-12-20T15:23:44+00:00"
+    },
+    {
+      "id": "00e9ccc11127",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 68,
+      "published_at": "2026-12-19T14:15:53+00:00"
+    },
+    {
+      "id": "4bf78a3d9943",
+      "title": "40C3 \u2013 Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 137,
+      "published_at": "2026-12-20T10:20:00+00:00"
+    },
+    {
+      "id": "fb54b814ab50",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 422,
+      "published_at": "2026-12-20T11:13:15+00:00"
+    },
+    {
+      "id": "dbac23fc743d",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 1728,
+      "published_at": "2026-12-19T18:29:30+00:00"
+    },
+    {
+      "id": "5ddac8598547",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 63,
+      "published_at": "2026-12-20T14:40:15+00:00"
+    },
+    {
+      "id": "dacfc9efe64c",
+      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 25,
+      "published_at": "2026-12-19T14:32:01+00:00"
+    },
+    {
+      "id": "02253cbd32fd",
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 3,
+      "published_at": "2026-12-20T16:57:50+00:00"
+    },
+    {
+      "id": "446ec20471af",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 271,
+      "published_at": "2026-12-20T10:44:11+00:00"
+    },
+    {
+      "id": "53b2031ed341",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 347,
+      "published_at": "2026-12-20T00:59:15+00:00"
+    },
+    {
+      "id": "fea9f4cb40de",
+      "title": "What RLHF and human in the loop mean",
+      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 32,
+      "published_at": "2026-12-20T13:27:42+00:00"
+    },
+    {
+      "id": "5d2209092211",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 476,
+      "published_at": "2026-12-19T14:10:05+00:00"
+    },
+    {
+      "id": "a2b4f7a53346",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 56,
+      "published_at": "2026-12-20T07:51:46+00:00"
+    },
+    {
+      "id": "c8674f293dc3",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 2779,
+      "published_at": "2026-12-19T14:06:24+00:00"
+    },
+    {
+      "id": "a0b59f8d6d20",
+      "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-20T17:26:34+00:00"
+    },
+    {
+      "id": "5e10875c0c28",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-20T17:05:00+00:00"
+    },
+    {
+      "id": "727ee636288c",
+      "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-20T16:10:00+00:00"
+    },
+    {
+      "id": "bf7e826993dd",
+      "title": "Kathy Hochul\u2019s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-19T21:26:42+00:00"
+    },
+    {
+      "id": "ec58ed4a7e9c",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-19T20:43:28+00:00"
+    },
+    {
+      "id": "a064e7997338",
+      "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-19T20:05:57+00:00"
+    },
+    {
+      "id": "ff3b62ea322d",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it\u2019s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-19T18:00:00+00:00"
+    },
+    {
+      "id": "b0ef875cf3d2",
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-19T17:23:18+00:00"
+    },
+    {
+      "id": "2e082e72b9a3",
+      "title": "Sonos\u2019 original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-20T14:00:00+00:00"
+    },
+    {
+      "id": "b676e89ec31d",
+      "title": "The US is supercharging car dependency",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-20T13:00:00+00:00"
+    },
+    {
+      "id": "c42d35410246",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-20T11:59:15+00:00"
+    },
+    {
+      "id": "996c5552ab10",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-19T18:00:00+00:00"
+    },
+    {
+      "id": "55036d1e032c",
+      "title": "The Verge\u2019s 2026 holiday gift guide for kids",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "id": "62ac0a4ffafc",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "id": "e6d959b1ae83",
+      "title": "Of course AI can\u2019t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-19T14:00:00+00:00"
+    },
+    {
+      "id": "38918de659b2",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-19T14:00:00+00:00"
+    },
+    {
+      "id": "628588c4c4ef",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-19T13:00:00+00:00"
+    },
+    {
+      "id": "38a7a61a612d",
+      "title": "Root expects 'response' from South Africa after first-Test thumping",
+      "url": "https://www.cricinfo.com/ci/content/story/1567827.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-20T15:52:36+00:00"
+    },
+    {
+      "id": "8a601c652f74",
+      "title": "Paine highlights PSL pay disparity as Multan Sultans target Travis Head",
+      "url": "https://www.cricinfo.com/ci/content/story/1567771.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-20T15:26:22+00:00"
+    },
+    {
+      "id": "43eeafb14e4b",
+      "title": "Atkinson, Robinson seal statement win for England",
+      "url": "https://www.cricinfo.com/ci/content/story/1567792.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-20T15:01:38+00:00"
+    },
+    {
+      "id": "c25e41d0e5f1",
+      "title": "Perry becomes Australia's most prolific scorer with series-clinching ton",
+      "url": "https://www.cricinfo.com/ci/content/story/1567817.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-20T13:27:28+00:00"
+    },
+    {
+      "id": "15d195459cfd",
+      "title": "Morris' five-for guides Scorchers to thumping win over Hurricanes",
+      "url": "https://www.cricinfo.com/ci/content/story/1567814.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-20T13:04:20+00:00"
+    },
+    {
+      "id": "377e8e795d99",
+      "title": "Boland surprised\u00a0by NZ's late declaration",
+      "url": "https://www.cricinfo.com/ci/content/story/1567801.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-20T11:53:20+00:00"
+    },
+    {
+      "id": "c480069cf8c0",
+      "title": "Carey and Starc head for scans as Australia injury worries mount",
+      "url": "https://www.cricinfo.com/ci/content/story/1567751.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-20T11:18:39+00:00"
+    },
+    {
+      "id": "931630e6fe7f",
+      "title": "New Zealand sniff drought-breaking win after setting injury-hit Australia 351-run target",
+      "url": "https://www.cricinfo.com/ci/content/story/1567753.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-20T08:51:28+00:00"
+    },
+    {
+      "id": "890d70d5a356",
+      "title": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli",
+      "url": "https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-20T05:30:15+00:00"
+    },
+    {
+      "id": "bd687e4573b3",
+      "title": "'We've waited so long for a player like this' - Conrad on Ackerman",
+      "url": "https://www.cricinfo.com/ci/content/story/1567733.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-20T13:09:46+00:00"
+    },
+    {
+      "id": "3fc808a8e2a6",
+      "title": "Gill and Kohli hit tons as India sew up series",
+      "url": "https://www.cricinfo.com/ci/content/story/1567719.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-20T04:10:52+00:00"
+    },
+    {
+      "id": "1169b00680da",
+      "title": "Kohli: 'I got into a template where I just wanted to rotate strike'",
+      "url": "https://www.cricinfo.com/ci/content/story/1567721.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-20T04:09:54+00:00"
+    },
+    {
+      "id": "f525edc41bde",
+      "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
+      "url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-19T23:28:04+00:00"
+    },
+    {
+      "id": "39945e5802b6",
+      "title": "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory",
+      "url": "https://www.cricinfo.com/ci/content/story/1567738.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-19T20:09:19+00:00"
+    },
+    {
+      "id": "c16a75b66691",
+      "title": "Head: No franchise cricket for next ten months",
+      "url": "https://www.cricinfo.com/ci/content/story/1567729.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-19T17:56:42+00:00"
+    },
+    {
+      "id": "bce401613bbc",
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-20T06:37:35+00:00"
+    },
+    {
+      "id": "9542bdddb613",
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-19T22:30:48+00:00"
+    },
+    {
+      "id": "be63adc6d9c8",
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-19T20:17:15+00:00"
+    },
+    {
+      "id": "85acbbfb7d38",
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-19T20:00:18+00:00"
+    },
+    {
+      "id": "0ae871bc8eb0",
+      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-19T20:00:34+00:00"
+    },
+    {
+      "id": "b83a6761592d",
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-19T20:00:31+00:00"
+    },
+    {
+      "id": "9c60a662d405",
+      "title": "Coventry earn late point to extend Bournemouth's winless run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-19T20:00:40+00:00"
+    },
+    {
+      "id": "9c11ddc39aad",
+      "title": "'Disappointing and embarrassing' - what now for Bristol City?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-20T14:34:02+00:00"
+    },
+    {
+      "id": "094f5aa89545",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-20T07:02:56+00:00"
+    },
+    {
+      "id": "36cfedabc46b",
+      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-20T07:45:20+00:00"
+    },
+    {
+      "id": "57ba1ffe1a65",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-20T00:01:36+00:00"
+    },
+    {
+      "id": "013321c732e3",
+      "title": "Spurs end Man Utd's unbeaten run to boost European hopes",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-20T17:38:33+00:00"
+    },
+    {
+      "id": "d0122aad8ba3",
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-20T00:01:47+00:00"
+    },
+    {
+      "id": "b2a82501807a",
+      "title": "Why Spurs should have been given a penalty in Liverpool loss",
+      "url": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-19T22:58:57+00:00"
+    }
+  ]
+}
