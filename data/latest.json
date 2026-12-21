@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T17:52:21.686989+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T21:46:29.326882+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
           "source": "Hacker News",
-          "score": 2779,
+          "score": 635,
           "summary": null
         },
         {
-          "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
-          "url": "https://news.ycombinator.com/item?id=50968353",
+          "title": "Pi Roam",
+          "url": "https://pi.dev/roam",
           "source": "Hacker News",
-          "score": 1728,
+          "score": 544,
           "summary": null
         },
         {
-          "title": "Block Anthropic traffic from your websites",
-          "url": "https://github.com/LEXUGE/robotic",
+          "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+          "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
           "source": "Hacker News",
-          "score": 1033,
+          "score": 524,
           "summary": null
         },
         {
-          "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-          "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+          "title": "OpenAI Voyager",
+          "url": "https://openai.com/index/voyager/",
           "source": "Hacker News",
-          "score": 422,
+          "score": 477,
           "summary": null
         },
         {
-          "title": "TypeScript's new Content Mapper API is a big deal",
-          "url": "https://colinhacks.com/essays/typescript-content-mappers",
+          "title": "Working on Servo and improving the web platform for everyone",
+          "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
           "source": "Hacker News",
-          "score": 418,
+          "score": 396,
           "summary": null
         },
         {
-          "title": "It's already too late",
-          "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+          "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics/",
           "source": "Hacker News",
-          "score": 275,
+          "score": 297,
           "summary": null
         },
         {
-          "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-          "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+          "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+          "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
           "source": "Hacker News",
-          "score": 271,
+          "score": 282,
           "summary": null
         },
         {
-          "title": "Show HN: A web browser for going down rabbit holes",
-          "url": "https://news.ycombinator.com/item?id=50975131",
+          "title": "Google Antigravity on Android and iOS",
+          "url": "https://antigravity.google/blog/antigravity-mobile/",
           "source": "Hacker News",
-          "score": 275,
+          "score": 245,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Root expects 'response' from South Africa after first-Test thumping",
-          "url": "https://www.cricinfo.com/ci/content/story/1567827.html?ex_cid=OTC-RSS",
+          "title": "Hermann's match-saving 104* for SA A leaves series against England Lions drawn",
+          "url": "https://www.cricinfo.com/ci/content/story/1567936.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Paine highlights PSL pay disparity as Multan Sultans target Travis Head",
-          "url": "https://www.cricinfo.com/ci/content/story/1567771.html?ex_cid=OTC-RSS",
+          "title": "'Let's speak again after the next Test' - Ackerman talks tough after Wanderers loss",
+          "url": "https://www.cricinfo.com/ci/content/story/1567893.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Atkinson, Robinson seal statement win for England",
-          "url": "https://www.cricinfo.com/ci/content/story/1567792.html?ex_cid=OTC-RSS",
+          "title": "Atkinson revels in new-ball role as England undergo a changing of the guard",
+          "url": "https://www.cricinfo.com/ci/content/story/1567916.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Perry becomes Australia's most prolific scorer with series-clinching ton",
-          "url": "https://www.cricinfo.com/ci/content/story/1567817.html?ex_cid=OTC-RSS",
+          "title": "Kusal looks to 'create new players and a new team' ahead of T20Is against India",
+          "url": "https://www.cricinfo.com/ci/content/story/1567933.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Spurs end Man Utd's unbeaten run to boost European hopes",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o?at_medium=RSS&at_campaign=rss",
+          "title": "Man City appeal hearing concludes with outcome expected in January",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "'Disappointing and embarrassing' - what now for Bristol City?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
+          "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+          "title": "Burnley under transfer embargo for late accounts",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Who am I? Plus today's other quizzes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+          "title": "Martinez confirmed as new USA manager",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
