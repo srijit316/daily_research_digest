@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T21:46:29.326882+00:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T20:00:09.575158+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Opus 5.6 and Sonnet 5.6",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "title": "\u201cI can't give you that tokenizer\u201d",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
           "source": "Hacker News",
-          "score": 635,
+          "score": 2780,
           "summary": null
         },
         {
-          "title": "Pi Roam",
-          "url": "https://pi.dev/roam",
+          "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
           "source": "Hacker News",
-          "score": 544,
+          "score": 1579,
           "summary": null
         },
         {
-          "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-          "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+          "title": "Ask HN: Where did you move to from Claude Code",
+          "url": "https://news.ycombinator.com/item?id=51002896",
           "source": "Hacker News",
-          "score": 524,
+          "score": 1081,
           "summary": null
         },
         {
-          "title": "OpenAI Voyager",
-          "url": "https://openai.com/index/voyager/",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "url": "https://mistral.ai/news/mistral-discovery/",
           "source": "Hacker News",
-          "score": 477,
+          "score": 855,
           "summary": null
         },
         {
-          "title": "Working on Servo and improving the web platform for everyone",
-          "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
           "source": "Hacker News",
-          "score": 396,
+          "score": 1161,
           "summary": null
         },
         {
-          "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
-          "url": "https://openai.com/index/gpt-ada-physics/",
+          "title": "Linux on Apple Silicon M1-M6",
+          "url": "https://aurorasilicon.org/",
           "source": "Hacker News",
-          "score": 297,
+          "score": 573,
           "summary": null
         },
         {
-          "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-          "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+          "title": "Claude Opus 5.6 requires data retention by default",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
           "source": "Hacker News",
-          "score": 282,
+          "score": 456,
           "summary": null
         },
         {
-          "title": "Google Antigravity on Android and iOS",
-          "url": "https://antigravity.google/blog/antigravity-mobile/",
+          "title": "Endometriosis: A cancer-like phenomenon",
+          "url": "https://www.intechopen.com/chapters/1241764",
           "source": "Hacker News",
-          "score": 245,
+          "score": 407,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Hermann's match-saving 104* for SA A leaves series against England Lions drawn",
-          "url": "https://www.cricinfo.com/ci/content/story/1567936.html?ex_cid=OTC-RSS",
+          "title": "Mandhana and Shafali star with tons as India blank SA 3-0",
+          "url": "https://www.cricinfo.com/ci/content/story/1568069.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "'Let's speak again after the next Test' - Ackerman talks tough after Wanderers loss",
-          "url": "https://www.cricinfo.com/ci/content/story/1567893.html?ex_cid=OTC-RSS",
+          "title": "Axar, Abhishek, Kishan help India cruise to 1-0 lead",
+          "url": "https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Atkinson revels in new-ball role as England undergo a changing of the guard",
-          "url": "https://www.cricinfo.com/ci/content/story/1567916.html?ex_cid=OTC-RSS",
+          "title": "Nicholas Pooran named LSG captain for IPL 2027",
+          "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Kusal looks to 'create new players and a new team' ahead of T20Is against India",
-          "url": "https://www.cricinfo.com/ci/content/story/1567933.html?ex_cid=OTC-RSS",
+          "title": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
+          "url": "https://www.cricinfo.com/ci/content/story/1568047.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Man City appeal hearing concludes with outcome expected in January",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+          "title": "Man Utd consider move for England striker Toney",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+          "title": "Kerr to rejoin Chelsea - just six months after leaving",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Burnley under transfer embargo for late accounts",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
+          "title": "Ruiz leaves Brighton after only four months",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Martinez confirmed as new USA manager",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
@@ -137,7 +137,36 @@
     {
       "category": "nba",
       "title": "NBA",
-      "items": []
+      "items": [
+        {
+          "title": "Durant attorney slams Nike for 'improperly terminating a legend'",
+          "url": "https://www.espn.com/nba/story/_/id/50859478/kevin-durant-attorney-rips-nike-improper-termination",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Sources: LeBron expected to remove backing from youth circuit amid KD-Nike split",
+          "url": "https://www.espn.com/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Aaron Gordon vows to 'kill Denver' after post-trade debut with Clippers",
+          "url": "https://www.espn.com/nba/story/_/id/50857243/aaron-gordon-caught-guard-trade-clippers",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Hart warns 'trades will be made' if struggling Knicks don't improve",
+          "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
+          "source": "ESPN NBA",
+          "score": null,
+          "summary": null
+        }
+      ]
     }
   ]
 }

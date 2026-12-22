@@ -1,0 +1,871 @@
+{
+  "date": "2026-12-22",
+  "fetched_at": "2026-12-22T20:00:00.238991+00:00",
+  "item_count": 96,
+  "items": [
+    {
+      "id": "5ac4b853eee3",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 855,
+      "published_at": "2026-12-22T15:58:09+00:00"
+    },
+    {
+      "id": "a3020c32e904",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 245,
+      "published_at": "2026-12-22T18:13:58+00:00"
+    },
+    {
+      "id": "a661cf21c6ef",
+      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+      "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 91,
+      "published_at": "2026-12-22T18:13:00+00:00"
+    },
+    {
+      "id": "e90cc7a92e91",
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 573,
+      "published_at": "2026-12-22T13:38:26+00:00"
+    },
+    {
+      "id": "89eda5613a2d",
+      "title": "Forgejo repo on Codeberg potentially compromised",
+      "url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 49,
+      "published_at": "2026-12-22T18:36:05+00:00"
+    },
+    {
+      "id": "78cdae99956c",
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 407,
+      "published_at": "2026-12-22T14:08:25+00:00"
+    },
+    {
+      "id": "c20d3e997716",
+      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 1579,
+      "published_at": "2026-12-22T06:05:14+00:00"
+    },
+    {
+      "id": "3497d17adf44",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 204,
+      "published_at": "2026-12-22T17:56:45+00:00"
+    },
+    {
+      "id": "9860aca1658f",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 388,
+      "published_at": "2026-12-22T11:36:06+00:00"
+    },
+    {
+      "id": "17b759ba0b80",
+      "title": "Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%",
+      "url": "https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 9,
+      "published_at": "2026-12-22T19:19:08+00:00"
+    },
+    {
+      "id": "817f3317d116",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 456,
+      "published_at": "2026-12-22T17:21:32+00:00"
+    },
+    {
+      "id": "4016960f435f",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 56,
+      "published_at": "2026-12-22T19:46:26+00:00"
+    },
+    {
+      "id": "bd55b8de023f",
+      "title": "You probably want to train your own decision model",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 78,
+      "published_at": "2026-12-22T16:53:20+00:00"
+    },
+    {
+      "id": "9e7d3ec98b66",
+      "title": "Show HN: Paraph \u2013 Self-hosted Google Docs-style collaboration for Markdown",
+      "url": "https://github.com/mr-karan/paraph",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 40,
+      "published_at": "2026-12-22T17:33:23+00:00"
+    },
+    {
+      "id": "35a6d876e160",
+      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+      "url": "https://github.com/lone-lang/lone",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 10,
+      "published_at": "2026-12-22T18:58:47+00:00"
+    },
+    {
+      "id": "1b8616b74f41",
+      "title": "W3C Security incident of 19\u201320 December 2026",
+      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 60,
+      "published_at": "2026-12-22T16:23:26+00:00"
+    },
+    {
+      "id": "f2ca64799453",
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "url": "https://lwn.net/Articles/1115634/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 128,
+      "published_at": "2026-12-22T13:37:05+00:00"
+    },
+    {
+      "id": "3d4b5c7611f2",
+      "title": "Show HN: Walk through Apple's first office",
+      "url": "https://www.designshippers.com/apple/#walk",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 18,
+      "published_at": "2026-12-22T17:47:17+00:00"
+    },
+    {
+      "id": "df3c1e7692ce",
+      "title": "Show HN: Native macOS Immich App",
+      "url": "https://semblense.ricobeck.de",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 65,
+      "published_at": "2026-12-22T15:53:08+00:00"
+    },
+    {
+      "id": "4df21df891e2",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 1081,
+      "published_at": "2026-12-22T07:21:28+00:00"
+    },
+    {
+      "id": "7b480c91428f",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 60,
+      "published_at": "2026-12-22T18:00:00+00:00"
+    },
+    {
+      "id": "adab85d47571",
+      "title": "Quantifier Elimination",
+      "url": "https://www.strandmark.net/noquant.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 67,
+      "published_at": "2026-12-21T14:58:50+00:00"
+    },
+    {
+      "id": "94dd0b5f18bf",
+      "title": "Simulated Violin",
+      "url": "https://www.virtu.is/p/simulated-violin",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 207,
+      "published_at": "2026-12-21T10:33:00+00:00"
+    },
+    {
+      "id": "93b81fb35a5e",
+      "title": "\u201cI can't give you that tokenizer\u201d",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 2780,
+      "published_at": "2026-12-21T23:34:20+00:00"
+    },
+    {
+      "id": "b5e277f6b077",
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 261,
+      "published_at": "2026-12-22T05:48:35+00:00"
+    },
+    {
+      "id": "139e0500aea2",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 1161,
+      "published_at": "2026-12-22T02:18:16+00:00"
+    },
+    {
+      "id": "9085bec2ae90",
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T17:21:13+00:00"
+    },
+    {
+      "id": "8100670d07e3",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T16:41:50+00:00"
+    },
+    {
+      "id": "ca4d8b62436b",
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T16:36:21+00:00"
+    },
+    {
+      "id": "d06ce4079344",
+      "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T15:45:15+00:00"
+    },
+    {
+      "id": "bb5b5535dff8",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T15:00:00+00:00"
+    },
+    {
+      "id": "5ea2b5edf09c",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T13:33:18+00:00"
+    },
+    {
+      "id": "70e02b673f88",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-21T21:55:48+00:00"
+    },
+    {
+      "id": "6ffc80923da9",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-21T21:46:02+00:00"
+    },
+    {
+      "id": "28eeadd25a8b",
+      "title": "Less diligence, smaller stakes \u2014 how VC has changed in the last decade",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-21T21:41:00+00:00"
+    },
+    {
+      "id": "3dba3987313e",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-21T21:35:40+00:00"
+    },
+    {
+      "id": "cb715a564bc6",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-21T21:31:09+00:00"
+    },
+    {
+      "id": "b0e7b232a28f",
+      "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-21T20:14:47+00:00"
+    },
+    {
+      "id": "03f0f5320e88",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-21T19:30:00+00:00"
+    },
+    {
+      "id": "26f65af84593",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-21T18:13:37+00:00"
+    },
+    {
+      "id": "0709c648c56e",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-21T18:05:35+00:00"
+    },
+    {
+      "id": "17308d4c212a",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T19:43:10+00:00"
+    },
+    {
+      "id": "51c6ab65aca7",
+      "title": "Xbox service is \u2018back to normal\u2019 after this morning\u2019s outage",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T19:33:44+00:00"
+    },
+    {
+      "id": "4e1f85baebf6",
+      "title": "Steam\u2019s Winter Sale is a great chance to grab some of our favorite games of 2026",
+      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T17:49:44+00:00"
+    },
+    {
+      "id": "29bfbbd036cf",
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T16:00:00+00:00"
+    },
+    {
+      "id": "d6eafcc0c5c8",
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T15:19:40+00:00"
+    },
+    {
+      "id": "139dd43c12c9",
+      "title": "Cheap stuff that doesn\u2019t suck, take 4",
+      "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T14:44:11+00:00"
+    },
+    {
+      "id": "67dc47954c5b",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T14:09:36+00:00"
+    },
+    {
+      "id": "4f1781f0ccba",
+      "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T13:27:18+00:00"
+    },
+    {
+      "id": "b1a0907a3086",
+      "title": "The Arc browser is dead. It\u2019s also everywhere",
+      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T13:00:00+00:00"
+    },
+    {
+      "id": "70fb287aa9bc",
+      "title": "The danger in Surprise",
+      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-22T12:30:00+00:00"
+    },
+    {
+      "id": "2299d2338695",
+      "title": "Mandhana and Shafali star with tons as India blank SA 3-0",
+      "url": "https://www.cricinfo.com/ci/content/story/1568069.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T19:42:33+00:00"
+    },
+    {
+      "id": "678717655ebf",
+      "title": "Axar, Abhishek, Kishan help India cruise to 1-0 lead",
+      "url": "https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T17:15:02+00:00"
+    },
+    {
+      "id": "1f02a273b934",
+      "title": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
+      "url": "https://www.cricinfo.com/ci/content/story/1568047.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T13:46:50+00:00"
+    },
+    {
+      "id": "4cd3a4e12458",
+      "title": "Former Namibia captain Yasmeen Khan debuts for SA as India bat",
+      "url": "https://www.cricinfo.com/ci/content/story/1568033.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T13:30:58+00:00"
+    },
+    {
+      "id": "84f348d34920",
+      "title": "Multan Sultans retain Smith for USD 700,000 per season",
+      "url": "https://www.cricinfo.com/ci/content/story/1568040.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T13:27:21+00:00"
+    },
+    {
+      "id": "b90f7bbbaa56",
+      "title": "Kishan in line to lead India in ODI series against Zimbabwe",
+      "url": "https://www.cricinfo.com/ci/content/story/1567978.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T12:07:00+00:00"
+    },
+    {
+      "id": "75f12cf4a2cb",
+      "title": "Fraser-McGurk smashes 32-ball century, the fastest in BBL history",
+      "url": "https://www.cricinfo.com/ci/content/story/1567991.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T10:32:27+00:00"
+    },
+    {
+      "id": "bbe42d1c8696",
+      "title": "Start of Afghanistan Premier League pushed back by 11 days",
+      "url": "https://www.cricinfo.com/ci/content/story/1567987.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T10:14:34+00:00"
+    },
+    {
+      "id": "91de5096b21d",
+      "title": "Mandhana becomes top-ranked ODI batter, Matthews leads allrounders' rankings",
+      "url": "https://www.cricinfo.com/ci/content/story/1567986.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T09:15:56+00:00"
+    },
+    {
+      "id": "74243a2667aa",
+      "title": "'Trying to replicate 2024' - MCG curator hopes for five-day thriller after two-day disaster",
+      "url": "https://www.cricinfo.com/ci/content/story/1567979.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T06:47:01+00:00"
+    },
+    {
+      "id": "6548aac76e97",
+      "title": "Coach Andrew McDonald defends Australia's fitness after 'perfect storm' of injuries",
+      "url": "https://www.cricinfo.com/ci/content/story/1567932.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T04:04:48+00:00"
+    },
+    {
+      "id": "40905dde16f7",
+      "title": "Nicholas Pooran named LSG captain for IPL 2027",
+      "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T14:30:11+00:00"
+    },
+    {
+      "id": "e93860076e87",
+      "title": "India and Sri Lanka meet in Rajkot mismatch",
+      "url": "https://www.cricinfo.com/ci/content/story/1567920.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T12:56:06+00:00"
+    },
+    {
+      "id": "3846a2027dd6",
+      "title": "Murphy called up for Boxing Day, Cummins confident of fitness",
+      "url": "https://www.cricinfo.com/ci/content/story/1567956.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T06:46:31+00:00"
+    },
+    {
+      "id": "9d04b6c9e98a",
+      "title": "Hermann's match-saving 104* for SA A leaves series against England Lions drawn",
+      "url": "https://www.cricinfo.com/ci/content/story/1567936.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-22T00:36:34+00:00"
+    },
+    {
+      "id": "6390bc9d37bd",
+      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T15:33:06+00:00"
+    },
+    {
+      "id": "16292600646f",
+      "title": "Man Utd consider move for England striker Toney",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T19:46:42+00:00"
+    },
+    {
+      "id": "4736ddb72071",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T17:58:06+00:00"
+    },
+    {
+      "id": "263db09d8c8f",
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T19:28:20+00:00"
+    },
+    {
+      "id": "e5dea12cd626",
+      "title": "Man City appeal hearing concludes - this is what happens now",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T10:39:11+00:00"
+    },
+    {
+      "id": "18cce3a3ecec",
+      "title": "Court upholds Rubiales conviction over World Cup kiss",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T16:41:08+00:00"
+    },
+    {
+      "id": "60aba9a9895f",
+      "title": "Ruiz leaves Brighton after only four months",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T18:54:36+00:00"
+    },
+    {
+      "id": "ac4a2bf4d414",
+      "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T10:12:36+00:00"
+    },
+    {
+      "id": "4c3aff51c6df",
+      "title": "The teenager capped by three countries and tipped to replace Kane",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T07:31:03+00:00"
+    },
+    {
+      "id": "ecb09aeeb921",
+      "title": "Rangers hit with ticket sanctions over fans' pyro use",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T15:42:35+00:00"
+    },
+    {
+      "id": "3429d85f7b29",
+      "title": "Bellingham takes nan as he is honoured by hometown",
+      "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T17:29:46+00:00"
+    },
+    {
+      "id": "74c44dceeeda",
+      "title": "Southampton fined \u00a380K over 'inflammatory' behaviour in Boro match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T16:23:49+00:00"
+    },
+    {
+      "id": "f41d103ef359",
+      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T00:06:14+00:00"
+    },
+    {
+      "id": "58e3f44c7ce2",
+      "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T09:37:14+00:00"
+    },
+    {
+      "id": "29cf141a7dcf",
+      "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-22T13:27:14+00:00"
+    },
+    {
+      "id": "72f745da477b",
+      "title": "NBA All-Value Team: Why Luka and LeBron headline our 15-player roster",
+      "url": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T19:40:12+00:00"
+    },
+    {
+      "id": "a592eb60da36",
+      "title": "Durant attorney slams Nike for 'improperly terminating a legend'",
+      "url": "https://www.espn.com/nba/story/_/id/50859478/kevin-durant-attorney-rips-nike-improper-termination",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T19:40:15+00:00"
+    },
+    {
+      "id": "75a1dc33cdd8",
+      "title": "Sources: LeBron expected to remove backing from youth circuit amid KD-Nike split",
+      "url": "https://www.espn.com/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T19:40:15+00:00"
+    },
+    {
+      "id": "32b6b1aaff57",
+      "title": "Aaron Gordon vows to 'kill Denver' after post-trade debut with Clippers",
+      "url": "https://www.espn.com/nba/story/_/id/50857243/aaron-gordon-caught-guard-trade-clippers",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T19:40:15+00:00"
+    },
+    {
+      "id": "c08f53b84e99",
+      "title": "Hart warns 'trades will be made' if struggling Knicks don't improve",
+      "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T19:40:15+00:00"
+    },
+    {
+      "id": "830190b9c9e5",
+      "title": "Klay 3rd to reach 3,000 career 3s, joining Splash Brother Curry and Harden",
+      "url": "https://www.espn.com/nba/story/_/id/50854132/heat-klay-thompson-reaches-3000-career-3-pointers",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T19:40:15+00:00"
+    },
+    {
+      "id": "3ca9353ad493",
+      "title": "DraftKings sued by California for offering daily fantasy sports contests",
+      "url": "https://www.espn.com/nfl/story/_/id/50852123/california-sues-draftkings-offering-daily-fantasy-contests",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T19:40:15+00:00"
+    },
+    {
+      "id": "cc9b8f548298",
+      "title": "Court TV: Lakers mull legal challenge amid Spectrum SportsNet's possible closure",
+      "url": "https://www.espn.com/nba/story/_/id/50849289/lakers-mount-legal-challenge-amid-rsn-possible-closure",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T19:40:15+00:00"
+    },
+    {
+      "id": "27efa2069e53",
+      "title": "NBPA's VanVleet defends Trent, warns NBA of 'slippery slope'",
+      "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T19:40:15+00:00"
+    },
+    {
+      "id": "77b858069b68",
+      "title": "\ud83d\udc40 Inside Kawhi's confidential deal with NBA that blindsided Clippers",
+      "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T19:40:15+00:00"
+    },
+    {
+      "id": "6ea1f92e45a8",
+      "title": "The NBA's most fearsome duo? It might be Wemby and the backboard",
+      "url": "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T14:01:44+00:00"
+    },
+    {
+      "id": "ebfc115dac83",
+      "title": "The biggest lesson from the Bucks' salary cap scandal",
+      "url": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T18:14:34+00:00"
+    },
+    {
+      "id": "9a997a7827b9",
+      "title": "Two lost picks, a $15M fine and the GM suspended: Why NBA was hard on Bucks",
+      "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T18:14:34+00:00"
+    },
+    {
+      "id": "67de27c75cb8",
+      "title": "AD, Embiid and Kyrie: Seven players to watch ahead of trade deadline, playoffs",
+      "url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T01:54:35+00:00"
+    },
+    {
+      "id": "1c76b449de5c",
+      "title": "Trade deadline: Next steps for Denver, LA and every team",
+      "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-22T01:54:35+00:00"
+    }
+  ]
+}
