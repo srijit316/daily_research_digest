@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T19:41:26.303245+00:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T19:37:17.789750+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,57 +9,57 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Shellvetica",
-          "url": "https://eieio.games/shellvetica/",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
           "source": "Hacker News",
-          "score": 463,
+          "score": 917,
           "summary": null
         },
         {
-          "title": "Undocumented Hacker News Features",
-          "url": "https://github.com/minimaxir/hacker-news-undocumented",
+          "title": "Shellvetica",
+          "url": "https://eieio.games/shellvetica/",
+          "source": "Hacker News",
+          "score": 1283,
+          "summary": null
+        },
+        {
+          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "url": "https://www.fermionresearch.com/research/neutrino-2/",
+          "source": "Hacker News",
+          "score": 657,
+          "summary": null
+        },
+        {
+          "title": "Tell HN: Merry Christmas",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "source": "Hacker News",
+          "score": 476,
+          "summary": null
+        },
+        {
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
           "source": "Hacker News",
           "score": 436,
           "summary": null
         },
         {
-          "title": "Moonshot Kimi 3.2 Flash",
-          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "url": "https://devin.ai/blog/neon-vs-opus",
           "source": "Hacker News",
-          "score": 410,
+          "score": 492,
           "summary": null
         },
         {
-          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-          "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
           "source": "Hacker News",
-          "score": 333,
+          "score": 271,
           "summary": null
         },
         {
-          "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "url": "https://github.com/erfanzar/inferrex",
-          "source": "Hacker News",
-          "score": 253,
-          "summary": null
-        },
-        {
-          "title": "Baldur's Gate II",
-          "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-          "source": "Hacker News",
-          "score": 281,
-          "summary": null
-        },
-        {
-          "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-          "url": "https://yle.fi/a/74-20263893",
-          "source": "Hacker News",
-          "score": 186,
-          "summary": null
-        },
-        {
-          "title": "Beating optimized CUDA with ordinary Rust",
-          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
           "source": "Hacker News",
           "score": 174,
           "summary": null
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Robinson savours \"surreal\" No.1 ranking after triumphant Test return",
-          "url": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
+          "title": "Marsh on PSL deal: 'Commercially, it's an amazing opportunity for me and my family'",
+          "url": "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
-          "url": "https://www.cricinfo.com/ci/content/story/1568108.html?ex_cid=OTC-RSS",
+          "title": "Kishan's 82 leads India to yet another series win",
+          "url": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Carse issued with reprimand following Derby nightclub incident",
-          "url": "https://www.cricinfo.com/ci/content/story/1568132.html?ex_cid=OTC-RSS",
+          "title": "Asa Tribe a doubt for Centurion Test",
+          "url": "https://www.cricinfo.com/ci/content/story/1568231.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Liam Scott too good as Strikers steamroll Thunder",
-          "url": "https://www.cricinfo.com/ci/content/story/1568133.html?ex_cid=OTC-RSS",
+          "title": "Sri Lanka bowl, make three changes against unchanged India",
+          "url": "https://www.cricinfo.com/ci/content/story/1568233.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+          "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Who is in Ballon d'Or contention at halfway point?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+          "title": "'Four years of highs and lows' - Richarlison leaves Spurs in \u00a310m deal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Oxford given January transfer fee restriction",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
+          "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+          "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
@@ -137,36 +137,7 @@
     {
       "category": "nba",
       "title": "NBA",
-      "items": [
-        {
-          "title": "Dean Wade says 76ers 'not in panic mode yet' despite losing skid",
-          "url": "https://www.espn.com/nba/story/_/id/50867702/76ers-wade-says-team-not-panicking-ahead-game-vs-rockets",
-          "source": "ESPN NBA",
-          "score": null,
-          "summary": null
-        },
-        {
-          "title": "NBA owners unanimously approve Las Vegas expansion team",
-          "url": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
-          "source": "ESPN NBA",
-          "score": null,
-          "summary": null
-        },
-        {
-          "title": "Bucks fire GM Horst in wake of suspension over Trent deal",
-          "url": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
-          "source": "ESPN NBA",
-          "score": null,
-          "summary": null
-        },
-        {
-          "title": "Durant attorney slams Nike for 'improperly terminating a legend'",
-          "url": "https://www.espn.com/nba/story/_/id/50859478/kevin-durant-attorney-rips-nike-improper-termination",
-          "source": "ESPN NBA",
-          "score": null,
-          "summary": null
-        }
-      ]
+      "items": []
     }
   ]
 }

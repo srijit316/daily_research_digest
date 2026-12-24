@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T19:37:17.789750+00:00",
+  "mode": "fallback",
+  "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
+  "sections": [
+    {
+      "category": "tech",
+      "title": "Tech",
+      "items": [
+        {
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "source": "Hacker News",
+          "score": 917,
+          "summary": null
+        },
+        {
+          "title": "Shellvetica",
+          "url": "https://eieio.games/shellvetica/",
+          "source": "Hacker News",
+          "score": 1283,
+          "summary": null
+        },
+        {
+          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "url": "https://www.fermionresearch.com/research/neutrino-2/",
+          "source": "Hacker News",
+          "score": 657,
+          "summary": null
+        },
+        {
+          "title": "Tell HN: Merry Christmas",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "source": "Hacker News",
+          "score": 476,
+          "summary": null
+        },
+        {
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "source": "Hacker News",
+          "score": 436,
+          "summary": null
+        },
+        {
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "source": "Hacker News",
+          "score": 492,
+          "summary": null
+        },
+        {
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+          "source": "Hacker News",
+          "score": 271,
+          "summary": null
+        },
+        {
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+          "source": "Hacker News",
+          "score": 174,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "cricket",
+      "title": "Cricket",
+      "items": [
+        {
+          "title": "Marsh on PSL deal: 'Commercially, it's an amazing opportunity for me and my family'",
+          "url": "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Kishan's 82 leads India to yet another series win",
+          "url": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Asa Tribe a doubt for Centurion Test",
+          "url": "https://www.cricinfo.com/ci/content/story/1568231.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Sri Lanka bowl, make three changes against unchanged India",
+          "url": "https://www.cricinfo.com/ci/content/story/1568233.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "football",
+      "title": "Football",
+      "items": [
+        {
+          "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "'Four years of highs and lows' - Richarlison leaves Spurs in \u00a310m deal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "nba",
+      "title": "NBA",
+      "items": []
+    }
+  ]
+}
