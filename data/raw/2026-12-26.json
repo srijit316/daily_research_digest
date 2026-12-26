@@ -1,0 +1,574 @@
+{
+  "date": "2026-12-26",
+  "fetched_at": "2026-12-26T18:13:12.684910+00:00",
+  "item_count": 63,
+  "items": [
+    {
+      "id": "a9af9ae6594c",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 224,
+      "published_at": "2026-12-26T16:19:19+00:00"
+    },
+    {
+      "id": "76ae0a6247fe",
+      "title": "Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 470,
+      "published_at": "2026-12-26T15:10:46+00:00"
+    },
+    {
+      "id": "771e6c0b0161",
+      "title": "Global Blackboard service outage due to security incident",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 55,
+      "published_at": "2026-12-26T16:09:16+00:00"
+    },
+    {
+      "id": "8fa88aba7f82",
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 66,
+      "published_at": "2026-12-26T16:42:17+00:00"
+    },
+    {
+      "id": "99e1dd27dfca",
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "url": "https://status.gem.com",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 69,
+      "published_at": "2026-12-26T14:28:07+00:00"
+    },
+    {
+      "id": "c0e7367c6d10",
+      "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 45,
+      "published_at": "2026-12-26T14:51:39+00:00"
+    },
+    {
+      "id": "e0032f201d91",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 214,
+      "published_at": "2026-12-26T13:08:10+00:00"
+    },
+    {
+      "id": "b26dd95c8a71",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 274,
+      "published_at": "2026-12-26T15:33:02+00:00"
+    },
+    {
+      "id": "3b758437e174",
+      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 184,
+      "published_at": "2026-12-26T10:26:18+00:00"
+    },
+    {
+      "id": "f97e61c545ad",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 8,
+      "published_at": "2026-12-26T17:35:31+00:00"
+    },
+    {
+      "id": "eb119aff021b",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 1335,
+      "published_at": "2026-12-25T18:01:56+00:00"
+    },
+    {
+      "id": "2dd5cb59a388",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 142,
+      "published_at": "2026-12-26T15:29:30+00:00"
+    },
+    {
+      "id": "8ce81b11be1a",
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 4,
+      "published_at": "2026-12-25T19:02:26+00:00"
+    },
+    {
+      "id": "dee40b7f206d",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 840,
+      "published_at": "2026-12-25T21:29:57+00:00"
+    },
+    {
+      "id": "209d3e29d40f",
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 4,
+      "published_at": "2026-12-26T17:32:50+00:00"
+    },
+    {
+      "id": "b10eee39ed43",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 564,
+      "published_at": "2026-12-25T19:53:20+00:00"
+    },
+    {
+      "id": "975068d68d41",
+      "title": "My blog does not have DNSSEC any more",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 9,
+      "published_at": "2026-12-26T16:48:44+00:00"
+    },
+    {
+      "id": "cf890c362a4b",
+      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 111,
+      "published_at": "2026-12-26T14:19:02+00:00"
+    },
+    {
+      "id": "21b7aca2df56",
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 103,
+      "published_at": "2026-12-26T14:04:54+00:00"
+    },
+    {
+      "id": "d80d60292e46",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 149,
+      "published_at": "2026-12-26T06:49:32+00:00"
+    },
+    {
+      "id": "b58c40c50a16",
+      "title": "Why doesn't the compiler do that?",
+      "url": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 6,
+      "published_at": "2026-12-26T17:00:32+00:00"
+    },
+    {
+      "id": "9d2264e39ed3",
+      "title": "Show HN: Last Page",
+      "url": "https://last-page-game.vercel.app",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 14,
+      "published_at": "2026-12-26T14:18:15+00:00"
+    },
+    {
+      "id": "ec3e9f9e102f",
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 67,
+      "published_at": "2026-12-26T08:55:13+00:00"
+    },
+    {
+      "id": "cba9a4f4f7ff",
+      "title": "Ask HN: How are you hoping build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 5,
+      "published_at": "2026-12-26T17:23:59+00:00"
+    },
+    {
+      "id": "b6e88a239882",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 419,
+      "published_at": "2026-12-25T15:49:54+00:00"
+    },
+    {
+      "id": "80a3f6707612",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 128,
+      "published_at": "2026-12-26T00:39:14+00:00"
+    },
+    {
+      "id": "ff7027e9247b",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 723,
+      "published_at": "2026-12-25T13:35:44+00:00"
+    },
+    {
+      "id": "9b2edadbe8ad",
+      "title": "Bookworm is a 3D PDF reader",
+      "url": "https://github.com/resarytrew/bookworm",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 80,
+      "published_at": "2026-12-26T06:32:15+00:00"
+    },
+    {
+      "id": "66f30a4bb19f",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-26T16:00:00+00:00"
+    },
+    {
+      "id": "36ebc8e99fdd",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-26T15:00:00+00:00"
+    },
+    {
+      "id": "975a45bdb245",
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-25T23:45:00+00:00"
+    },
+    {
+      "id": "a8120882957d",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-25T23:25:29+00:00"
+    },
+    {
+      "id": "b53fef626f03",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-26T13:00:00+00:00"
+    },
+    {
+      "id": "588894669ce2",
+      "title": "Europe finally builds world-class EVs \u2014 but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-26T12:00:00+00:00"
+    },
+    {
+      "id": "eed303663640",
+      "title": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-25T13:00:00+00:00"
+    },
+    {
+      "id": "c1091c55604d",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "id": "24bf34fe365c",
+      "title": "Volkswagen is the canary in China\u2019s automotive coal mine",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "id": "1f64822ae18b",
+      "title": "Scan gives Root all-clear following fielding injury scare",
+      "url": "https://www.cricinfo.com/ci/content/story/1568384.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T16:29:25+00:00"
+    },
+    {
+      "id": "3d5364e4b97b",
+      "title": "England make start strong despite Temba Bavuma 84",
+      "url": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T16:18:39+00:00"
+    },
+    {
+      "id": "f90f0bcd747c",
+      "title": "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
+      "url": "https://www.cricinfo.com/ci/content/story/1568396.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T16:07:21+00:00"
+    },
+    {
+      "id": "de9684aa65df",
+      "title": "PSL spending 'not sustainable' says ECB chief Richard Gould",
+      "url": "https://www.cricinfo.com/ci/content/story/1568395.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T15:58:56+00:00"
+    },
+    {
+      "id": "66f09a957746",
+      "title": "Sri Lanka seek to fix power game as India chase another milestone",
+      "url": "https://www.cricinfo.com/ci/content/story/1568382.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T14:02:44+00:00"
+    },
+    {
+      "id": "8ad85d2d933c",
+      "title": "Davies, Dwarshuis star as Sixers do the double over Heat",
+      "url": "https://www.cricinfo.com/ci/content/story/1568370.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T11:40:19+00:00"
+    },
+    {
+      "id": "728187bd7f66",
+      "title": "South Africa bat, bring in Bedingham, de Zorzi and Paterson",
+      "url": "https://www.cricinfo.com/ci/content/story/1568350.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T08:25:22+00:00"
+    },
+    {
+      "id": "50cc7faead54",
+      "title": "Milestone a testament to Jamieson's 'character, resilience, work ethic'",
+      "url": "https://www.cricinfo.com/ci/content/story/1568349.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T07:58:16+00:00"
+    },
+    {
+      "id": "e663b0472579",
+      "title": "Jamieson matches Hadlee with 100th wicket but rain spoils Boxing Day",
+      "url": "https://www.cricinfo.com/ci/content/story/1568334.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T06:38:23+00:00"
+    },
+    {
+      "id": "a872c4be7ff1",
+      "title": "Renshaw hopeful for Sydney Test, Starc unsure amid hamstring recovery",
+      "url": "https://www.cricinfo.com/ci/content/story/1568344.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T06:06:25+00:00"
+    },
+    {
+      "id": "d2b1a4e1d0e7",
+      "title": "Jamieson, Henry return as New Zealand opt to bowl on green tinged MCG pitch",
+      "url": "https://www.cricinfo.com/ci/content/story/1568328.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-25T23:37:45+00:00"
+    },
+    {
+      "id": "155691134383",
+      "title": "Shreyanka Patil scores the most runs in an over in women's List-A cricket",
+      "url": "https://www.cricinfo.com/ci/content/story/1568323.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-25T16:12:37+00:00"
+    },
+    {
+      "id": "3878766b1e68",
+      "title": "South Africa bank on T20I pedigree to challenge strong India",
+      "url": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-25T14:47:28+00:00"
+    },
+    {
+      "id": "3cf4756de0ef",
+      "title": "'Probably more resilience and character' - Latham reflects on 100-Test journey",
+      "url": "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-25T12:48:06+00:00"
+    },
+    {
+      "id": "a0a84edf1892",
+      "title": "Can upbeat England breach South Africa's fortress?",
+      "url": "https://www.cricinfo.com/ci/content/story/1568062.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-25T09:35:40+00:00"
+    },
+    {
+      "id": "31f5c4c5fedc",
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T16:28:27+00:00"
+    },
+    {
+      "id": "c67e8f5517f4",
+      "title": "Garnacho wants to leave Villa in January - Emery",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T16:51:39+00:00"
+    },
+    {
+      "id": "45b3b9f61561",
+      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T15:56:53+00:00"
+    },
+    {
+      "id": "e99249928ee9",
+      "title": "Why Donnarumma is struggling - and what Man City should do",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T08:28:00+00:00"
+    },
+    {
+      "id": "e0089eed291d",
+      "title": "The reasons behind Liverpool's curious running stats",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T06:25:23+00:00"
+    },
+    {
+      "id": "c07cdea68447",
+      "title": "Everton need to find way out of run we're in - Moyes",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T17:37:58+00:00"
+    },
+    {
+      "id": "2be86c59b3d0",
+      "title": "Performance made me proud - Ipswich  caretaker head coach Aluko",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T18:08:37+00:00"
+    },
+    {
+      "id": "7e785f319f45",
+      "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T12:17:02+00:00"
+    },
+    {
+      "id": "ee650a0d8f0f",
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T06:07:10+00:00"
+    },
+    {
+      "id": "50cf83ed371d",
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-25T12:02:24+00:00"
+    },
+    {
+      "id": "8dc8216a5840",
+      "title": "Bristol City hold talks with Oxford boss Ramsey",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T13:00:15+00:00"
+    }
+  ]
+}
