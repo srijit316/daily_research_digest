@@ -1,0 +1,700 @@
+{
+  "date": "2026-12-27",
+  "fetched_at": "2026-12-27T18:34:00.713522+00:00",
+  "item_count": 77,
+  "items": [
+    {
+      "id": "fe36ca785f5b",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 101,
+      "published_at": "2026-12-27T16:51:00+00:00"
+    },
+    {
+      "id": "df8609354b33",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 171,
+      "published_at": "2026-12-27T15:02:38+00:00"
+    },
+    {
+      "id": "2439b5d51133",
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 211,
+      "published_at": "2026-12-27T13:29:24+00:00"
+    },
+    {
+      "id": "9544241178be",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 403,
+      "published_at": "2026-12-27T11:10:56+00:00"
+    },
+    {
+      "id": "3c93c85dd4f9",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 188,
+      "published_at": "2026-12-27T13:45:12+00:00"
+    },
+    {
+      "id": "9715a9f88bb0",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 91,
+      "published_at": "2026-12-27T15:05:27+00:00"
+    },
+    {
+      "id": "dce70eec8a1d",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 329,
+      "published_at": "2026-12-27T10:13:54+00:00"
+    },
+    {
+      "id": "60c25ed879a4",
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 233,
+      "published_at": "2026-12-27T06:48:48+00:00"
+    },
+    {
+      "id": "eb0e15b1f066",
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 185,
+      "published_at": "2026-12-27T10:48:46+00:00"
+    },
+    {
+      "id": "9d0eca2e244b",
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 208,
+      "published_at": "2026-12-27T12:48:39+00:00"
+    },
+    {
+      "id": "dc29c70000d5",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 505,
+      "published_at": "2026-12-26T20:01:22+00:00"
+    },
+    {
+      "id": "7ae5d5093d75",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 118,
+      "published_at": "2026-12-27T15:01:07+00:00"
+    },
+    {
+      "id": "b2456b093bb2",
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 15,
+      "published_at": "2026-12-27T16:16:26+00:00"
+    },
+    {
+      "id": "6e499354eb9d",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 180,
+      "published_at": "2026-12-27T03:47:52+00:00"
+    },
+    {
+      "id": "d796101a6526",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 389,
+      "published_at": "2026-12-27T09:16:39+00:00"
+    },
+    {
+      "id": "1ac3745ea724",
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 76,
+      "published_at": "2026-12-27T10:10:21+00:00"
+    },
+    {
+      "id": "b703fd06f8d3",
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 164,
+      "published_at": "2026-12-27T03:57:34+00:00"
+    },
+    {
+      "id": "acd902f271f8",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 119,
+      "published_at": "2026-12-27T04:46:00+00:00"
+    },
+    {
+      "id": "c55cad8edbbf",
+      "title": "Windows 3.1 source code leaked",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 15,
+      "published_at": "2026-12-27T16:58:30+00:00"
+    },
+    {
+      "id": "3b6f95af6a35",
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 25,
+      "published_at": "2026-12-26T16:54:35+00:00"
+    },
+    {
+      "id": "740459231b16",
+      "title": "Vodafone says cyberattack affected \u2018limited information about some customers\u2019",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-27T17:18:49+00:00"
+    },
+    {
+      "id": "27efa4f483e1",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-27T17:00:00+00:00"
+    },
+    {
+      "id": "4a7cab9a2cbc",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-27T16:00:00+00:00"
+    },
+    {
+      "id": "acc866fd1788",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-27T15:00:00+00:00"
+    },
+    {
+      "id": "1088c21ad796",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-26T21:30:32+00:00"
+    },
+    {
+      "id": "dd7a0d337166",
+      "title": "It\u2019s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-26T20:56:38+00:00"
+    },
+    {
+      "id": "a2c63a5590a1",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-26T18:25:12+00:00"
+    },
+    {
+      "id": "66f30a4bb19f",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-26T16:00:00+00:00"
+    },
+    {
+      "id": "36ebc8e99fdd",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-26T15:00:00+00:00"
+    },
+    {
+      "id": "7c3859b2ebca",
+      "title": "The latest Yoto Mini is my kid\u2019s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-27T14:00:00+00:00"
+    },
+    {
+      "id": "13d97235e446",
+      "title": "How China\u2019s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-27T12:00:00+00:00"
+    },
+    {
+      "id": "b53fef626f03",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-26T13:00:00+00:00"
+    },
+    {
+      "id": "588894669ce2",
+      "title": "Europe finally builds world-class EVs \u2014 but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-26T12:00:00+00:00"
+    },
+    {
+      "id": "b746ca23b655",
+      "title": "Sooryavanshi pips Shanaka as India survive Sixer Shower and whitewash Sri Lanka",
+      "url": "https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-27T18:10:24+00:00"
+    },
+    {
+      "id": "80335baaea63",
+      "title": "Bavuma to be assessed after experiencing 'discomfort' in right hand",
+      "url": "https://www.cricinfo.com/ci/content/story/1568565.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-27T17:32:59+00:00"
+    },
+    {
+      "id": "6c9f69ab209c",
+      "title": "Gus Atkinson 75 gives England edge in see-sawing contest",
+      "url": "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-27T16:59:22+00:00"
+    },
+    {
+      "id": "db1982328252",
+      "title": "Markram issues apology after accidentally hitting fan with bat",
+      "url": "https://www.cricinfo.com/ci/content/story/1568558.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-27T16:29:43+00:00"
+    },
+    {
+      "id": "f95ce4be08dc",
+      "title": "Uday Saharan smashes most sixes in an innings in Vijay Hazare Trophy",
+      "url": "https://www.cricinfo.com/ci/content/story/1568549.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-27T15:39:42+00:00"
+    },
+    {
+      "id": "c17fdd2aa29f",
+      "title": "India bat and bring in Brar and Siraj; Sri Lanka also make two changes",
+      "url": "https://www.cricinfo.com/ci/content/story/1568539.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-27T13:31:58+00:00"
+    },
+    {
+      "id": "9252635698ed",
+      "title": "Australia chip away but Conway and Ravindra give New Zealand the edge",
+      "url": "https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-27T09:58:06+00:00"
+    },
+    {
+      "id": "9ee1420bf17f",
+      "title": "'Reluctant spinner' Ravindra turning into New Zealand's unlikely weapon",
+      "url": "https://www.cricinfo.com/ci/content/story/1568518.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-27T09:04:01+00:00"
+    },
+    {
+      "id": "a8e5d5ddb10b",
+      "title": "Injured Chameera and Fernando ruled out of final T20I against India",
+      "url": "https://www.cricinfo.com/ci/content/story/1568512.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-27T08:11:25+00:00"
+    },
+    {
+      "id": "f239b46b916a",
+      "title": "Vijay Hazare Trophy: Injured Sai Sudharsan to miss last two league games for Tamil Nadu",
+      "url": "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-27T05:10:06+00:00"
+    },
+    {
+      "id": "eb9f23b8cf6e",
+      "title": "Chohan to undergo surgery after SCG outfield collision",
+      "url": "https://www.cricinfo.com/ci/content/story/1568414.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-27T00:39:07+00:00"
+    },
+    {
+      "id": "66f09a957746",
+      "title": "Sri Lanka seek to fix power game as India chase another milestone",
+      "url": "https://www.cricinfo.com/ci/content/story/1568382.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-27T07:36:42+00:00"
+    },
+    {
+      "id": "37fef9c66a5b",
+      "title": "Allen stars against former team to topple Perth Scorchers",
+      "url": "https://www.cricinfo.com/ci/content/story/1568406.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T22:19:00+00:00"
+    },
+    {
+      "id": "50cc7faead54",
+      "title": "Milestone a testament to Jamieson's 'character, resilience, work ethic'",
+      "url": "https://www.cricinfo.com/ci/content/story/1568349.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T22:18:10+00:00"
+    },
+    {
+      "id": "3dc5f15fcde6",
+      "title": "Shafali Verma, Richa Ghosh power India to 1-0",
+      "url": "https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-26T19:50:26+00:00"
+    },
+    {
+      "id": "0ec1bfc8e0c1",
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-27T18:07:23+00:00"
+    },
+    {
+      "id": "1fd91aea6bde",
+      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-27T16:20:12+00:00"
+    },
+    {
+      "id": "a41f11aac4f8",
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T23:41:23+00:00"
+    },
+    {
+      "id": "d8aba4fec458",
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T21:16:32+00:00"
+    },
+    {
+      "id": "295db77508a0",
+      "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T21:33:58+00:00"
+    },
+    {
+      "id": "8a4eaf78d178",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-27T06:21:42+00:00"
+    },
+    {
+      "id": "6878288218ee",
+      "title": "Five WSL players we should all know about for 2027",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-27T08:35:14+00:00"
+    },
+    {
+      "id": "a96f14846492",
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T22:37:47+00:00"
+    },
+    {
+      "id": "00f4649cf1b4",
+      "title": "Contentious Hull equaliser earns draw with Liverpool",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T22:37:30+00:00"
+    },
+    {
+      "id": "ae46389ff04d",
+      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T22:37:14+00:00"
+    },
+    {
+      "id": "6fc7748699a1",
+      "title": "Gruev howler condemns Leeds to defeat at Villa",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T22:37:06+00:00"
+    },
+    {
+      "id": "4d88a5ea6a9c",
+      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T22:37:25+00:00"
+    },
+    {
+      "id": "a26c37f08934",
+      "title": "Sunderland win at Everton as pressure mounts on Moyes",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T22:37:09+00:00"
+    },
+    {
+      "id": "7efec87e8114",
+      "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T22:37:20+00:00"
+    },
+    {
+      "id": "54734e8086a9",
+      "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-26T19:22:15+00:00"
+    },
+    {
+      "id": "ebfc115dac83",
+      "title": "The biggest lesson from the Bucks' salary cap scandal",
+      "url": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-27T16:54:42+00:00"
+    },
+    {
+      "id": "9a997a7827b9",
+      "title": "Two lost picks, a $15M fine and the GM suspended: Why NBA was hard on Bucks",
+      "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-27T16:54:43+00:00"
+    },
+    {
+      "id": "7bc7a86033ef",
+      "title": "Travel-weary Trent held scoreless in Blazers debut after being released by Bucks",
+      "url": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-27T06:54:26+00:00"
+    },
+    {
+      "id": "f716da3d4053",
+      "title": "Bulls' Wilson shakes off rust, adjusts to bench role in return from injury",
+      "url": "https://www.espn.com/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-27T06:54:26+00:00"
+    },
+    {
+      "id": "22552d3e8197",
+      "title": "Pistons' Collins exits with ankle injury, adding to team's injury woes",
+      "url": "https://www.espn.com/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-27T06:54:26+00:00"
+    },
+    {
+      "id": "ec47eb3f84b9",
+      "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
+      "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-27T06:54:26+00:00"
+    },
+    {
+      "id": "53802f1d4b4e",
+      "title": "LeBron gets mixed reception but reflects fondly on time in L.A.",
+      "url": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-27T06:54:26+00:00"
+    },
+    {
+      "id": "43c3cf10418a",
+      "title": "Wemby battles through physical Knicks with 41, silences MSG in clutch",
+      "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-27T06:54:26+00:00"
+    },
+    {
+      "id": "243f08526836",
+      "title": "Celtics run regular-season win streak to 11 with blowout victory over Heat",
+      "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-27T06:54:26+00:00"
+    },
+    {
+      "id": "99ab73160a8f",
+      "title": "KAT 'surprised' by timing of Knicks' extension, happy to stay with 'brother' Brunson",
+      "url": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-27T06:54:26+00:00"
+    },
+    {
+      "id": "597752b0193d",
+      "title": "\ud83d\udcc8 Power Rankings: The holiday wish list for each of the 30 teams",
+      "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-27T06:54:26+00:00"
+    },
+    {
+      "id": "c47c5ab387fb",
+      "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+      "url": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-27T16:08:54+00:00"
+    },
+    {
+      "id": "07a2c5c7015a",
+      "title": "Inside one of the fastest Achilles recoveries in NBA history",
+      "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-26T19:40:44+00:00"
+    },
+    {
+      "id": "5abc99c1d4ff",
+      "title": "NBA awards watch: Is Giannis a good long shot bet for MVP? Acuff for ROY?",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50868971/nba-awards-watch-mvp-rookie-year-2026-2027",
+      "source": "ESPN NBA",
+      "category": "nba",
+      "score": null,
+      "published_at": "2026-12-26T19:40:54+00:00"
+    }
+  ]
+}
