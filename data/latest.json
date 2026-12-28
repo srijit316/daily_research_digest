@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T18:34:08.743270+00:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T23:28:05.602207+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-          "url": "https://eprint.iacr.org/2026/3595",
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
           "source": "Hacker News",
-          "score": 403,
+          "score": 2812,
           "summary": null
         },
         {
-          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "url": "https://www.nippon.com/en/articles/-/58275",
+          "title": "Anthropic is stealing researchers' work and banning their accounts?",
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
           "source": "Hacker News",
-          "score": 389,
+          "score": 1717,
           "summary": null
         },
         {
-          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-          "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+          "title": "Time to DeClaude",
+          "url": "https://de-claude.net/",
           "source": "Hacker News",
-          "score": 505,
+          "score": 790,
           "summary": null
         },
         {
-          "title": "Asahi Linux Progress Linux 7.4",
-          "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+          "title": "US launches airstrikes on Cuba",
+          "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
           "source": "Hacker News",
-          "score": 329,
+          "score": 807,
           "summary": null
         },
         {
-          "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "title": "Claymation with Three.js",
+          "url": "https://github.com/fournarin/claymation",
           "source": "Hacker News",
-          "score": 211,
+          "score": 527,
           "summary": null
         },
         {
-          "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-          "url": "https://news.ycombinator.com/item?id=51073273",
+          "title": "Linux man-pages are no longer maintained due to lack of funding",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
           "source": "Hacker News",
-          "score": 208,
+          "score": 455,
           "summary": null
         },
         {
-          "title": "Dav1d 1.6.0 Concorde",
-          "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+          "title": "Check if Claude's trojan ran on your device",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check",
           "source": "Hacker News",
-          "score": 233,
+          "score": 444,
           "summary": null
         },
         {
-          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-          "url": "https://tinyapps.org/",
+          "title": "OpenSSH 10.7",
+          "url": "https://www.openssh.org/releasenotes.html",
           "source": "Hacker News",
-          "score": 188,
+          "score": 481,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Sooryavanshi pips Shanaka as India survive Sixer Shower and whitewash Sri Lanka",
-          "url": "https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS",
+          "title": "Johnson and Jacobs star for Heat in Gabba thriller",
+          "url": "https://www.cricinfo.com/ci/content/story/1568692.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Bavuma to be assessed after experiencing 'discomfort' in right hand",
-          "url": "https://www.cricinfo.com/ci/content/story/1568565.html?ex_cid=OTC-RSS",
+          "title": "BCCI appoints Ben Langley as CoE head of sports science and medicine",
+          "url": "https://www.cricinfo.com/ci/content/story/1568687.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Gus Atkinson 75 gives England edge in see-sawing contest",
-          "url": "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS",
+          "title": "Mashrafe Mortaza arrested by Dhaka police",
+          "url": "https://www.cricinfo.com/ci/content/story/1568688.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Markram issues apology after accidentally hitting fan with bat",
-          "url": "https://www.cricinfo.com/ci/content/story/1568558.html?ex_cid=OTC-RSS",
+          "title": "Bedingham stars with 182 as South Africa seize command of Centurion Test",
+          "url": "https://www.cricinfo.com/ci/content/story/1568645.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+          "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
+          "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Five WSL players we should all know about for 2027",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+          "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Who am I? Plus today's other quizzes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
+          "title": "Man Utd transfer stance could open door to Amad exit",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
@@ -137,36 +137,7 @@
     {
       "category": "nba",
       "title": "NBA",
-      "items": [
-        {
-          "title": "Two lost picks, a $15M fine and the GM suspended: Why NBA was hard on Bucks",
-          "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
-          "source": "ESPN NBA",
-          "score": null,
-          "summary": null
-        },
-        {
-          "title": "The biggest lesson from the Bucks' salary cap scandal",
-          "url": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
-          "source": "ESPN NBA",
-          "score": null,
-          "summary": null
-        },
-        {
-          "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
-          "url": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
-          "source": "ESPN NBA",
-          "score": null,
-          "summary": null
-        },
-        {
-          "title": "Travel-weary Trent held scoreless in Blazers debut after being released by Bucks",
-          "url": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
-          "source": "ESPN NBA",
-          "score": null,
-          "summary": null
-        }
-      ]
+      "items": []
     }
   ]
 }
