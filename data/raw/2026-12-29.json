@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-29",
+  "fetched_at": "2026-12-29T20:53:22.661560+00:00",
+  "item_count": 80,
+  "items": [
+    {
+      "id": "4079601c7c4d",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 1271,
+      "published_at": "2026-12-29T14:16:35+00:00"
+    },
+    {
+      "id": "8aff43deddca",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 81,
+      "published_at": "2026-12-29T20:01:30+00:00"
+    },
+    {
+      "id": "9d770bc14e48",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 372,
+      "published_at": "2026-12-29T16:56:17+00:00"
+    },
+    {
+      "id": "c9840db87be5",
+      "title": "SBCL 2.7.0 Released",
+      "url": "https://sbcl.org/news.html#2.7.0",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 66,
+      "published_at": "2026-12-29T19:14:39+00:00"
+    },
+    {
+      "id": "ba1488b8e819",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 339,
+      "published_at": "2026-12-29T15:45:09+00:00"
+    },
+    {
+      "id": "cd103dbeb6bf",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 652,
+      "published_at": "2026-12-29T11:37:46+00:00"
+    },
+    {
+      "id": "316265e313d8",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 349,
+      "published_at": "2026-12-29T18:35:08+00:00"
+    },
+    {
+      "id": "c1761349393f",
+      "title": "Building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 175,
+      "published_at": "2026-12-29T16:30:26+00:00"
+    },
+    {
+      "id": "e14ef341ecf1",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 16,
+      "published_at": "2026-12-29T20:17:47+00:00"
+    },
+    {
+      "id": "27b3d4fe2c06",
+      "title": "Discovery of radio emission from the exoplanet \u03b2 Pictoris b",
+      "url": "https://arxiv.org/abs/2609.16720",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 37,
+      "published_at": "2026-12-29T18:48:53+00:00"
+    },
+    {
+      "id": "f676811c1bd3",
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 91,
+      "published_at": "2026-12-29T17:38:47+00:00"
+    },
+    {
+      "id": "398585670b88",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 31,
+      "published_at": "2026-12-29T19:14:09+00:00"
+    },
+    {
+      "id": "f343a8a2fbad",
+      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 190,
+      "published_at": "2026-12-29T14:34:56+00:00"
+    },
+    {
+      "id": "e347bef29099",
+      "title": "Cybersecurity's Holiday from Hell",
+      "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 24,
+      "published_at": "2026-12-29T18:40:17+00:00"
+    },
+    {
+      "id": "3c3a2a6cb5dc",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 243,
+      "published_at": "2026-12-29T11:58:22+00:00"
+    },
+    {
+      "id": "267d9a2dafc2",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 791,
+      "published_at": "2026-12-29T14:26:54+00:00"
+    },
+    {
+      "id": "ae13f8f54bb8",
+      "title": "Times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 293,
+      "published_at": "2026-12-29T10:54:19+00:00"
+    },
+    {
+      "id": "ed1854ceff03",
+      "title": "5.4M Solar Panels",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 7,
+      "published_at": "2026-12-29T20:13:52+00:00"
+    },
+    {
+      "id": "8ddeab62c904",
+      "title": "F/OSS Comics #18: The Birth of 386BSD",
+      "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 61,
+      "published_at": "2026-12-29T16:15:51+00:00"
+    },
+    {
+      "id": "a2a1b4eb5669",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 37,
+      "published_at": "2026-12-29T16:35:56+00:00"
+    },
+    {
+      "id": "123f8b6c96a2",
+      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 6,
+      "published_at": "2026-12-29T20:40:52+00:00"
+    },
+    {
+      "id": "711573dcb633",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 588,
+      "published_at": "2026-12-29T11:12:53+00:00"
+    },
+    {
+      "id": "cee4b7b1aebe",
+      "title": "Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 20,
+      "published_at": "2026-12-29T19:30:05+00:00"
+    },
+    {
+      "id": "18b1a0daa457",
+      "title": "TSMC is looking to raise prices by 5% to 10% next year",
+      "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 98,
+      "published_at": "2026-12-29T16:49:53+00:00"
+    },
+    {
+      "id": "88db2b71d9cc",
+      "title": "The great de-skilling of tech workers",
+      "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 111,
+      "published_at": "2026-12-29T18:35:58+00:00"
+    },
+    {
+      "id": "20a45cdbe61a",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "source": "Hacker News",
+      "category": "tech",
+      "score": 207,
+      "published_at": "2026-12-29T14:34:50+00:00"
+    },
+    {
+      "id": "9228559bb965",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T20:15:00+00:00"
+    },
+    {
+      "id": "9f757dfb8f1d",
+      "title": "SpaceX made Future Ventures\u2019 investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T19:44:30+00:00"
+    },
+    {
+      "id": "7499833cc40e",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T16:17:00+00:00"
+    },
+    {
+      "id": "7bb400675315",
+      "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T16:05:00+00:00"
+    },
+    {
+      "id": "7a0259484ca0",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "id": "bb7cf6f444d2",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T15:45:00+00:00"
+    },
+    {
+      "id": "fde804898d22",
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "id": "a5afb46d3620",
+      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-28T22:30:28+00:00"
+    },
+    {
+      "id": "89a3a6fec923",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-28T21:27:00+00:00"
+    },
+    {
+      "id": "4aeca8392534",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-28T21:24:37+00:00"
+    },
+    {
+      "id": "c7432ebaf234",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-28T20:33:01+00:00"
+    },
+    {
+      "id": "2b84cdcda177",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-28T19:41:10+00:00"
+    },
+    {
+      "id": "0f71c03a3190",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-28T19:08:14+00:00"
+    },
+    {
+      "id": "00eef003903e",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "id": "3e3b55e14676",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-28T15:00:00+00:00"
+    },
+    {
+      "id": "82d1f36800bd",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T16:30:00+00:00"
+    },
+    {
+      "id": "9b6ce95c127b",
+      "title": "Wooting\u2019s 100HE is its next full-size keyboard, coming in 2027",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T16:04:50+00:00"
+    },
+    {
+      "id": "d51189b95f3e",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "id": "28ab2c2be65d",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "id": "91e4d69ff76f",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T13:57:14+00:00"
+    },
+    {
+      "id": "6577ca1e06b8",
+      "title": "Claude\u2019s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "id": "0c742d8bacd1",
+      "title": "A guide to Congress\u2019 big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "id": "be538502a6f0",
+      "title": "The movies we couldn\u2019t stop talking about in 2026",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "id": "ffca1c17f501",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "score": null,
+      "published_at": "2026-12-28T17:16:06+00:00"
+    },
+    {
+      "id": "7f2151918529",
+      "title": "Kapp, Tryon turn on the style as South Africa square T20I series",
+      "url": "https://www.cricinfo.com/ci/content/story/1568806.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T20:08:00+00:00"
+    },
+    {
+      "id": "8054cb2c3664",
+      "title": "Mashrafe Mortaza placed on six-day remand in anti-terrorism case",
+      "url": "https://www.cricinfo.com/ci/content/story/1568801.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T17:44:09+00:00"
+    },
+    {
+      "id": "a629c59846cb",
+      "title": "James Rew added to England's Test squad for Cape Town",
+      "url": "https://www.cricinfo.com/ci/content/story/1568802.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T17:25:32+00:00"
+    },
+    {
+      "id": "af79ce26d2e9",
+      "title": "Unchanged India bowl with an eye on series win",
+      "url": "https://www.cricinfo.com/ci/content/story/1568794.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T16:01:24+00:00"
+    },
+    {
+      "id": "acbf0c68095a",
+      "title": "Bavuma: 'We asked for character and attitude, and we got it'",
+      "url": "https://www.cricinfo.com/ci/content/story/1568792.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T15:08:41+00:00"
+    },
+    {
+      "id": "1c7a51032a72",
+      "title": "Fleming 'annoyed' by nature of England's hefty defeat at Centurion",
+      "url": "https://www.cricinfo.com/ci/content/story/1568791.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T14:48:49+00:00"
+    },
+    {
+      "id": "8edfe7339349",
+      "title": "Rabada, Nortje share eight as South Africa set up series decider",
+      "url": "https://www.cricinfo.com/ci/content/story/1568752.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T13:35:46+00:00"
+    },
+    {
+      "id": "03fcc52f2b82",
+      "title": "Smriti Mandhana and Shafali Verma gain in end-of-year ICC rankings update",
+      "url": "https://www.cricinfo.com/ci/content/story/1568738.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T12:12:22+00:00"
+    },
+    {
+      "id": "b18bc9082911",
+      "title": "Smith and Inglis dig deep to keep Australia afloat",
+      "url": "https://www.cricinfo.com/ci/content/story/1568698.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T10:58:22+00:00"
+    },
+    {
+      "id": "af3f14bd2e95",
+      "title": "Markram sanctioned for accidentally hitting fan with his bat",
+      "url": "https://www.cricinfo.com/ci/content/story/1568761.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T09:57:21+00:00"
+    },
+    {
+      "id": "b2a7261d6139",
+      "title": "Green frustrated by promising starts that deliver little",
+      "url": "https://www.cricinfo.com/ci/content/story/1568742.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T09:31:41+00:00"
+    },
+    {
+      "id": "04cde97d47ad",
+      "title": "Urvil Patel: 'I don't start doubting myself or thinking about failure'",
+      "url": "https://www.cricinfo.com/ci/content/story/1568707.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T03:53:30+00:00"
+    },
+    {
+      "id": "56394cda1a83",
+      "title": "Jack Leach drafted into England squad ahead of Cape Town Test",
+      "url": "https://www.cricinfo.com/ci/content/story/1568630.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-29T17:00:52+00:00"
+    },
+    {
+      "id": "667d2d3582dd",
+      "title": "Johnson and Jacobs star for Heat in Gabba thriller",
+      "url": "https://www.cricinfo.com/ci/content/story/1568692.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-28T22:15:39+00:00"
+    },
+    {
+      "id": "5dd6c8ee349f",
+      "title": "BCCI appoints Ben Langley as CoE head of sports science and medicine",
+      "url": "https://www.cricinfo.com/ci/content/story/1568687.html?ex_cid=OTC-RSS",
+      "source": "ESPNcricinfo",
+      "category": "cricket",
+      "score": null,
+      "published_at": "2026-12-28T17:15:52+00:00"
+    },
+    {
+      "id": "32cfea830e28",
+      "title": "Man City's Donnarumma dropped for Everton game",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T20:00:14+00:00"
+    },
+    {
+      "id": "95b4a7716ea6",
+      "title": "The potential striker signings that could save a club's season",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T08:21:46+00:00"
+    },
+    {
+      "id": "938faca9a337",
+      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T14:17:07+00:00"
+    },
+    {
+      "id": "066479cf04cf",
+      "title": "Aluko likely to lead Ipswich in next two games",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T17:20:53+00:00"
+    },
+    {
+      "id": "c3a1b9fe36ef",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T11:39:58+00:00"
+    },
+    {
+      "id": "4b16a4862631",
+      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T14:00:33+00:00"
+    },
+    {
+      "id": "e3b7e9c722c7",
+      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T06:53:11+00:00"
+    },
+    {
+      "id": "56da83ec1322",
+      "title": "The amateur goalkeepers with millions of online fans",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T07:32:00+00:00"
+    },
+    {
+      "id": "ee7024bd8836",
+      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T19:21:32+00:00"
+    },
+    {
+      "id": "c56f5a0545b0",
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-28T19:25:37+00:00"
+    },
+    {
+      "id": "2ea1c2934a70",
+      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-28T16:21:26+00:00"
+    },
+    {
+      "id": "586aeca2b11a",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T06:35:48+00:00"
+    },
+    {
+      "id": "8700dcf27649",
+      "title": "Celtic not in 'bad shape' for title run-in - Forrest",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T16:47:20+00:00"
+    },
+    {
+      "id": "3845e2228d9c",
+      "title": "Konate on Liverpool exit and wanting to become best in the world",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T10:11:39+00:00"
+    },
+    {
+      "id": "ce55fbbcb7c5",
+      "title": "The Welshman trying to improve world's second-worst team",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Football",
+      "category": "football",
+      "score": null,
+      "published_at": "2026-12-29T04:45:25+00:00"
+    }
+  ]
+}
