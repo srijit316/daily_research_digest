@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T20:53:32.978367+00:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T23:44:37.316745+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Unauthorized exfiltration from a testing environment",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "title": "Ladybird is now available for Windows",
+          "url": "https://ladybird.org/posts/windows-alpha/",
           "source": "Hacker News",
-          "score": 1271,
+          "score": 825,
           "summary": null
         },
         {
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms/",
           "source": "Hacker News",
-          "score": 791,
+          "score": 639,
           "summary": null
         },
         {
-          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+          "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
           "source": "Hacker News",
-          "score": 652,
+          "score": 500,
           "summary": null
         },
         {
-          "title": "Anthropic removes Claude feature that silently scanned your devices",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "title": "Shrooms.md \u2013 recreational drugs for your agent",
+          "url": "https://github.com/xraymemory/shrooms.md",
           "source": "Hacker News",
-          "score": 588,
+          "score": 344,
           "summary": null
         },
         {
-          "title": "Europe's Electricity, Live",
-          "url": "https://380kv.eu/",
+          "title": "A list of websites that are closed for the holidays",
+          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
           "source": "Hacker News",
-          "score": 372,
+          "score": 363,
           "summary": null
         },
         {
-          "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-          "url": "https://osano.ai/words/anthropic-is-evil",
+          "title": "RSS is the best social media network/platform/protocol, here's why",
+          "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
           "source": "Hacker News",
-          "score": 349,
+          "score": 260,
           "summary": null
         },
         {
-          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-          "url": "https://github.com/simeronAI/marlin",
+          "title": "Down the USB-C rabbit hole",
+          "url": "https://chuck.is/usb-c/",
           "source": "Hacker News",
-          "score": 339,
+          "score": 274,
           "summary": null
         },
         {
-          "title": "Times the US military tried to shoot down the planet Venus",
-          "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+          "title": "Withings' reverses banning GrapheneOS after pressure",
+          "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
           "source": "Hacker News",
-          "score": 293,
+          "score": 208,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Kapp, Tryon turn on the style as South Africa square T20I series",
-          "url": "https://www.cricinfo.com/ci/content/story/1568806.html?ex_cid=OTC-RSS",
+          "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
+          "url": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Mashrafe Mortaza placed on six-day remand in anti-terrorism case",
-          "url": "https://www.cricinfo.com/ci/content/story/1568801.html?ex_cid=OTC-RSS",
+          "title": "SA bowl first in T20I series decider; India unchanged",
+          "url": "https://www.cricinfo.com/ci/content/story/1568883.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "James Rew added to England's Test squad for Cape Town",
-          "url": "https://www.cricinfo.com/ci/content/story/1568802.html?ex_cid=OTC-RSS",
+          "title": "'News to me' - Smith quashes retirement rumours but unsure about MCG return",
+          "url": "https://www.cricinfo.com/ci/content/story/1568835.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Jack Leach drafted into England squad ahead of Cape Town Test",
-          "url": "https://www.cricinfo.com/ci/content/story/1568630.html?ex_cid=OTC-RSS",
+          "title": "Sahibzada Farhan joins Abhishek Sharma as No.1 T20I batter",
+          "url": "https://www.cricinfo.com/ci/content/story/1568874.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Man City's Donnarumma dropped for Everton game",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+          "title": "Match of the Day: Premier League highlights",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+          "title": "Liverpool score five as they fight back to beat 10-man Villa",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Aluko likely to lead Ipswich in next two games",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
+          "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Celtic not in 'bad shape' for title run-in - Forrest",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
+          "title": "VAR is being ruined by the 'human' element - Lampard",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
