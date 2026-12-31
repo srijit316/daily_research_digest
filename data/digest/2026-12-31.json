@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T20:38:22.757952+00:00",
+  "mode": "fallback",
+  "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
+  "sections": [
+    {
+      "category": "tech",
+      "title": "Tech",
+      "items": [
+        {
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "source": "Hacker News",
+          "score": 1110,
+          "summary": null
+        },
+        {
+          "title": "Tell HN: Happy New Year",
+          "url": "https://news.ycombinator.com/item?id=51130763",
+          "source": "Hacker News",
+          "score": 591,
+          "summary": null
+        },
+        {
+          "title": "Most frontier labs are tracking you, and you cannot stop them",
+          "url": "https://awfulaitools.com/blog",
+          "source": "Hacker News",
+          "score": 366,
+          "summary": null
+        },
+        {
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "source": "Hacker News",
+          "score": 345,
+          "summary": null
+        },
+        {
+          "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+          "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+          "source": "Hacker News",
+          "score": 316,
+          "summary": null
+        },
+        {
+          "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+          "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+          "source": "Hacker News",
+          "score": 243,
+          "summary": null
+        },
+        {
+          "title": "Performance Prompts",
+          "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+          "source": "Hacker News",
+          "score": 247,
+          "summary": null
+        },
+        {
+          "title": "\"Good Enough\" Local Inference on Mac",
+          "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+          "source": "Hacker News",
+          "score": 202,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "cricket",
+      "title": "Cricket",
+      "items": [
+        {
+          "title": "Pakistan add Alex Ross to coaching staff",
+          "url": "https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
+          "url": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "England set to pick Liam Patterson-White for Cape Town decider",
+          "url": "https://www.cricinfo.com/ci/content/story/1569832.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Stokes' all-round show takes Adelaide Strikers to the top",
+          "url": "https://www.cricinfo.com/ci/content/story/1569905.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "football",
+      "title": "Football",
+      "items": [
+        {
+          "title": "Everton to open talks with Espanyol striker Fernandez",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Black football pioneer Stacey dies aged 82",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "The men's footballers who could be on the move in January",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Everton aiming to have new owners by summer 2027",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "nba",
+      "title": "NBA",
+      "items": []
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T23:44:37.316745+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T20:38:22.757952+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "Ladybird is now available for Windows",
-          "url": "https://ladybird.org/posts/windows-alpha/",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
           "source": "Hacker News",
-          "score": 825,
+          "score": 1110,
           "summary": null
         },
         {
-          "title": "How LLMs work, an intuitive and visual guide",
-          "url": "https://www.jonathanlhuang.com/llms/",
+          "title": "Tell HN: Happy New Year",
+          "url": "https://news.ycombinator.com/item?id=51130763",
           "source": "Hacker News",
-          "score": 639,
+          "score": 591,
           "summary": null
         },
         {
-          "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-          "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+          "title": "Most frontier labs are tracking you, and you cannot stop them",
+          "url": "https://awfulaitools.com/blog",
           "source": "Hacker News",
-          "score": 500,
+          "score": 366,
           "summary": null
         },
         {
-          "title": "Shrooms.md \u2013 recreational drugs for your agent",
-          "url": "https://github.com/xraymemory/shrooms.md",
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
           "source": "Hacker News",
-          "score": 344,
+          "score": 345,
           "summary": null
         },
         {
-          "title": "A list of websites that are closed for the holidays",
-          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+          "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+          "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
           "source": "Hacker News",
-          "score": 363,
+          "score": 316,
           "summary": null
         },
         {
-          "title": "RSS is the best social media network/platform/protocol, here's why",
-          "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+          "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+          "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
           "source": "Hacker News",
-          "score": 260,
+          "score": 243,
           "summary": null
         },
         {
-          "title": "Down the USB-C rabbit hole",
-          "url": "https://chuck.is/usb-c/",
+          "title": "Performance Prompts",
+          "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
           "source": "Hacker News",
-          "score": 274,
+          "score": 247,
           "summary": null
         },
         {
-          "title": "Withings' reverses banning GrapheneOS after pressure",
-          "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+          "title": "\"Good Enough\" Local Inference on Mac",
+          "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
           "source": "Hacker News",
-          "score": 208,
+          "score": 202,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
-          "url": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
+          "title": "Pakistan add Alex Ross to coaching staff",
+          "url": "https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "SA bowl first in T20I series decider; India unchanged",
-          "url": "https://www.cricinfo.com/ci/content/story/1568883.html?ex_cid=OTC-RSS",
+          "title": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
+          "url": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "'News to me' - Smith quashes retirement rumours but unsure about MCG return",
-          "url": "https://www.cricinfo.com/ci/content/story/1568835.html?ex_cid=OTC-RSS",
+          "title": "England set to pick Liam Patterson-White for Cape Town decider",
+          "url": "https://www.cricinfo.com/ci/content/story/1569832.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Sahibzada Farhan joins Abhishek Sharma as No.1 T20I batter",
-          "url": "https://www.cricinfo.com/ci/content/story/1568874.html?ex_cid=OTC-RSS",
+          "title": "Stokes' all-round show takes Adelaide Strikers to the top",
+          "url": "https://www.cricinfo.com/ci/content/story/1569905.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Match of the Day: Premier League highlights",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
+          "title": "Everton to open talks with Espanyol striker Fernandez",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Liverpool score five as they fight back to beat 10-man Villa",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
+          "title": "Black football pioneer Stacey dies aged 82",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
+          "title": "The men's footballers who could be on the move in January",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "VAR is being ruined by the 'human' element - Lampard",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
+          "title": "Everton aiming to have new owners by summer 2027",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
