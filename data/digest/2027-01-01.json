@@ -1,0 +1,143 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T20:57:07.530330+00:00",
+  "mode": "fallback",
+  "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
+  "sections": [
+    {
+      "category": "tech",
+      "title": "Tech",
+      "items": [
+        {
+          "title": "localhost has automatic subdomains",
+          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+          "source": "Hacker News",
+          "score": 737,
+          "summary": null
+        },
+        {
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "url": "https://river.ai/river-1-base",
+          "source": "Hacker News",
+          "score": 1050,
+          "summary": null
+        },
+        {
+          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+          "source": "Hacker News",
+          "score": 567,
+          "summary": null
+        },
+        {
+          "title": "TRELLIS.3",
+          "url": "https://microsoft.github.io/TRELLIS.3/",
+          "source": "Hacker News",
+          "score": 402,
+          "summary": null
+        },
+        {
+          "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+          "source": "Hacker News",
+          "score": 386,
+          "summary": null
+        },
+        {
+          "title": "What if the bottleneck is software demand, not supply?",
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+          "source": "Hacker News",
+          "score": 272,
+          "summary": null
+        },
+        {
+          "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+          "source": "Hacker News",
+          "score": 311,
+          "summary": null
+        },
+        {
+          "title": "OoOpsie: A new project from Matt Godbolt",
+          "url": "https://ooopsie.dev/#program=sum-array",
+          "source": "Hacker News",
+          "score": 228,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "cricket",
+      "title": "Cricket",
+      "items": [
+        {
+          "title": "Pathirana named in Sri Lanka's T20I squad for the first time since February 2026",
+          "url": "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Kanitkar has 'total faith' in Iyer's ability against the short ball",
+          "url": "https://www.cricinfo.com/ci/content/story/1570036.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Atkinson ready to shoulder load as England approach series summit",
+          "url": "https://www.cricinfo.com/ci/content/story/1570035.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "South Africa aiming to peak at right time again in Test summer finale",
+          "url": "https://www.cricinfo.com/ci/content/story/1570032.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "football",
+      "title": "Football",
+      "items": [
+        {
+          "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        },
+        {
+          "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport Football",
+          "score": null,
+          "summary": null
+        }
+      ]
+    },
+    {
+      "category": "nba",
+      "title": "NBA",
+      "items": []
+    }
+  ]
+}

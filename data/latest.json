@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T20:38:22.757952+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T20:57:07.530330+00:00",
   "mode": "fallback",
   "overview": "Automated ranking by engagement and recency \u2014 AI curation was unavailable for this run, so items appear without summaries.",
   "sections": [
@@ -9,59 +9,59 @@
       "title": "Tech",
       "items": [
         {
-          "title": "ChatGPT Desktop uploads local code with training and analytics off",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "title": "localhost has automatic subdomains",
+          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
           "source": "Hacker News",
-          "score": 1110,
+          "score": 737,
           "summary": null
         },
         {
-          "title": "Tell HN: Happy New Year",
-          "url": "https://news.ycombinator.com/item?id=51130763",
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "url": "https://river.ai/river-1-base",
           "source": "Hacker News",
-          "score": 591,
+          "score": 1050,
           "summary": null
         },
         {
-          "title": "Most frontier labs are tracking you, and you cannot stop them",
-          "url": "https://awfulaitools.com/blog",
+          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
           "source": "Hacker News",
-          "score": 366,
+          "score": 567,
           "summary": null
         },
         {
-          "title": "Claude Sift Beacon Evidence",
-          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "title": "TRELLIS.3",
+          "url": "https://microsoft.github.io/TRELLIS.3/",
           "source": "Hacker News",
-          "score": 345,
+          "score": 402,
           "summary": null
         },
         {
-          "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-          "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+          "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
           "source": "Hacker News",
-          "score": 316,
+          "score": 386,
           "summary": null
         },
         {
-          "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-          "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+          "title": "What if the bottleneck is software demand, not supply?",
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
           "source": "Hacker News",
-          "score": 243,
+          "score": 272,
           "summary": null
         },
         {
-          "title": "Performance Prompts",
-          "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+          "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
           "source": "Hacker News",
-          "score": 247,
+          "score": 311,
           "summary": null
         },
         {
-          "title": "\"Good Enough\" Local Inference on Mac",
-          "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+          "title": "OoOpsie: A new project from Matt Godbolt",
+          "url": "https://ooopsie.dev/#program=sum-array",
           "source": "Hacker News",
-          "score": 202,
+          "score": 228,
           "summary": null
         }
       ]
@@ -71,29 +71,29 @@
       "title": "Cricket",
       "items": [
         {
-          "title": "Pakistan add Alex Ross to coaching staff",
-          "url": "https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS",
+          "title": "Pathirana named in Sri Lanka's T20I squad for the first time since February 2026",
+          "url": "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
-          "url": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
+          "title": "Kanitkar has 'total faith' in Iyer's ability against the short ball",
+          "url": "https://www.cricinfo.com/ci/content/story/1570036.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "England set to pick Liam Patterson-White for Cape Town decider",
-          "url": "https://www.cricinfo.com/ci/content/story/1569832.html?ex_cid=OTC-RSS",
+          "title": "Atkinson ready to shoulder load as England approach series summit",
+          "url": "https://www.cricinfo.com/ci/content/story/1570035.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
         },
         {
-          "title": "Stokes' all-round show takes Adelaide Strikers to the top",
-          "url": "https://www.cricinfo.com/ci/content/story/1569905.html?ex_cid=OTC-RSS",
+          "title": "South Africa aiming to peak at right time again in Test summer finale",
+          "url": "https://www.cricinfo.com/ci/content/story/1570032.html?ex_cid=OTC-RSS",
           "source": "ESPNcricinfo",
           "score": null,
           "summary": null
@@ -105,29 +105,29 @@
       "title": "Football",
       "items": [
         {
-          "title": "Everton to open talks with Espanyol striker Fernandez",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+          "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Black football pioneer Stacey dies aged 82",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+          "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "The men's footballers who could be on the move in January",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+          "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
         },
         {
-          "title": "Everton aiming to have new owners by summer 2027",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+          "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport Football",
           "score": null,
           "summary": null
